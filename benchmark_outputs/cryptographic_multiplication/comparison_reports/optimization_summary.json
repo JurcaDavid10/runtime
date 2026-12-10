@@ -1,0 +1,17 @@
+[
+  {
+    "operation": "addition",
+    "depth_reduction_percent": 49.682491684306015,
+    "cx_reduction_percent": 41.47157190635451
+  },
+  {
+    "operation": "subtraction",
+    "depth_reduction_percent": 45.79901153212521,
+    "cx_reduction_percent": 40.476190476190474
+  },
+  {
+    "operation": "multiplication",
+    "depth_reduction_percent": 27.30357608979379,
+    "cx_reduction_percent": 23.04689617782597
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "variant": "baseline",
+    "mcx_policy": "ccx_chain",
+    "squaring_t_count": 31920,
+    "multiplication_t_count": 76650,
+    "predicted_t_count": 108570,
+    "measured_t_count": 108570,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true
+  },
+  {
+    "variant": "baseline",
+    "mcx_policy": "rccx_chain",
+    "squaring_t_count": 20688,
+    "multiplication_t_count": 51018,
+    "predicted_t_count": 71706,
+    "measured_t_count": 71706,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true
+  },
+  {
+    "variant": "rccx",
+    "mcx_policy": "ccx_chain",
+    "squaring_t_count": 26736,
+    "multiplication_t_count": 63690,
+    "predicted_t_count": 90426,
+    "measured_t_count": 90426,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true
+  },
+  {
+    "variant": "rccx",
+    "mcx_policy": "rccx_chain",
+    "squaring_t_count": 20688,
+    "multiplication_t_count": 51018,
+    "predicted_t_count": 71706,
+    "measured_t_count": 71706,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true
+  }
+]

@@ -1,0 +1,9 @@
+operation,architecture,optimization_level,num_seeds,qubits,depth_mean,depth_min,depth_max,operations_mean,cx_mean,two_qubit_depth_mean,transpilation_seconds_mean
+inversion,arithmetic_baseline,0,5,35,166354,166354,166354,214680,77624,74634,1.6103342999704182
+inversion,arithmetic_baseline,3,5,35,142656,142656,142656,165140,77064,74117,51.587840320030224
+inversion,arithmetic_rccx,0,5,38,129649,129649,129649,187110,62100,55618,1.3478365999646484
+inversion,arithmetic_rccx,3,5,38,90575,90575,90575,115581,52515,48268,35.26848860001191
+inversion,dedicated_baseline,0,5,15,8212,8212,8212,10617,3738,3602,0.1129092400893569
+inversion,dedicated_baseline,3,5,15,6295,6295,6295,7282,3365,3277,2.2504520000424235
+inversion,dedicated_rccx,0,5,18,6936,6936,6936,9769,3258,2949,0.06974554006010295
+inversion,dedicated_rccx,3,5,18,4580,4580,4580,5696,2588,2427,2.1340153599623592

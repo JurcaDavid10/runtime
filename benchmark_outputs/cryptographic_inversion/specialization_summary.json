@@ -1,0 +1,62 @@
+{
+  "compiler_specialization": [
+    {
+      "variant": "baseline",
+      "optimization_level": 0,
+      "depth_reduction_percent": 95.06353919953834,
+      "cx_reduction_percent": 95.18447902710501,
+      "qubit_reduction_percent": 57.14285714285714
+    },
+    {
+      "variant": "baseline",
+      "optimization_level": 3,
+      "depth_reduction_percent": 95.58728689995513,
+      "cx_reduction_percent": 95.63349942904598,
+      "qubit_reduction_percent": 57.14285714285714
+    },
+    {
+      "variant": "rccx",
+      "optimization_level": 0,
+      "depth_reduction_percent": 94.65017084589931,
+      "cx_reduction_percent": 94.7536231884058,
+      "qubit_reduction_percent": 52.63157894736843
+    },
+    {
+      "variant": "rccx",
+      "optimization_level": 3,
+      "depth_reduction_percent": 94.943417057687,
+      "cx_reduction_percent": 95.07188422355517,
+      "qubit_reduction_percent": 52.63157894736843
+    }
+  ],
+  "logical_specialization": [
+    {
+      "variant": "baseline",
+      "mcx_policy": "ccx_chain",
+      "t_count_reduction_percent": 94.64861379754996,
+      "t_depth_reduction_percent": 94.63738324497818,
+      "logical_qubit_reduction_percent": 52.63157894736843
+    },
+    {
+      "variant": "baseline",
+      "mcx_policy": "rccx_chain",
+      "t_count_reduction_percent": 94.75915544026999,
+      "t_depth_reduction_percent": 94.82081547472117,
+      "logical_qubit_reduction_percent": 52.63157894736843
+    },
+    {
+      "variant": "rccx",
+      "mcx_policy": "ccx_chain",
+      "t_count_reduction_percent": 94.53033419591709,
+      "t_depth_reduction_percent": 94.72362322095849,
+      "logical_qubit_reduction_percent": 48.78048780487805
+    },
+    {
+      "variant": "rccx",
+      "mcx_policy": "rccx_chain",
+      "t_count_reduction_percent": 94.75915544026999,
+      "t_depth_reduction_percent": 94.95565158062315,
+      "logical_qubit_reduction_percent": 48.78048780487805
+    }
+  ]
+}

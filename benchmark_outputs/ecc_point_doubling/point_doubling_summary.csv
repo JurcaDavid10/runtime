@@ -1,0 +1,5 @@
+operation,architecture,optimization_level,num_seeds,qubits,depth_mean,depth_min,depth_max,operations_mean,cx_mean,two_qubit_depth_mean,transpilation_seconds_mean
+ec_point_doubling,baseline,0,5,45,384727,384727,384727,498387,182040,172538,2.6728650600183754
+ec_point_doubling,baseline,3,5,45,330268,330268,330268,388199,180712,171263,139.30118204001337
+ec_point_doubling,optimized_rccx,0,5,48,295513,295513,295513,442944,150550,128302,2.133213280001655
+ec_point_doubling,optimized_rccx,3,5,48,216241,216241,216241,285455,130511,114873,85.53795449999161

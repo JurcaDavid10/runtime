@@ -1,0 +1,270 @@
+[
+  {
+    "architecture": "baseline",
+    "mcx_policy": "ccx_chain",
+    "predicted_t_count": 255920,
+    "measured_t_count": 255920,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "addition",
+        "architecture": "baseline",
+        "applications": 22,
+        "unit_t_count": 2576,
+        "total_t_count": 56672,
+        "contribution_percent": 22.144420131291028
+      },
+      {
+        "operation": "subtraction",
+        "architecture": "baseline",
+        "applications": 8,
+        "unit_t_count": 2576,
+        "total_t_count": 20608,
+        "contribution_percent": 8.052516411378555
+      },
+      {
+        "operation": "multiplication",
+        "architecture": "baseline",
+        "applications": 4,
+        "unit_t_count": 25550,
+        "total_t_count": 102200,
+        "contribution_percent": 39.93435448577681
+      },
+      {
+        "operation": "squaring",
+        "architecture": "dedicated_baseline",
+        "applications": 10,
+        "unit_t_count": 5320,
+        "total_t_count": 53200,
+        "contribution_percent": 20.787746170678336
+      },
+      {
+        "operation": "inversion",
+        "architecture": "dedicated_baseline",
+        "applications": 4,
+        "unit_t_count": 5810,
+        "total_t_count": 23240,
+        "contribution_percent": 9.080962800875273
+      },
+      {
+        "operation": "standalone_x",
+        "architecture": "clifford",
+        "applications": 4,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      },
+      {
+        "operation": "output_cnot",
+        "architecture": "clifford",
+        "applications": 10,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ]
+  },
+  {
+    "architecture": "baseline",
+    "mcx_policy": "rccx_chain",
+    "predicted_t_count": 168896,
+    "measured_t_count": 168896,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "addition",
+        "architecture": "baseline",
+        "applications": 22,
+        "unit_t_count": 1712,
+        "total_t_count": 37664,
+        "contribution_percent": 22.300113679424026
+      },
+      {
+        "operation": "subtraction",
+        "architecture": "baseline",
+        "applications": 8,
+        "unit_t_count": 1712,
+        "total_t_count": 13696,
+        "contribution_percent": 8.10913224706328
+      },
+      {
+        "operation": "multiplication",
+        "architecture": "baseline",
+        "applications": 4,
+        "unit_t_count": 17006,
+        "total_t_count": 68024,
+        "contribution_percent": 40.27567260325881
+      },
+      {
+        "operation": "squaring",
+        "architecture": "dedicated_baseline",
+        "applications": 10,
+        "unit_t_count": 3448,
+        "total_t_count": 34480,
+        "contribution_percent": 20.41492989768852
+      },
+      {
+        "operation": "inversion",
+        "architecture": "dedicated_baseline",
+        "applications": 4,
+        "unit_t_count": 3758,
+        "total_t_count": 15032,
+        "contribution_percent": 8.900151572565365
+      },
+      {
+        "operation": "standalone_x",
+        "architecture": "clifford",
+        "applications": 4,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      },
+      {
+        "operation": "output_cnot",
+        "architecture": "clifford",
+        "applications": 10,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ]
+  },
+  {
+    "architecture": "optimized_rccx",
+    "mcx_policy": "ccx_chain",
+    "predicted_t_count": 200624,
+    "measured_t_count": 200624,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "addition",
+        "architecture": "optimized_rccx",
+        "applications": 22,
+        "unit_t_count": 1712,
+        "total_t_count": 37664,
+        "contribution_percent": 18.773426908046893
+      },
+      {
+        "operation": "subtraction",
+        "architecture": "optimized_rccx",
+        "applications": 8,
+        "unit_t_count": 1712,
+        "total_t_count": 13696,
+        "contribution_percent": 6.826700693835234
+      },
+      {
+        "operation": "multiplication",
+        "architecture": "optimized_rccx",
+        "applications": 4,
+        "unit_t_count": 21230,
+        "total_t_count": 84920,
+        "contribution_percent": 42.32793683706835
+      },
+      {
+        "operation": "squaring",
+        "architecture": "dedicated_rccx",
+        "applications": 10,
+        "unit_t_count": 4456,
+        "total_t_count": 44560,
+        "contribution_percent": 22.210702607863468
+      },
+      {
+        "operation": "inversion",
+        "architecture": "dedicated_rccx",
+        "applications": 4,
+        "unit_t_count": 4946,
+        "total_t_count": 19784,
+        "contribution_percent": 9.86123295318606
+      },
+      {
+        "operation": "standalone_x",
+        "architecture": "clifford",
+        "applications": 4,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      },
+      {
+        "operation": "output_cnot",
+        "architecture": "clifford",
+        "applications": 10,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ]
+  },
+  {
+    "architecture": "optimized_rccx",
+    "mcx_policy": "rccx_chain",
+    "predicted_t_count": 168896,
+    "measured_t_count": 168896,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "addition",
+        "architecture": "optimized_rccx",
+        "applications": 22,
+        "unit_t_count": 1712,
+        "total_t_count": 37664,
+        "contribution_percent": 22.300113679424026
+      },
+      {
+        "operation": "subtraction",
+        "architecture": "optimized_rccx",
+        "applications": 8,
+        "unit_t_count": 1712,
+        "total_t_count": 13696,
+        "contribution_percent": 8.10913224706328
+      },
+      {
+        "operation": "multiplication",
+        "architecture": "optimized_rccx",
+        "applications": 4,
+        "unit_t_count": 17006,
+        "total_t_count": 68024,
+        "contribution_percent": 40.27567260325881
+      },
+      {
+        "operation": "squaring",
+        "architecture": "dedicated_rccx",
+        "applications": 10,
+        "unit_t_count": 3448,
+        "total_t_count": 34480,
+        "contribution_percent": 20.41492989768852
+      },
+      {
+        "operation": "inversion",
+        "architecture": "dedicated_rccx",
+        "applications": 4,
+        "unit_t_count": 3758,
+        "total_t_count": 15032,
+        "contribution_percent": 8.900151572565365
+      },
+      {
+        "operation": "standalone_x",
+        "architecture": "clifford",
+        "applications": 4,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      },
+      {
+        "operation": "output_cnot",
+        "architecture": "clifford",
+        "applications": 10,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ]
+  }
+]

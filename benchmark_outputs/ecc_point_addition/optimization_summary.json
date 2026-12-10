@@ -1,0 +1,30 @@
+{
+  "compiler_comparison": [
+    {
+      "optimization_level": 0,
+      "depth_reduction_percent": 23.232594201665822,
+      "cx_reduction_percent": 17.083764219234745,
+      "qubit_reduction_percent": -5.454545454545445
+    },
+    {
+      "optimization_level": 3,
+      "depth_reduction_percent": 34.09577237811807,
+      "cx_reduction_percent": 27.19669334368975,
+      "qubit_reduction_percent": -5.454545454545445
+    }
+  ],
+  "logical_comparison": [
+    {
+      "mcx_policy": "ccx_chain",
+      "t_count_reduction_percent": 22.125916003467026,
+      "t_depth_reduction_percent": 16.43541889020298,
+      "logical_qubit_reduction_percent": -5.1724137931034475
+    },
+    {
+      "mcx_policy": "rccx_chain",
+      "t_count_reduction_percent": 0.0,
+      "t_depth_reduction_percent": 3.3258998153609998,
+      "logical_qubit_reduction_percent": -5.1724137931034475
+    }
+  ]
+}

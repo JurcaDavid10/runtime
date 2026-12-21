@@ -1,0 +1,19 @@
+{
+  "architecture": "optimized_rccx",
+  "optimization_level": 0,
+  "seed": 42,
+  "compiled_qubits": 77,
+  "compiled_depth": 1068024,
+  "cx_count": 545354,
+  "reference_transpilation_seconds": 3.1768942910002806,
+  "profiled_transpilation_seconds": 31.13444045899996,
+  "pass_count": 5,
+  "recorded_pass_time_s": 1.3132266998291016,
+  "slowest_pass": "HighLevelSynthesis",
+  "slowest_pass_time_s": 0.7604496479034424,
+  "dominant_stage": "translation",
+  "dominant_stage_share_pct": 99.99725856887855,
+  "resource_match": true,
+  "mlflow_run_id": "5112cf0c17ea4a14964237fa18576ece",
+  "reference_sha256": "abb22185bb197b154891c15a92214867f925489e8774dc70e36febb31846f2c9"
+}

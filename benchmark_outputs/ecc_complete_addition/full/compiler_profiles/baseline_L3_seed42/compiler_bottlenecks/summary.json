@@ -1,0 +1,371 @@
+{
+  "pass_count": 39,
+  "stage_summaries": [
+    {
+      "pass_count": 23,
+      "recorded_pass_time_s": 27.270648956298828,
+      "stage": "optimization",
+      "time_share_pct": 77.50002515434008,
+      "timed_pass_count": 23
+    },
+    {
+      "pass_count": 11,
+      "recorded_pass_time_s": 6.679680109024048,
+      "stage": "init",
+      "time_share_pct": 18.982877059577234,
+      "timed_pass_count": 11
+    },
+    {
+      "pass_count": 3,
+      "recorded_pass_time_s": 1.2375478744506836,
+      "stage": "translation",
+      "time_share_pct": 3.5169676949501163,
+      "timed_pass_count": 3
+    },
+    {
+      "pass_count": 1,
+      "recorded_pass_time_s": 2.5987625122070312e-05,
+      "stage": "pre_init",
+      "time_share_pct": 7.385382004988249e-05,
+      "timed_pass_count": 1
+    },
+    {
+      "pass_count": 1,
+      "recorded_pass_time_s": 1.9788742065429688e-05,
+      "stage": "scheduling",
+      "time_share_pct": 5.623731251504814e-05,
+      "timed_pass_count": 1
+    }
+  ],
+  "top_depth_increases": [
+    {
+      "delta_depth": 1326948,
+      "delta_gate_counts": {
+        "ccx": 3753,
+        "ccx_o1": -3712,
+        "cx": 628695,
+        "h": 276716,
+        "mcx": -20,
+        "mcx_o0": -2048,
+        "mcx_o1": -6536,
+        "mcx_o10": -256,
+        "mcx_o11": -144,
+        "mcx_o12": -112,
+        "mcx_o13": -3560,
+        "mcx_o14": -192,
+        "mcx_o15": -80,
+        "mcx_o16": -80,
+        "mcx_o2": -624,
+        "mcx_o29": -3480,
+        "mcx_o3": -672,
+        "mcx_o4": -272,
+        "mcx_o5": -3752,
+        "mcx_o6": -240,
+        "mcx_o7": -384,
+        "mcx_o8": -272,
+        "mcx_o9": -176,
+        "p": 55575,
+        "rccx": 97,
+        "t": 345922,
+        "tdg": 307614,
+        "x": 112238
+      },
+      "delta_size": 1703998,
+      "delta_two_qubit_depth": 599909,
+      "delta_two_qubit_gate_count": 628695,
+      "duration_s": 1.5880770683288574,
+      "pass_index": 2,
+      "pass_name": "HighLevelSynthesis",
+      "stage": "init"
+    },
+    {
+      "delta_depth": 36173,
+      "delta_gate_counts": {
+        "ccx": -4601,
+        "cx": 27897,
+        "rccx": -97,
+        "u": 41991
+      },
+      "delta_size": 65190,
+      "delta_two_qubit_depth": 22243,
+      "delta_two_qubit_gate_count": 27897,
+      "duration_s": 0.35555315017700195,
+      "pass_index": 3,
+      "pass_name": "BasisTranslator",
+      "stage": "init"
+    },
+    {
+      "delta_depth": 3575,
+      "delta_gate_counts": {
+        "cx": 3712,
+        "u": 11136,
+        "unitary": -1856
+      },
+      "delta_size": 12992,
+      "delta_two_qubit_depth": 1835,
+      "delta_two_qubit_gate_count": 1856,
+      "duration_s": 0.22534871101379395,
+      "pass_index": 12,
+      "pass_name": "UnitarySynthesis",
+      "stage": "translation"
+    }
+  ],
+  "top_depth_reductions": [
+    {
+      "delta_depth": -185112,
+      "delta_gate_counts": {
+        "u": -254109
+      },
+      "delta_size": -254109,
+      "delta_two_qubit_depth": 0,
+      "delta_two_qubit_gate_count": 0,
+      "duration_s": 0.27805328369140625,
+      "pass_index": 21,
+      "pass_name": "Optimize1qGatesDecomposition",
+      "stage": "optimization"
+    },
+    {
+      "delta_depth": -7245,
+      "delta_gate_counts": {
+        "cx": -7424,
+        "p": -5568,
+        "u": -3712,
+        "unitary": 1856
+      },
+      "delta_size": -14848,
+      "delta_two_qubit_depth": -5505,
+      "delta_two_qubit_gate_count": -5568,
+      "duration_s": 1.381917953491211,
+      "pass_index": 10,
+      "pass_name": "ConsolidateBlocks",
+      "stage": "init"
+    },
+    {
+      "delta_depth": -4236,
+      "delta_gate_counts": {
+        "cx": -20,
+        "h": -44706,
+        "x": -66566
+      },
+      "delta_size": -111292,
+      "delta_two_qubit_depth": -2,
+      "delta_two_qubit_gate_count": -20,
+      "duration_s": 0.5429203510284424,
+      "pass_index": 7,
+      "pass_name": "InverseCancellation",
+      "stage": "init"
+    },
+    {
+      "delta_depth": -1,
+      "delta_gate_counts": {
+        "p": 11088,
+        "t": -38326,
+        "x": -20
+      },
+      "delta_size": -27258,
+      "delta_two_qubit_depth": 0,
+      "delta_two_qubit_gate_count": 0,
+      "duration_s": 2.736637830734253,
+      "pass_index": 9,
+      "pass_name": "CommutativeCancellation",
+      "stage": "init"
+    }
+  ],
+  "top_slowest_passes": [
+    {
+      "delta_depth": 0,
+      "delta_gate_counts": {},
+      "delta_size": 0,
+      "delta_two_qubit_depth": 0,
+      "delta_two_qubit_gate_count": 0,
+      "duration_s": 19.513109922409058,
+      "pass_index": 27,
+      "pass_name": "MinimumPoint",
+      "stage": "optimization"
+    },
+    {
+      "delta_depth": -1,
+      "delta_gate_counts": {
+        "p": 11088,
+        "t": -38326,
+        "x": -20
+      },
+      "delta_size": -27258,
+      "delta_two_qubit_depth": 0,
+      "delta_two_qubit_gate_count": 0,
+      "duration_s": 2.736637830734253,
+      "pass_index": 9,
+      "pass_name": "CommutativeCancellation",
+      "stage": "init"
+    },
+    {
+      "delta_depth": 0,
+      "delta_gate_counts": {},
+      "delta_size": 0,
+      "delta_two_qubit_depth": 0,
+      "delta_two_qubit_gate_count": 0,
+      "duration_s": 1.7929949760437012,
+      "pass_index": 32,
+      "pass_name": "CommutativeCancellation",
+      "stage": "optimization"
+    },
+    {
+      "delta_depth": 0,
+      "delta_gate_counts": {},
+      "delta_size": 0,
+      "delta_two_qubit_depth": 0,
+      "delta_two_qubit_gate_count": 0,
+      "duration_s": 1.7707390785217285,
+      "pass_index": 22,
+      "pass_name": "CommutativeCancellation",
+      "stage": "optimization"
+    },
+    {
+      "delta_depth": 1326948,
+      "delta_gate_counts": {
+        "ccx": 3753,
+        "ccx_o1": -3712,
+        "cx": 628695,
+        "h": 276716,
+        "mcx": -20,
+        "mcx_o0": -2048,
+        "mcx_o1": -6536,
+        "mcx_o10": -256,
+        "mcx_o11": -144,
+        "mcx_o12": -112,
+        "mcx_o13": -3560,
+        "mcx_o14": -192,
+        "mcx_o15": -80,
+        "mcx_o16": -80,
+        "mcx_o2": -624,
+        "mcx_o29": -3480,
+        "mcx_o3": -672,
+        "mcx_o4": -272,
+        "mcx_o5": -3752,
+        "mcx_o6": -240,
+        "mcx_o7": -384,
+        "mcx_o8": -272,
+        "mcx_o9": -176,
+        "p": 55575,
+        "rccx": 97,
+        "t": 345922,
+        "tdg": 307614,
+        "x": 112238
+      },
+      "delta_size": 1703998,
+      "delta_two_qubit_depth": 599909,
+      "delta_two_qubit_gate_count": 628695,
+      "duration_s": 1.5880770683288574,
+      "pass_index": 2,
+      "pass_name": "HighLevelSynthesis",
+      "stage": "init"
+    }
+  ],
+  "top_two_qubit_increases": [
+    {
+      "delta_depth": 1326948,
+      "delta_gate_counts": {
+        "ccx": 3753,
+        "ccx_o1": -3712,
+        "cx": 628695,
+        "h": 276716,
+        "mcx": -20,
+        "mcx_o0": -2048,
+        "mcx_o1": -6536,
+        "mcx_o10": -256,
+        "mcx_o11": -144,
+        "mcx_o12": -112,
+        "mcx_o13": -3560,
+        "mcx_o14": -192,
+        "mcx_o15": -80,
+        "mcx_o16": -80,
+        "mcx_o2": -624,
+        "mcx_o29": -3480,
+        "mcx_o3": -672,
+        "mcx_o4": -272,
+        "mcx_o5": -3752,
+        "mcx_o6": -240,
+        "mcx_o7": -384,
+        "mcx_o8": -272,
+        "mcx_o9": -176,
+        "p": 55575,
+        "rccx": 97,
+        "t": 345922,
+        "tdg": 307614,
+        "x": 112238
+      },
+      "delta_size": 1703998,
+      "delta_two_qubit_depth": 599909,
+      "delta_two_qubit_gate_count": 628695,
+      "duration_s": 1.5880770683288574,
+      "pass_index": 2,
+      "pass_name": "HighLevelSynthesis",
+      "stage": "init"
+    },
+    {
+      "delta_depth": 36173,
+      "delta_gate_counts": {
+        "ccx": -4601,
+        "cx": 27897,
+        "rccx": -97,
+        "u": 41991
+      },
+      "delta_size": 65190,
+      "delta_two_qubit_depth": 22243,
+      "delta_two_qubit_gate_count": 27897,
+      "duration_s": 0.35555315017700195,
+      "pass_index": 3,
+      "pass_name": "BasisTranslator",
+      "stage": "init"
+    },
+    {
+      "delta_depth": 3575,
+      "delta_gate_counts": {
+        "cx": 3712,
+        "u": 11136,
+        "unitary": -1856
+      },
+      "delta_size": 12992,
+      "delta_two_qubit_depth": 1835,
+      "delta_two_qubit_gate_count": 1856,
+      "duration_s": 0.22534871101379395,
+      "pass_index": 12,
+      "pass_name": "UnitarySynthesis",
+      "stage": "translation"
+    }
+  ],
+  "top_two_qubit_reductions": [
+    {
+      "delta_depth": -7245,
+      "delta_gate_counts": {
+        "cx": -7424,
+        "p": -5568,
+        "u": -3712,
+        "unitary": 1856
+      },
+      "delta_size": -14848,
+      "delta_two_qubit_depth": -5505,
+      "delta_two_qubit_gate_count": -5568,
+      "duration_s": 1.381917953491211,
+      "pass_index": 10,
+      "pass_name": "ConsolidateBlocks",
+      "stage": "init"
+    },
+    {
+      "delta_depth": -4236,
+      "delta_gate_counts": {
+        "cx": -20,
+        "h": -44706,
+        "x": -66566
+      },
+      "delta_size": -111292,
+      "delta_two_qubit_depth": -2,
+      "delta_two_qubit_gate_count": -20,
+      "duration_s": 0.5429203510284424,
+      "pass_index": 7,
+      "pass_name": "InverseCancellation",
+      "stage": "init"
+    }
+  ],
+  "total_recorded_pass_time_s": 35.18792271614075
+}

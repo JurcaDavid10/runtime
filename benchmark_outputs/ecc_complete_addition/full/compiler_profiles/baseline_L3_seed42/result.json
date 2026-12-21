@@ -1,0 +1,19 @@
+{
+  "architecture": "baseline",
+  "optimization_level": 3,
+  "seed": 42,
+  "compiled_qubits": 74,
+  "compiled_depth": 1192484,
+  "cx_count": 652982,
+  "reference_transpilation_seconds": 34.36728849999963,
+  "profiled_transpilation_seconds": 312.33573112500017,
+  "pass_count": 39,
+  "recorded_pass_time_s": 35.18792271614075,
+  "slowest_pass": "MinimumPoint",
+  "slowest_pass_time_s": 19.513109922409058,
+  "dominant_stage": "optimization",
+  "dominant_stage_share_pct": 77.50002515434008,
+  "resource_match": true,
+  "mlflow_run_id": "b5b2f846077d4619bf7ba1b9ad3c0a3b",
+  "reference_sha256": "abb22185bb197b154891c15a92214867f925489e8774dc70e36febb31846f2c9"
+}

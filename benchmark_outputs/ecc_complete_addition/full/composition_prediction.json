@@ -1,0 +1,234 @@
+[
+  {
+    "architecture": "baseline",
+    "mcx_policy": "ccx_chain",
+    "predicted_t_count": 919184,
+    "measured_t_count": 919184,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "ec_point_addition",
+        "architecture": "baseline",
+        "applications": 2,
+        "unit_t_count": 203056,
+        "total_t_count": 406112,
+        "contribution_percent": 44.18179602778116
+      },
+      {
+        "operation": "ec_point_doubling",
+        "architecture": "baseline",
+        "applications": 2,
+        "unit_t_count": 255920,
+        "total_t_count": 511840,
+        "contribution_percent": 55.68417204825149
+      },
+      {
+        "operation": "case_selection",
+        "architecture": "shared_selector",
+        "applications": 2,
+        "unit_t_count": 469,
+        "total_t_count": 938,
+        "contribution_percent": 0.10204703302059218
+      },
+      {
+        "operation": "controlled_output_copy",
+        "architecture": "exact_ccx",
+        "applications": 42,
+        "unit_t_count": 7,
+        "total_t_count": 294,
+        "contribution_percent": 0.031984890946752775
+      },
+      {
+        "operation": "infinity_output",
+        "architecture": "clifford",
+        "applications": 2,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ],
+    "qiskit_version": "2.1.2",
+    "component_sources": {
+      "addition": "benchmark_outputs/ecc_point_addition/point_addition_logical_resources.json",
+      "doubling": "benchmark_outputs/ecc_point_doubling/point_doubling_logical_resources.json",
+      "complete": "benchmark_outputs/ecc_complete_addition/full/complete_addition_logical_resources.json",
+      "shared_components": "measured_directly"
+    }
+  },
+  {
+    "architecture": "baseline",
+    "mcx_policy": "rccx_chain",
+    "predicted_t_count": 607628,
+    "measured_t_count": 607628,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "ec_point_addition",
+        "architecture": "baseline",
+        "applications": 2,
+        "unit_t_count": 134464,
+        "total_t_count": 268928,
+        "contribution_percent": 44.25865825801313
+      },
+      {
+        "operation": "ec_point_doubling",
+        "architecture": "baseline",
+        "applications": 2,
+        "unit_t_count": 168896,
+        "total_t_count": 337792,
+        "contribution_percent": 55.59190820699507
+      },
+      {
+        "operation": "case_selection",
+        "architecture": "shared_selector",
+        "applications": 2,
+        "unit_t_count": 307,
+        "total_t_count": 614,
+        "contribution_percent": 0.10104866793498654
+      },
+      {
+        "operation": "controlled_output_copy",
+        "architecture": "exact_ccx",
+        "applications": 42,
+        "unit_t_count": 7,
+        "total_t_count": 294,
+        "contribution_percent": 0.04838486705681766
+      },
+      {
+        "operation": "infinity_output",
+        "architecture": "clifford",
+        "applications": 2,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ],
+    "qiskit_version": "2.1.2",
+    "component_sources": {
+      "addition": "benchmark_outputs/ecc_point_addition/point_addition_logical_resources.json",
+      "doubling": "benchmark_outputs/ecc_point_doubling/point_doubling_logical_resources.json",
+      "complete": "benchmark_outputs/ecc_complete_addition/full/complete_addition_logical_resources.json",
+      "shared_components": "measured_directly"
+    }
+  },
+  {
+    "architecture": "optimized_rccx",
+    "mcx_policy": "ccx_chain",
+    "predicted_t_count": 718736,
+    "measured_t_count": 718736,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "ec_point_addition",
+        "architecture": "optimized_rccx",
+        "applications": 2,
+        "unit_t_count": 158128,
+        "total_t_count": 316256,
+        "contribution_percent": 44.00169185904143
+      },
+      {
+        "operation": "ec_point_doubling",
+        "architecture": "optimized_rccx",
+        "applications": 2,
+        "unit_t_count": 200624,
+        "total_t_count": 401248,
+        "contribution_percent": 55.826896106498076
+      },
+      {
+        "operation": "case_selection",
+        "architecture": "shared_selector",
+        "applications": 2,
+        "unit_t_count": 469,
+        "total_t_count": 938,
+        "contribution_percent": 0.1305068898733332
+      },
+      {
+        "operation": "controlled_output_copy",
+        "architecture": "exact_ccx",
+        "applications": 42,
+        "unit_t_count": 7,
+        "total_t_count": 294,
+        "contribution_percent": 0.040905144587164134
+      },
+      {
+        "operation": "infinity_output",
+        "architecture": "clifford",
+        "applications": 2,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ],
+    "qiskit_version": "2.1.2",
+    "component_sources": {
+      "addition": "benchmark_outputs/ecc_point_addition/point_addition_logical_resources.json",
+      "doubling": "benchmark_outputs/ecc_point_doubling/point_doubling_logical_resources.json",
+      "complete": "benchmark_outputs/ecc_complete_addition/full/complete_addition_logical_resources.json",
+      "shared_components": "measured_directly"
+    }
+  },
+  {
+    "architecture": "optimized_rccx",
+    "mcx_policy": "rccx_chain",
+    "predicted_t_count": 607628,
+    "measured_t_count": 607628,
+    "absolute_error": 0,
+    "error_percent": 0.0,
+    "exact_match": true,
+    "component_contributions": [
+      {
+        "operation": "ec_point_addition",
+        "architecture": "optimized_rccx",
+        "applications": 2,
+        "unit_t_count": 134464,
+        "total_t_count": 268928,
+        "contribution_percent": 44.25865825801313
+      },
+      {
+        "operation": "ec_point_doubling",
+        "architecture": "optimized_rccx",
+        "applications": 2,
+        "unit_t_count": 168896,
+        "total_t_count": 337792,
+        "contribution_percent": 55.59190820699507
+      },
+      {
+        "operation": "case_selection",
+        "architecture": "shared_selector",
+        "applications": 2,
+        "unit_t_count": 307,
+        "total_t_count": 614,
+        "contribution_percent": 0.10104866793498654
+      },
+      {
+        "operation": "controlled_output_copy",
+        "architecture": "exact_ccx",
+        "applications": 42,
+        "unit_t_count": 7,
+        "total_t_count": 294,
+        "contribution_percent": 0.04838486705681766
+      },
+      {
+        "operation": "infinity_output",
+        "architecture": "clifford",
+        "applications": 2,
+        "unit_t_count": 0,
+        "total_t_count": 0,
+        "contribution_percent": 0.0
+      }
+    ],
+    "qiskit_version": "2.1.2",
+    "component_sources": {
+      "addition": "benchmark_outputs/ecc_point_addition/point_addition_logical_resources.json",
+      "doubling": "benchmark_outputs/ecc_point_doubling/point_doubling_logical_resources.json",
+      "complete": "benchmark_outputs/ecc_complete_addition/full/complete_addition_logical_resources.json",
+      "shared_components": "measured_directly"
+    }
+  }
+]

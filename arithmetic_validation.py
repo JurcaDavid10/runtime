@@ -1,5 +1,7 @@
 """Shared phase-aware validation for quantum arithmetic."""
 
+from operator import index
+
 import numpy as np
 
 from qiskit.quantum_info import Operator
@@ -8,9 +10,24 @@ from qiskit.quantum_info import Operator
 TOLERANCE = 1e-10
 
 def simulate_monomial(circuit, inputs):
-    """Track basis-state indices and complex phases."""
+    """Track basis-state indices and complex phases.
 
-    states = np.asarray(inputs, dtype=np.int64).copy()
+    Use native int64 indices for circuits up to 63 qubits
+    and arbitrary-precision Python integers for wider circuits.
+    """
+
+    wide = circuit.num_qubits > 63
+
+    if wide:
+        raw = np.asarray(inputs, dtype=object)
+
+        states = np.fromiter(
+            (index(value) for value in raw.flat),
+            dtype=object,
+            count=raw.size,
+        ).reshape(raw.shape)
+    else:
+        states = np.asarray(inputs, dtype=np.int64).copy()
 
     phases = np.full(
         states.shape,
@@ -82,11 +99,17 @@ def simulate_monomial(circuit, inputs):
             rtol=0,
         )
 
-        local_inputs = np.zeros_like(states)
+        local_inputs = np.zeros(
+            states.shape,
+            dtype=np.int64,
+        )
 
         for i, position in enumerate(positions):
             local_inputs |= (
-                ((states >> position) & 1) << i
+                np.asarray(
+                    (states >> position) & 1,
+                    dtype=np.int64,
+                ) << i
             )
 
         local_outputs = permutation[local_inputs]
@@ -99,8 +122,11 @@ def simulate_monomial(circuit, inputs):
         states &= ~mask
 
         for i, position in enumerate(positions):
-            states |= (
-                ((local_outputs >> i) & 1) << position
-            )
+            local_bits = (local_outputs >> i) & 1
+
+            if wide:
+                local_bits = local_bits.astype(object)
+
+            states |= local_bits << position
 
     return states, phases

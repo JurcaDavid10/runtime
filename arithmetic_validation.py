@@ -92,12 +92,20 @@ def simulate_monomial(circuit, inputs):
             np.arange(matrix.shape[1]),
         ]
 
+        magnitudes = np.abs(coefficients)
+
         np.testing.assert_allclose(
-            np.abs(coefficients),
+            magnitudes,
             1.0,
             atol=TOLERANCE,
             rtol=0,
         )
+
+        # Remove floating-point magnitude errors while
+        # preserving the actual complex phases.
+        # This prevents numerical drift across very
+        # large reversible arithmetic circuits.
+        coefficients = coefficients / magnitudes
 
         local_inputs = np.zeros(
             states.shape,

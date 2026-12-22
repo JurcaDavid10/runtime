@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "stage": "scalar_comparison_report",
+  "operation": "ec_scalar_multiplication",
+  "created_utc": "2026-12-22T20:50:32.895958+00:00",
+  "source_root": "benchmark_outputs/ecc_scalar_multiplication",
+  "input_sha256": {
+    "construction_first/construction_resources.json": "6ca3cb4d7d53621e68d2ce0687d57365259f2d959faa116870600a92c19adc57",
+    "construction_first/experiment_manifest.json": "04fbaa7bee25e9351ae9fb22c968f9e3872280e9fd0a0efedc4cdc17ff5a65c4",
+    "compiler_consolidated/compiler_resources.json": "f07c848081e6f68feab01c6b1c34619830e0d00478232a3105bcadd9432fce3f",
+    "compiler_consolidated/experiment_manifest.json": "cd2254cc531f82a6886a82bd280f9b063b8a9362768f9bb3924ee53e14bac611",
+    "compiler_consolidated/architecture_comparison.json": "5e9fa06e62c506425ac55ee5e4919d5e697d6e052019bc2851bbc2e6b8a6c3db",
+    "logical_consolidated/logical_resources.json": "af537e4a11a165e3c7ac6a113a711e9a3c3d41d28dd8077b5ce4b06c067570cc",
+    "logical_consolidated/experiment_manifest.json": "dd6b0522a8756a03bfc05001a6bcd04144dfa145bcc94d6ac9923297788c988d",
+    "logical_consolidated/architecture_comparison.json": "a80b33756be4943b2be56bd24e1461edd5179b88464928177b422db0b963355b",
+    "logical_consolidated/policy_comparison.json": "7cfb611dbbc9cffd4f2737fe80afef176078f9dc202dce7342329830304ec627",
+    "logical_consolidated/scaling_prediction_validation.json": "45e8c495fd81ae9d76e40d975ecdc1c53ff9f8ab5a0dc2664c7d736175813a8d",
+    "composition_validated/component_profiles.json": "1946f517fb707307b5efac8870db4330e0e2b2a0780191d788c50d2fecf48b1e",
+    "composition_validated/experiment_manifest.json": "4db493fd4666aa9523632bd94e53af5b25b0969df178930b9eaee57acd3e8f88",
+    "composition_validated/composition_predictions.json": "e02256228b98a1d88091326a356cb1b5a1546a40fd09bb7353e9630f989774e3"
+  },
+  "matplotlib_version": "3.10.9",
+  "figure_count": 8,
+  "status": "complete",
+  "output_sha256": {
+    "construction_scaling.png": "006e6407961a582dddd6583c5d984e3aef94264ce3a73286e5e1e0177df4a80f",
+    "compiler_scaling.png": "f881ceeabd8b8c5d6e13681762afa48edd44df81d0ff8a9e9e5f4fc7b09865d2",
+    "compiler_coverage.png": "b21aed3ddf99694446d324062e3f9ecdae325b0a929df6b6b89986ef024ec702",
+    "compiler_matched_comparison.png": "13de79520891798f3c09a3062647369e421ce982c78bc7ddcaa6dd5dfefe1eeb",
+    "logical_scaling.png": "94b1da6453d7fcb34f046f1b5c2e93a7a8767b944c11e4ed6ca22466fb469a5e",
+    "logical_tradeoffs.png": "e101433eda2fcca068848d8c32bb7f5d89e6beeaed2dbc2188ce5ed6769cf353",
+    "memory_and_runtime.png": "093452575d1db9cc09a9007130266653a1f313e4566066d9e2801a91e15c282e",
+    "prediction_validation.png": "a3fdf486e79dc6f80e9fc3a44da217cdd6d3b151ed28dfcbb8fb69fbc429d77a",
+    "summary_metrics.json": "cc24e8833cd9431a73701fbc477e8c8c2d686639886ff74ce21b319fbd08f811"
+  }
+}

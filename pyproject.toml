@@ -30,7 +30,7 @@ matplotlib = ["matplotlib"]
 
 development = ["pre-commit", "pytest", "pytest-cov"]
 
-qiskit = ["qiskit", "qiskit-aer"]
+qiskit = ["qiskit", "qiskit-aer", "psutil"]
 qrisp = ["qrisp"]
 ucc = ["ucc"]
 

@@ -1,0 +1,11 @@
+job_id,architecture,scalar_bits,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+baseline_bits1,baseline,1,measured,completed,0,2.1286128750002717,116293632,7173832704,1800.0,,jobs/baseline_bits1/result.json,jobs/baseline_bits1/worker.log
+optimized_rccx_bits1,optimized_rccx,1,measured,completed,0,27.938539209000282,1765572608,6738542592,1800.0,,jobs/optimized_rccx_bits1/result.json,jobs/optimized_rccx_bits1/worker.log
+baseline_bits2,baseline,2,measured,completed,0,2.5491204999998445,132825088,7426031616,1800.0,,jobs/baseline_bits2/result.json,jobs/baseline_bits2/worker.log
+optimized_rccx_bits2,optimized_rccx,2,measured,completed,0,37.044141542000034,2450374656,6593200128,1800.0,,jobs/optimized_rccx_bits2/result.json,jobs/optimized_rccx_bits2/worker.log
+baseline_bits3,baseline,3,measured,completed,0,2.990719500000523,149454848,6593200128,1800.0,,jobs/baseline_bits3/result.json,jobs/baseline_bits3/worker.log
+optimized_rccx_bits3,optimized_rccx,3,measured,completed,0,45.279393749999144,3057139712,6523305984,1800.0,,jobs/optimized_rccx_bits3/result.json,jobs/optimized_rccx_bits3/worker.log
+baseline_bits4,baseline,4,measured,completed,0,3.415808540999933,165707776,7931658240,1800.0,,jobs/baseline_bits4/result.json,jobs/baseline_bits4/worker.log
+optimized_rccx_bits4,optimized_rccx,4,measured,completed,0,54.28135591600039,3378511872,6407716864,1800.0,,jobs/optimized_rccx_bits4/result.json,jobs/optimized_rccx_bits4/worker.log
+baseline_bits5,baseline,5,measured,completed,0,3.8819975829992472,182304768,8117026816,1800.0,,jobs/baseline_bits5/result.json,jobs/baseline_bits5/worker.log
+optimized_rccx_bits5,optimized_rccx,5,measured,completed,0,63.85358679199999,3673849856,6260293632,1800.0,,jobs/optimized_rccx_bits5/result.json,jobs/optimized_rccx_bits5/worker.log

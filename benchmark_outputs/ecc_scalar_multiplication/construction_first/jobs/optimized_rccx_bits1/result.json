@@ -1,0 +1,43 @@
+{
+  "job_id": "optimized_rccx_bits1",
+  "architecture": "optimized_rccx",
+  "scalar_bits": 1,
+  "field_modulus": 17,
+  "curve_order": 19,
+  "base_point": [
+    5,
+    1
+  ],
+  "qiskit_version": "2.1.2",
+  "source_qubits": 78,
+  "source_depth": 235332,
+  "source_operations": 313905,
+  "source_gate_counts": {
+    "ccx": 38816,
+    "cswap": 11,
+    "cx": 564,
+    "mcx": 100,
+    "mcx_o0": 4096,
+    "mcx_o1": 4256,
+    "mcx_o10": 512,
+    "mcx_o11": 288,
+    "mcx_o12": 224,
+    "mcx_o13": 160,
+    "mcx_o14": 384,
+    "mcx_o15": 160,
+    "mcx_o16": 160,
+    "mcx_o2": 1248,
+    "mcx_o3": 1344,
+    "mcx_o4": 544,
+    "mcx_o5": 544,
+    "mcx_o6": 480,
+    "mcx_o7": 768,
+    "mcx_o8": 544,
+    "mcx_o9": 352,
+    "rccx": 66816,
+    "rccx_dg": 66816,
+    "x": 124718
+  },
+  "construction_seconds": 25.23835945799965,
+  "metric_extraction_seconds": 0.5667849579995163
+}

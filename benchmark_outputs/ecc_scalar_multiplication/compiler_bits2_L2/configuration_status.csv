@@ -1,0 +1,3 @@
+job_id,architecture,scalar_bits,optimization_level,seed,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+baseline_bits2_L2_seed42,baseline,2,2,42,measured,completed,0,92.53682320799999,3871162368,5977276416,1800.0,,jobs/baseline_bits2_L2_seed42/result.json,jobs/baseline_bits2_L2_seed42/worker.log
+optimized_rccx_bits2_L2_seed42,optimized_rccx,2,2,42,measured,completed,0,190.4606761670002,5130813440,5378834432,1800.0,,jobs/optimized_rccx_bits2_L2_seed42/result.json,jobs/optimized_rccx_bits2_L2_seed42/worker.log

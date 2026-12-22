@@ -1,0 +1,2 @@
+Compiling baseline_bits1_L2_seed42 in basis ['u', 'cx']
+Q=75 | depth=2389870 | ops=2809907 | CX=1308477 | time=29.9222s

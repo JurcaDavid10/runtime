@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "operation": "ec_scalar_multiplication",
+  "stage": "compiler",
+  "profile": "scaling",
+  "basis_gates": [
+    "u",
+    "cx"
+  ],
+  "started_utc": "2026-12-22T17:51:31.559748+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.10.22",
+  "construction_reference": "benchmark_outputs/ecc_scalar_multiplication/construction_first/construction_resources.json",
+  "construction_reference_sha256": "6ca3cb4d7d53621e68d2ce0687d57365259f2d959faa116870600a92c19adc57",
+  "guard_limits": {
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "timeout_seconds": 1800.0,
+    "poll_interval_seconds": 0.1
+  },
+  "session_budget_seconds": 3600.0,
+  "status": "finished_with_unmeasured_configurations",
+  "jobs": [
+    {
+      "job_id": "baseline_bits5_L0_seed42",
+      "architecture": "baseline",
+      "scalar_bits": 5,
+      "optimization_level": 0,
+      "seed": 42,
+      "status": "measured",
+      "result_file": "jobs/baseline_bits5_L0_seed42/result.json",
+      "log_file": "jobs/baseline_bits5_L0_seed42/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 131.31387945800088,
+      "peak_rss_bytes": 6045220864,
+      "minimum_available_bytes": 5104320512,
+      "reason": null,
+      "guard_status": "completed"
+    },
+    {
+      "job_id": "optimized_rccx_bits5_L0_seed42",
+      "architecture": "optimized_rccx",
+      "scalar_bits": 5,
+      "optimization_level": 0,
+      "seed": 42,
+      "status": "aborted_memory_guard",
+      "result_file": "jobs/optimized_rccx_bits5_L0_seed42/result.json",
+      "log_file": "jobs/optimized_rccx_bits5_L0_seed42/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": -9,
+      "elapsed_seconds": 82.70138758299981,
+      "peak_rss_bytes": 6747766784,
+      "minimum_available_bytes": 5329092608,
+      "reason": "Worker RSS exceeded memory limit: 6.284 GiB > 6.000 GiB.",
+      "guard_status": "aborted_memory_guard"
+    }
+  ],
+  "finished_utc": "2026-12-22T17:55:05.598610+00:00"
+}

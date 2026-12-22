@@ -1,0 +1,29 @@
+{
+  "operation": "ec_scalar_multiplication",
+  "architecture": "optimized_rccx",
+  "optimization_level": 0,
+  "seed": 42,
+  "source_qubits": 78,
+  "source_depth": 235332,
+  "source_operations": 313905,
+  "compiled_qubits": 78,
+  "compiled_depth": 2141826,
+  "compiled_operations": 3206652,
+  "cx_count": 1093466,
+  "u_count": 2113186,
+  "two_qubit_depth": 932200,
+  "transpilation_seconds": 7.672158458000013,
+  "job_id": "optimized_rccx_bits1_L0_seed42",
+  "scalar_bits": 1,
+  "field_modulus": 17,
+  "curve_order": 19,
+  "base_point": [
+    5,
+    1
+  ],
+  "basis_gates": [
+    "u",
+    "cx"
+  ],
+  "qiskit_version": "2.1.2"
+}

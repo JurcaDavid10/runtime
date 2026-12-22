@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "operation": "ec_scalar_multiplication",
+  "stage": "compiler",
+  "profile": "scaling",
+  "basis_gates": [
+    "u",
+    "cx"
+  ],
+  "started_utc": "2026-12-22T17:19:42.693687+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.10.22",
+  "construction_reference": "benchmark_outputs/ecc_scalar_multiplication/construction_first/construction_resources.json",
+  "construction_reference_sha256": "6ca3cb4d7d53621e68d2ce0687d57365259f2d959faa116870600a92c19adc57",
+  "guard_limits": {
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "timeout_seconds": 1800.0,
+    "poll_interval_seconds": 0.1
+  },
+  "session_budget_seconds": 3600.0,
+  "status": "measurements_complete",
+  "jobs": [
+    {
+      "job_id": "baseline_bits3_L0_seed42",
+      "architecture": "baseline",
+      "scalar_bits": 3,
+      "optimization_level": 0,
+      "seed": 42,
+      "status": "measured",
+      "result_file": "jobs/baseline_bits3_L0_seed42/result.json",
+      "log_file": "jobs/baseline_bits3_L0_seed42/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 79.62989749999997,
+      "peak_rss_bytes": 3563470848,
+      "minimum_available_bytes": 5675139072,
+      "reason": null,
+      "guard_status": "completed"
+    },
+    {
+      "job_id": "optimized_rccx_bits3_L0_seed42",
+      "architecture": "optimized_rccx",
+      "scalar_bits": 3,
+      "optimization_level": 0,
+      "seed": 42,
+      "status": "measured",
+      "result_file": "jobs/optimized_rccx_bits3_L0_seed42/result.json",
+      "log_file": "jobs/optimized_rccx_bits3_L0_seed42/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 119.52305995900042,
+      "peak_rss_bytes": 4815257600,
+      "minimum_available_bytes": 5246025728,
+      "reason": null,
+      "guard_status": "completed"
+    }
+  ],
+  "finished_utc": "2026-12-22T17:23:01.872193+00:00"
+}

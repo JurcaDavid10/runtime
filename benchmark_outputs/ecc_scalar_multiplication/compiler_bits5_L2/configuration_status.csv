@@ -1,0 +1,3 @@
+job_id,architecture,scalar_bits,optimization_level,seed,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+baseline_bits5_L2_seed42,baseline,5,2,42,aborted_memory_guard,aborted_memory_guard,-9,61.038465208999696,6896058368,5269831680,1800.0,Worker RSS exceeded memory limit: 6.422 GiB > 6.000 GiB.,jobs/baseline_bits5_L2_seed42/result.json,jobs/baseline_bits5_L2_seed42/worker.log
+optimized_rccx_bits5_L2_seed42,optimized_rccx,5,2,42,aborted_memory_guard,aborted_memory_guard,-9,74.08338416700099,6457212928,5492588544,1800.0,Worker RSS exceeded memory limit: 6.014 GiB > 6.000 GiB.,jobs/optimized_rccx_bits5_L2_seed42/result.json,jobs/optimized_rccx_bits5_L2_seed42/worker.log

@@ -1,0 +1,60 @@
+[
+  {
+    "operation": "ec_scalar_multiplication",
+    "architecture": "baseline",
+    "optimization_level": 2,
+    "seed": 42,
+    "source_qubits": 75,
+    "source_depth": 45140,
+    "source_operations": 55921,
+    "compiled_qubits": 75,
+    "compiled_depth": 2389870,
+    "compiled_operations": 2809907,
+    "cx_count": 1308477,
+    "u_count": 1501430,
+    "two_qubit_depth": 1239517,
+    "transpilation_seconds": 29.922203916999933,
+    "job_id": "baseline_bits1_L2_seed42",
+    "scalar_bits": 1,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_point": [
+      5,
+      1
+    ],
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2"
+  },
+  {
+    "operation": "ec_scalar_multiplication",
+    "architecture": "optimized_rccx",
+    "optimization_level": 2,
+    "seed": 42,
+    "source_qubits": 78,
+    "source_depth": 235332,
+    "source_operations": 313905,
+    "compiled_qubits": 78,
+    "compiled_depth": 1585629,
+    "compiled_operations": 2058965,
+    "cx_count": 956623,
+    "u_count": 1102342,
+    "two_qubit_depth": 841963,
+    "transpilation_seconds": 63.97870829200019,
+    "job_id": "optimized_rccx_bits1_L2_seed42",
+    "scalar_bits": 1,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_point": [
+      5,
+      1
+    ],
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2"
+  }
+]

@@ -1,0 +1,2 @@
+job_id,operation,architecture,scalar_bits,field_modulus,curve_order,base_point,basis_gates,qiskit_version,optimization_level,seed,source_qubits,source_depth,source_operations,compiled_qubits,compiled_depth,compiled_operations,cx_count,u_count,two_qubit_depth,transpilation_seconds
+optimized_rccx_bits4_L2_seed42,ec_scalar_multiplication,optimized_rccx,4,17,19,"[5, 1]","[""u"", ""cx""]",2.1.2,2,42,81,941314,1255628,81,6345191,8237137,3827392,4409745,3369199,277.14746708299936

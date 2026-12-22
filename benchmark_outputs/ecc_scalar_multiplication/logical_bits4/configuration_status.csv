@@ -1,0 +1,5 @@
+job_id,architecture,scalar_bits,mcx_policy,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+baseline_bits4_ccx_chain,baseline,4,ccx_chain,measured,completed,0,34.18720845799908,257130496,7144587264,1800.0,,jobs/baseline_bits4_ccx_chain/result.json,jobs/baseline_bits4_ccx_chain/worker.log
+baseline_bits4_rccx_chain,baseline,4,rccx_chain,measured,completed,0,40.35451979199934,1994244096,6210043904,1800.0,,jobs/baseline_bits4_rccx_chain/result.json,jobs/baseline_bits4_rccx_chain/worker.log
+optimized_rccx_bits4_ccx_chain,optimized_rccx,4,ccx_chain,measured,completed,0,84.29443612499927,3763175424,6138626048,1800.0,,jobs/optimized_rccx_bits4_ccx_chain/result.json,jobs/optimized_rccx_bits4_ccx_chain/worker.log
+optimized_rccx_bits4_rccx_chain,optimized_rccx,4,rccx_chain,measured,completed,0,86.96569304200057,4157587456,6125109248,1800.0,,jobs/optimized_rccx_bits4_rccx_chain/result.json,jobs/optimized_rccx_bits4_rccx_chain/worker.log

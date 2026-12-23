@@ -1,0 +1,182 @@
+{
+  "scope": {
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "widths_per_scalar": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "compiler_basis": [
+      "u",
+      "cx"
+    ],
+    "compiler_seed": 42,
+    "compiler_levels": [
+      0,
+      2
+    ]
+  },
+  "coverage": {
+    "construction": {
+      "planned": 10,
+      "measured": 10,
+      "attempts": 11,
+      "attempt_status_counts": {
+        "measured": 10,
+        "aborted_memory_guard": 1
+      },
+      "peak_rss_gib_measured": 6.1894989013671875,
+      "peak_rss_gib_all_attempts": 6.1894989013671875,
+      "worker_elapsed_seconds_all_attempts": 488.3666864580009
+    },
+    "compiler": {
+      "planned": 20,
+      "measured": 6,
+      "attempts": 8,
+      "attempt_status_counts": {
+        "measured": 6,
+        "aborted_memory_guard": 2
+      },
+      "peak_rss_gib_measured": 6.05682373046875,
+      "peak_rss_gib_all_attempts": 6.0700836181640625,
+      "worker_elapsed_seconds_all_attempts": 931.630357084
+    },
+    "logical": {
+      "planned": 20,
+      "measured": 20,
+      "attempts": 20,
+      "attempt_status_counts": {
+        "measured": 20
+      },
+      "peak_rss_gib_measured": 6.0797882080078125,
+      "peak_rss_gib_all_attempts": 6.0797882080078125,
+      "worker_elapsed_seconds_all_attempts": 1740.3529122899981
+    },
+    "components": {
+      "planned": 4,
+      "measured": 4,
+      "attempts": 4,
+      "attempt_status_counts": {
+        "measured": 4
+      },
+      "peak_rss_gib_measured": 1.5503692626953125,
+      "peak_rss_gib_all_attempts": 1.5503692626953125,
+      "worker_elapsed_seconds_all_attempts": 109.14408941700094
+    }
+  },
+  "compiler_configuration_status_counts": {
+    "measured": 6,
+    "aborted_memory_guard": 1,
+    "not_attempted_policy": 13
+  },
+  "compiler_matched_changes_pct": [
+    {
+      "k_bits": 1,
+      "ell_bits": 1,
+      "optimization_level": 0,
+      "compiled_operations": -10.928876754333583,
+      "compiled_depth": -22.85943036728092,
+      "cx_count": -16.919563701336884
+    },
+    {
+      "k_bits": 2,
+      "ell_bits": 2,
+      "optimization_level": 0,
+      "compiled_operations": -10.92851717505454,
+      "compiled_depth": -22.857117396945284,
+      "cx_count": -16.91869326742774
+    },
+    {
+      "k_bits": 1,
+      "ell_bits": 1,
+      "optimization_level": 2,
+      "compiled_operations": -26.723324528916237,
+      "compiled_depth": -33.645774720068275,
+      "cx_count": -26.887487763930398
+    }
+  ],
+  "compiler_l0_prediction": {
+    "held_out_metric_checks": 10,
+    "maximum_observed_relative_error_percent": 0.012144254440628402,
+    "unmeasured_extrapolations": 30,
+    "l2_predictions_generated": false
+  },
+  "full_width_logical_tradeoffs": [
+    {
+      "architecture": "baseline",
+      "mcx_policy": "ccx_chain",
+      "logical_qubits": 87,
+      "t_count": 18413850,
+      "t_depth": 9428150,
+      "clifford_count": 23296498,
+      "change_pct_logical_qubits": 0.0,
+      "change_pct_t_count": 0.0,
+      "change_pct_t_depth": 0.0,
+      "change_pct_clifford_count": 0.0
+    },
+    {
+      "architecture": "baseline",
+      "mcx_policy": "rccx_chain",
+      "logical_qubits": 87,
+      "t_count": 12171930,
+      "t_depth": 7537040,
+      "clifford_count": 17054578,
+      "change_pct_logical_qubits": 0.0,
+      "change_pct_t_count": -33.89796267483443,
+      "change_pct_t_depth": -20.05812381007939,
+      "change_pct_clifford_count": -26.793383280182283
+    },
+    {
+      "architecture": "optimized_rccx",
+      "mcx_policy": "ccx_chain",
+      "logical_qubits": 90,
+      "t_count": 14404890,
+      "t_depth": 7889290,
+      "clifford_count": 19287538,
+      "change_pct_logical_qubits": 3.4482758620689653,
+      "change_pct_t_count": -21.771438346679265,
+      "change_pct_t_depth": -16.321971966928825,
+      "change_pct_clifford_count": -17.20842334328533
+    },
+    {
+      "architecture": "optimized_rccx",
+      "mcx_policy": "rccx_chain",
+      "logical_qubits": 90,
+      "t_count": 12171930,
+      "t_depth": 7284130,
+      "clifford_count": 17054578,
+      "change_pct_logical_qubits": 3.4482758620689653,
+      "change_pct_t_count": -33.89796267483443,
+      "change_pct_t_depth": -22.74062249752072,
+      "change_pct_clifford_count": -26.793383280182283
+    }
+  ],
+  "composition": {
+    "components": 4,
+    "configurations": 20,
+    "exact_configurations": 20,
+    "exact_metrics": 280,
+    "metrics": 280
+  },
+  "limitations": [
+    "Fixed toy curve; no field-size scaling claim.",
+    "Only symmetric scalar widths were benchmarked.",
+    "Compiler extrapolations beyond width two are unvalidated.",
+    "No L2 extrapolations.",
+    "Compiler basis is u/CX without a hardware routing target.",
+    "Logical T-depth follows the dependency scheduler.",
+    "Logical resources are not physical surface-code estimates.",
+    "Sampled RSS and runtime describe the local benchmark environment."
+  ]
+}

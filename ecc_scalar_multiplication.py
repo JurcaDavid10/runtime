@@ -82,6 +82,31 @@ def _build_scalar_multiplier(
         scalar_bits,
     )
 
+    return build_fixed_addend_accumulator(
+        translator_builder,
+        addends,
+        name,
+    )
+
+
+def build_fixed_addend_accumulator(
+    translator_builder,
+    addends: list[Point],
+    name: str,
+) -> QuantumCircuit:
+    """Accumulate precomputed points under independent controls.
+
+    The arithmetic workspace is shared across all addends.
+    One control qubit is allocated per addend, following the
+    arithmetic register.
+
+    The accumulator must initially contain a canonical point.
+    All temporary registers must initially contain zero.
+    """
+
+    if not addends:
+        raise ValueError("At least one addend is required.")
+
     translator = translator_builder()
 
     scalar_bits = len(addends)
@@ -113,7 +138,7 @@ def _build_scalar_multiplier(
 
         encoded = encode_point(addend)
 
-        # Load the classical point 2**bit * B.
+        # Load the precomputed point selected by this control bit.
         _toggle_point_constant(
             circuit,
             addend_register,

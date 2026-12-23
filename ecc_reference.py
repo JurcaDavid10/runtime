@@ -152,6 +152,20 @@ def scalar_mul(k: int, point: Point) -> Point:
     return result
 
 
+def double_scalar_mul(
+    k: int,
+    ell: int,
+    base_g: Point = GENERATOR,
+    base_q: Point = PUBLIC_KEY,
+) -> Point:
+    """Return kG + ellQ using classical ECC operations."""
+
+    return point_add(
+        scalar_mul(k, base_g),
+        scalar_mul(ell, base_q),
+    )
+
+
 def enumerate_curve_points() -> list[Point]:
     points: list[Point] = [POINT_AT_INFINITY]
 

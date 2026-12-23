@@ -1,0 +1,44 @@
+{
+  "operation": "ecdlp_mod17",
+  "stage": "stage_resource_profiling",
+  "status": "complete",
+  "qiskit_version": "2.1.2",
+  "basis_gates": [
+    "u",
+    "cx"
+  ],
+  "widths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "architectures": [
+    "baseline",
+    "optimized_rccx"
+  ],
+  "optimization_levels": [
+    0,
+    2
+  ],
+  "seed": 42,
+  "source_stage_count": 30,
+  "compiler_stage_count": 40,
+  "source_composition_count": 10,
+  "full_circuit_constructed": false,
+  "cross_stage_compiler_optimization": false,
+  "reference_root": "benchmark_outputs/ecc_double_scalar_multiplication",
+  "input_sha256": {
+    "consolidated_construction/construction_resources.json": "71bcb1da360a963d28eba59939907a184e3c2c8d4c0ec02e0fe3834ee86d4625",
+    "comparison_reports/report_manifest.json": "1e32e0ac3c0e98da7815d9a5bb6ff4046435651bf7fb614b445139700c9990a5"
+  },
+  "output_sha256": {
+    "source_stage_resources.json": "c4d16d8b70444f3d1ea4ae1490c7f8fe9572a0d2e62c22d8e1d6e866db73a035",
+    "source_stage_resources.csv": "9e507fe26cc86c0867d629e68bcef1752595dd77d2ef37c88429d0fd82b7417b",
+    "compiler_stage_resources.json": "76ec3fe716089c7bf40b7fe3e821578256b5814805f6ac7aab0723301164238c",
+    "compiler_stage_resources.csv": "5cd694664fb97443cfffb8082b05e7e1fca719313a547d6af9a7ede1904623bd",
+    "source_composition.json": "aea373928175888ef9af42b31b0996ec6b5553b7293c63601acdfcbda5b76abe",
+    "source_composition.csv": "08dfe2ead8070ba8b367b53d413315b43e77aa4507366fb002f36379f0ce89bd"
+  }
+}

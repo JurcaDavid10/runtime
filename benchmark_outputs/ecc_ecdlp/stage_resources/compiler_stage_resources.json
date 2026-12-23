@@ -1,0 +1,1390 @@
+[
+  {
+    "job_id": "baseline_k1_ell1_preparation_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 76,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 3,
+    "source_gate_counts": {
+      "h": 2,
+      "x": 1
+    },
+    "compiled_qubits": 76,
+    "compiled_depth": 1,
+    "compiled_operations": 3,
+    "compiled_gate_counts": {
+      "u": 3
+    },
+    "cx_count": 0,
+    "u_count": 3,
+    "transpilation_seconds": 0.0140612079994753
+  },
+  {
+    "job_id": "baseline_k1_ell1_preparation_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 76,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 3,
+    "source_gate_counts": {
+      "h": 2,
+      "x": 1
+    },
+    "compiled_qubits": 76,
+    "compiled_depth": 1,
+    "compiled_operations": 3,
+    "compiled_gate_counts": {
+      "u": 3
+    },
+    "cx_count": 0,
+    "u_count": 3,
+    "transpilation_seconds": 0.004760750001878478
+  },
+  {
+    "job_id": "baseline_k1_ell1_fourier_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 76,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "h": 2
+    },
+    "compiled_qubits": 76,
+    "compiled_depth": 1,
+    "compiled_operations": 2,
+    "compiled_gate_counts": {
+      "u": 2
+    },
+    "cx_count": 0,
+    "u_count": 2,
+    "transpilation_seconds": 0.0013679170006071217
+  },
+  {
+    "job_id": "baseline_k1_ell1_fourier_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 76,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "h": 2
+    },
+    "compiled_qubits": 76,
+    "compiled_depth": 1,
+    "compiled_operations": 2,
+    "compiled_gate_counts": {
+      "u": 2
+    },
+    "cx_count": 0,
+    "u_count": 2,
+    "transpilation_seconds": 0.003701333000208251
+  },
+  {
+    "job_id": "baseline_k2_ell2_preparation_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 78,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 5,
+    "source_gate_counts": {
+      "h": 4,
+      "x": 1
+    },
+    "compiled_qubits": 78,
+    "compiled_depth": 1,
+    "compiled_operations": 5,
+    "compiled_gate_counts": {
+      "u": 5
+    },
+    "cx_count": 0,
+    "u_count": 5,
+    "transpilation_seconds": 0.0013633750022563618
+  },
+  {
+    "job_id": "baseline_k2_ell2_preparation_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 78,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 5,
+    "source_gate_counts": {
+      "h": 4,
+      "x": 1
+    },
+    "compiled_qubits": 78,
+    "compiled_depth": 1,
+    "compiled_operations": 5,
+    "compiled_gate_counts": {
+      "u": 5
+    },
+    "cx_count": 0,
+    "u_count": 5,
+    "transpilation_seconds": 0.0035489999972924124
+  },
+  {
+    "job_id": "baseline_k2_ell2_fourier_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 78,
+    "source_clbits": 0,
+    "source_depth": 4,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "cp": 2,
+      "h": 4,
+      "swap": 2
+    },
+    "compiled_qubits": 78,
+    "compiled_depth": 10,
+    "compiled_operations": 20,
+    "compiled_gate_counts": {
+      "cx": 10,
+      "u": 10
+    },
+    "cx_count": 10,
+    "u_count": 10,
+    "transpilation_seconds": 0.0015052499984449241
+  },
+  {
+    "job_id": "baseline_k2_ell2_fourier_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 78,
+    "source_clbits": 0,
+    "source_depth": 4,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "cp": 2,
+      "h": 4,
+      "swap": 2
+    },
+    "compiled_qubits": 78,
+    "compiled_depth": 5,
+    "compiled_operations": 10,
+    "compiled_gate_counts": {
+      "cx": 4,
+      "u": 6
+    },
+    "cx_count": 4,
+    "u_count": 6,
+    "transpilation_seconds": 0.004638499998691259
+  },
+  {
+    "job_id": "baseline_k3_ell3_preparation_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 80,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 7,
+    "source_gate_counts": {
+      "h": 6,
+      "x": 1
+    },
+    "compiled_qubits": 80,
+    "compiled_depth": 1,
+    "compiled_operations": 7,
+    "compiled_gate_counts": {
+      "u": 7
+    },
+    "cx_count": 0,
+    "u_count": 7,
+    "transpilation_seconds": 0.0013610419991891831
+  },
+  {
+    "job_id": "baseline_k3_ell3_preparation_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 80,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 7,
+    "source_gate_counts": {
+      "h": 6,
+      "x": 1
+    },
+    "compiled_qubits": 80,
+    "compiled_depth": 1,
+    "compiled_operations": 7,
+    "compiled_gate_counts": {
+      "u": 7
+    },
+    "cx_count": 0,
+    "u_count": 7,
+    "transpilation_seconds": 0.0038277919993561227
+  },
+  {
+    "job_id": "baseline_k3_ell3_fourier_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 80,
+    "source_clbits": 0,
+    "source_depth": 6,
+    "source_operations": 14,
+    "source_gate_counts": {
+      "cp": 6,
+      "h": 6,
+      "swap": 2
+    },
+    "compiled_qubits": 80,
+    "compiled_depth": 18,
+    "compiled_operations": 42,
+    "compiled_gate_counts": {
+      "cx": 18,
+      "u": 24
+    },
+    "cx_count": 18,
+    "u_count": 24,
+    "transpilation_seconds": 0.0015852910000830889
+  },
+  {
+    "job_id": "baseline_k3_ell3_fourier_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 80,
+    "source_clbits": 0,
+    "source_depth": 6,
+    "source_operations": 14,
+    "source_gate_counts": {
+      "cp": 6,
+      "h": 6,
+      "swap": 2
+    },
+    "compiled_qubits": 80,
+    "compiled_depth": 13,
+    "compiled_operations": 28,
+    "compiled_gate_counts": {
+      "cx": 12,
+      "u": 16
+    },
+    "cx_count": 12,
+    "u_count": 16,
+    "transpilation_seconds": 0.004729000000224914
+  },
+  {
+    "job_id": "baseline_k4_ell4_preparation_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 82,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 9,
+    "source_gate_counts": {
+      "h": 8,
+      "x": 1
+    },
+    "compiled_qubits": 82,
+    "compiled_depth": 1,
+    "compiled_operations": 9,
+    "compiled_gate_counts": {
+      "u": 9
+    },
+    "cx_count": 0,
+    "u_count": 9,
+    "transpilation_seconds": 0.0013199169989093207
+  },
+  {
+    "job_id": "baseline_k4_ell4_preparation_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 82,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 9,
+    "source_gate_counts": {
+      "h": 8,
+      "x": 1
+    },
+    "compiled_qubits": 82,
+    "compiled_depth": 1,
+    "compiled_operations": 9,
+    "compiled_gate_counts": {
+      "u": 9
+    },
+    "cx_count": 0,
+    "u_count": 9,
+    "transpilation_seconds": 0.0036307500013208482
+  },
+  {
+    "job_id": "baseline_k4_ell4_fourier_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 82,
+    "source_clbits": 0,
+    "source_depth": 8,
+    "source_operations": 24,
+    "source_gate_counts": {
+      "cp": 12,
+      "h": 8,
+      "swap": 4
+    },
+    "compiled_qubits": 82,
+    "compiled_depth": 26,
+    "compiled_operations": 80,
+    "compiled_gate_counts": {
+      "cx": 36,
+      "u": 44
+    },
+    "cx_count": 36,
+    "u_count": 44,
+    "transpilation_seconds": 0.0016573329994571395
+  },
+  {
+    "job_id": "baseline_k4_ell4_fourier_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 82,
+    "source_clbits": 0,
+    "source_depth": 8,
+    "source_operations": 24,
+    "source_gate_counts": {
+      "cp": 12,
+      "h": 8,
+      "swap": 4
+    },
+    "compiled_qubits": 82,
+    "compiled_depth": 21,
+    "compiled_operations": 56,
+    "compiled_gate_counts": {
+      "cx": 24,
+      "u": 32
+    },
+    "cx_count": 24,
+    "u_count": 32,
+    "transpilation_seconds": 0.005610374999378109
+  },
+  {
+    "job_id": "baseline_k5_ell5_preparation_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 84,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 11,
+    "source_gate_counts": {
+      "h": 10,
+      "x": 1
+    },
+    "compiled_qubits": 84,
+    "compiled_depth": 1,
+    "compiled_operations": 11,
+    "compiled_gate_counts": {
+      "u": 11
+    },
+    "cx_count": 0,
+    "u_count": 11,
+    "transpilation_seconds": 0.0013328330023796298
+  },
+  {
+    "job_id": "baseline_k5_ell5_preparation_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 84,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 11,
+    "source_gate_counts": {
+      "h": 10,
+      "x": 1
+    },
+    "compiled_qubits": 84,
+    "compiled_depth": 1,
+    "compiled_operations": 11,
+    "compiled_gate_counts": {
+      "u": 11
+    },
+    "cx_count": 0,
+    "u_count": 11,
+    "transpilation_seconds": 0.0038714580005034804
+  },
+  {
+    "job_id": "baseline_k5_ell5_fourier_L0_seed42",
+    "architecture": "baseline",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 84,
+    "source_clbits": 0,
+    "source_depth": 10,
+    "source_operations": 34,
+    "source_gate_counts": {
+      "cp": 20,
+      "h": 10,
+      "swap": 4
+    },
+    "compiled_qubits": 84,
+    "compiled_depth": 34,
+    "compiled_operations": 122,
+    "compiled_gate_counts": {
+      "cx": 52,
+      "u": 70
+    },
+    "cx_count": 52,
+    "u_count": 70,
+    "transpilation_seconds": 0.0018680829998629633
+  },
+  {
+    "job_id": "baseline_k5_ell5_fourier_L2_seed42",
+    "architecture": "baseline",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 84,
+    "source_clbits": 0,
+    "source_depth": 10,
+    "source_operations": 34,
+    "source_gate_counts": {
+      "cp": 20,
+      "h": 10,
+      "swap": 4
+    },
+    "compiled_qubits": 84,
+    "compiled_depth": 29,
+    "compiled_operations": 94,
+    "compiled_gate_counts": {
+      "cx": 40,
+      "u": 54
+    },
+    "cx_count": 40,
+    "u_count": 54,
+    "transpilation_seconds": 0.004810374997759936
+  },
+  {
+    "job_id": "optimized_rccx_k1_ell1_preparation_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 79,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 3,
+    "source_gate_counts": {
+      "h": 2,
+      "x": 1
+    },
+    "compiled_qubits": 79,
+    "compiled_depth": 1,
+    "compiled_operations": 3,
+    "compiled_gate_counts": {
+      "u": 3
+    },
+    "cx_count": 0,
+    "u_count": 3,
+    "transpilation_seconds": 0.0012186659987492021
+  },
+  {
+    "job_id": "optimized_rccx_k1_ell1_preparation_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 79,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 3,
+    "source_gate_counts": {
+      "h": 2,
+      "x": 1
+    },
+    "compiled_qubits": 79,
+    "compiled_depth": 1,
+    "compiled_operations": 3,
+    "compiled_gate_counts": {
+      "u": 3
+    },
+    "cx_count": 0,
+    "u_count": 3,
+    "transpilation_seconds": 0.0033430420007789508
+  },
+  {
+    "job_id": "optimized_rccx_k1_ell1_fourier_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 79,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "h": 2
+    },
+    "compiled_qubits": 79,
+    "compiled_depth": 1,
+    "compiled_operations": 2,
+    "compiled_gate_counts": {
+      "u": 2
+    },
+    "cx_count": 0,
+    "u_count": 2,
+    "transpilation_seconds": 0.0011008340006810613
+  },
+  {
+    "job_id": "optimized_rccx_k1_ell1_fourier_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 79,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "h": 2
+    },
+    "compiled_qubits": 79,
+    "compiled_depth": 1,
+    "compiled_operations": 2,
+    "compiled_gate_counts": {
+      "u": 2
+    },
+    "cx_count": 0,
+    "u_count": 2,
+    "transpilation_seconds": 0.0033774170005926862
+  },
+  {
+    "job_id": "optimized_rccx_k2_ell2_preparation_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 81,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 5,
+    "source_gate_counts": {
+      "h": 4,
+      "x": 1
+    },
+    "compiled_qubits": 81,
+    "compiled_depth": 1,
+    "compiled_operations": 5,
+    "compiled_gate_counts": {
+      "u": 5
+    },
+    "cx_count": 0,
+    "u_count": 5,
+    "transpilation_seconds": 0.0013897080025344621
+  },
+  {
+    "job_id": "optimized_rccx_k2_ell2_preparation_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 81,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 5,
+    "source_gate_counts": {
+      "h": 4,
+      "x": 1
+    },
+    "compiled_qubits": 81,
+    "compiled_depth": 1,
+    "compiled_operations": 5,
+    "compiled_gate_counts": {
+      "u": 5
+    },
+    "cx_count": 0,
+    "u_count": 5,
+    "transpilation_seconds": 0.0034047919980366714
+  },
+  {
+    "job_id": "optimized_rccx_k2_ell2_fourier_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 81,
+    "source_clbits": 0,
+    "source_depth": 4,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "cp": 2,
+      "h": 4,
+      "swap": 2
+    },
+    "compiled_qubits": 81,
+    "compiled_depth": 10,
+    "compiled_operations": 20,
+    "compiled_gate_counts": {
+      "cx": 10,
+      "u": 10
+    },
+    "cx_count": 10,
+    "u_count": 10,
+    "transpilation_seconds": 0.0013130420011293609
+  },
+  {
+    "job_id": "optimized_rccx_k2_ell2_fourier_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 81,
+    "source_clbits": 0,
+    "source_depth": 4,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "cp": 2,
+      "h": 4,
+      "swap": 2
+    },
+    "compiled_qubits": 81,
+    "compiled_depth": 5,
+    "compiled_operations": 10,
+    "compiled_gate_counts": {
+      "cx": 4,
+      "u": 6
+    },
+    "cx_count": 4,
+    "u_count": 6,
+    "transpilation_seconds": 0.00409787500029779
+  },
+  {
+    "job_id": "optimized_rccx_k3_ell3_preparation_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 83,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 7,
+    "source_gate_counts": {
+      "h": 6,
+      "x": 1
+    },
+    "compiled_qubits": 83,
+    "compiled_depth": 1,
+    "compiled_operations": 7,
+    "compiled_gate_counts": {
+      "u": 7
+    },
+    "cx_count": 0,
+    "u_count": 7,
+    "transpilation_seconds": 0.0011620000004768372
+  },
+  {
+    "job_id": "optimized_rccx_k3_ell3_preparation_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 83,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 7,
+    "source_gate_counts": {
+      "h": 6,
+      "x": 1
+    },
+    "compiled_qubits": 83,
+    "compiled_depth": 1,
+    "compiled_operations": 7,
+    "compiled_gate_counts": {
+      "u": 7
+    },
+    "cx_count": 0,
+    "u_count": 7,
+    "transpilation_seconds": 0.00347558299836237
+  },
+  {
+    "job_id": "optimized_rccx_k3_ell3_fourier_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 83,
+    "source_clbits": 0,
+    "source_depth": 6,
+    "source_operations": 14,
+    "source_gate_counts": {
+      "cp": 6,
+      "h": 6,
+      "swap": 2
+    },
+    "compiled_qubits": 83,
+    "compiled_depth": 18,
+    "compiled_operations": 42,
+    "compiled_gate_counts": {
+      "cx": 18,
+      "u": 24
+    },
+    "cx_count": 18,
+    "u_count": 24,
+    "transpilation_seconds": 0.0016658339991408866
+  },
+  {
+    "job_id": "optimized_rccx_k3_ell3_fourier_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 83,
+    "source_clbits": 0,
+    "source_depth": 6,
+    "source_operations": 14,
+    "source_gate_counts": {
+      "cp": 6,
+      "h": 6,
+      "swap": 2
+    },
+    "compiled_qubits": 83,
+    "compiled_depth": 13,
+    "compiled_operations": 28,
+    "compiled_gate_counts": {
+      "cx": 12,
+      "u": 16
+    },
+    "cx_count": 12,
+    "u_count": 16,
+    "transpilation_seconds": 0.004304207999666687
+  },
+  {
+    "job_id": "optimized_rccx_k4_ell4_preparation_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 85,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 9,
+    "source_gate_counts": {
+      "h": 8,
+      "x": 1
+    },
+    "compiled_qubits": 85,
+    "compiled_depth": 1,
+    "compiled_operations": 9,
+    "compiled_gate_counts": {
+      "u": 9
+    },
+    "cx_count": 0,
+    "u_count": 9,
+    "transpilation_seconds": 0.0011761249988921918
+  },
+  {
+    "job_id": "optimized_rccx_k4_ell4_preparation_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 85,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 9,
+    "source_gate_counts": {
+      "h": 8,
+      "x": 1
+    },
+    "compiled_qubits": 85,
+    "compiled_depth": 1,
+    "compiled_operations": 9,
+    "compiled_gate_counts": {
+      "u": 9
+    },
+    "cx_count": 0,
+    "u_count": 9,
+    "transpilation_seconds": 0.00332229099876713
+  },
+  {
+    "job_id": "optimized_rccx_k4_ell4_fourier_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 85,
+    "source_clbits": 0,
+    "source_depth": 8,
+    "source_operations": 24,
+    "source_gate_counts": {
+      "cp": 12,
+      "h": 8,
+      "swap": 4
+    },
+    "compiled_qubits": 85,
+    "compiled_depth": 26,
+    "compiled_operations": 80,
+    "compiled_gate_counts": {
+      "cx": 36,
+      "u": 44
+    },
+    "cx_count": 36,
+    "u_count": 44,
+    "transpilation_seconds": 0.001419917000021087
+  },
+  {
+    "job_id": "optimized_rccx_k4_ell4_fourier_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 85,
+    "source_clbits": 0,
+    "source_depth": 8,
+    "source_operations": 24,
+    "source_gate_counts": {
+      "cp": 12,
+      "h": 8,
+      "swap": 4
+    },
+    "compiled_qubits": 85,
+    "compiled_depth": 21,
+    "compiled_operations": 56,
+    "compiled_gate_counts": {
+      "cx": 24,
+      "u": 32
+    },
+    "cx_count": 24,
+    "u_count": 32,
+    "transpilation_seconds": 0.004554917002678849
+  },
+  {
+    "job_id": "optimized_rccx_k5_ell5_preparation_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 87,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 11,
+    "source_gate_counts": {
+      "h": 10,
+      "x": 1
+    },
+    "compiled_qubits": 87,
+    "compiled_depth": 1,
+    "compiled_operations": 11,
+    "compiled_gate_counts": {
+      "u": 11
+    },
+    "cx_count": 0,
+    "u_count": 11,
+    "transpilation_seconds": 0.0012156659977335948
+  },
+  {
+    "job_id": "optimized_rccx_k5_ell5_preparation_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 87,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 11,
+    "source_gate_counts": {
+      "h": 10,
+      "x": 1
+    },
+    "compiled_qubits": 87,
+    "compiled_depth": 1,
+    "compiled_operations": 11,
+    "compiled_gate_counts": {
+      "u": 11
+    },
+    "cx_count": 0,
+    "u_count": 11,
+    "transpilation_seconds": 0.0034425829981046263
+  },
+  {
+    "job_id": "optimized_rccx_k5_ell5_fourier_L0_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 0,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 87,
+    "source_clbits": 0,
+    "source_depth": 10,
+    "source_operations": 34,
+    "source_gate_counts": {
+      "cp": 20,
+      "h": 10,
+      "swap": 4
+    },
+    "compiled_qubits": 87,
+    "compiled_depth": 34,
+    "compiled_operations": 122,
+    "compiled_gate_counts": {
+      "cx": 52,
+      "u": 70
+    },
+    "cx_count": 52,
+    "u_count": 70,
+    "transpilation_seconds": 0.0015153330023167655
+  },
+  {
+    "job_id": "optimized_rccx_k5_ell5_fourier_L2_seed42",
+    "architecture": "optimized_rccx",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "optimization_level": 2,
+    "seed": 42,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "measurement_status": "measured",
+    "compiler_scope": "standalone_stage",
+    "source_qubits": 87,
+    "source_clbits": 0,
+    "source_depth": 10,
+    "source_operations": 34,
+    "source_gate_counts": {
+      "cp": 20,
+      "h": 10,
+      "swap": 4
+    },
+    "compiled_qubits": 87,
+    "compiled_depth": 29,
+    "compiled_operations": 94,
+    "compiled_gate_counts": {
+      "cx": 40,
+      "u": 54
+    },
+    "cx_count": 40,
+    "u_count": 54,
+    "transpilation_seconds": 0.004701666999608278
+  }
+]

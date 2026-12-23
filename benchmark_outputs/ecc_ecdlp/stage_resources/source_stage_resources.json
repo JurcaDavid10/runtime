@@ -1,0 +1,538 @@
+[
+  {
+    "job_id": "baseline_k1_ell1_preparation",
+    "architecture": "baseline",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 76,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 3,
+    "source_gate_counts": {
+      "h": 2,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "baseline_k1_ell1_fourier",
+    "architecture": "baseline",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 76,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "h": 2
+    }
+  },
+  {
+    "job_id": "baseline_k1_ell1_measurement",
+    "architecture": "baseline",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 76,
+    "source_clbits": 2,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "measure": 2
+    }
+  },
+  {
+    "job_id": "baseline_k2_ell2_preparation",
+    "architecture": "baseline",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 78,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 5,
+    "source_gate_counts": {
+      "h": 4,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "baseline_k2_ell2_fourier",
+    "architecture": "baseline",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 78,
+    "source_clbits": 0,
+    "source_depth": 4,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "cp": 2,
+      "h": 4,
+      "swap": 2
+    }
+  },
+  {
+    "job_id": "baseline_k2_ell2_measurement",
+    "architecture": "baseline",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 78,
+    "source_clbits": 4,
+    "source_depth": 1,
+    "source_operations": 4,
+    "source_gate_counts": {
+      "measure": 4
+    }
+  },
+  {
+    "job_id": "baseline_k3_ell3_preparation",
+    "architecture": "baseline",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 80,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 7,
+    "source_gate_counts": {
+      "h": 6,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "baseline_k3_ell3_fourier",
+    "architecture": "baseline",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 80,
+    "source_clbits": 0,
+    "source_depth": 6,
+    "source_operations": 14,
+    "source_gate_counts": {
+      "cp": 6,
+      "h": 6,
+      "swap": 2
+    }
+  },
+  {
+    "job_id": "baseline_k3_ell3_measurement",
+    "architecture": "baseline",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 80,
+    "source_clbits": 6,
+    "source_depth": 1,
+    "source_operations": 6,
+    "source_gate_counts": {
+      "measure": 6
+    }
+  },
+  {
+    "job_id": "baseline_k4_ell4_preparation",
+    "architecture": "baseline",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 82,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 9,
+    "source_gate_counts": {
+      "h": 8,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "baseline_k4_ell4_fourier",
+    "architecture": "baseline",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 82,
+    "source_clbits": 0,
+    "source_depth": 8,
+    "source_operations": 24,
+    "source_gate_counts": {
+      "cp": 12,
+      "h": 8,
+      "swap": 4
+    }
+  },
+  {
+    "job_id": "baseline_k4_ell4_measurement",
+    "architecture": "baseline",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 82,
+    "source_clbits": 8,
+    "source_depth": 1,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "measure": 8
+    }
+  },
+  {
+    "job_id": "baseline_k5_ell5_preparation",
+    "architecture": "baseline",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 84,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 11,
+    "source_gate_counts": {
+      "h": 10,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "baseline_k5_ell5_fourier",
+    "architecture": "baseline",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 84,
+    "source_clbits": 0,
+    "source_depth": 10,
+    "source_operations": 34,
+    "source_gate_counts": {
+      "cp": 20,
+      "h": 10,
+      "swap": 4
+    }
+  },
+  {
+    "job_id": "baseline_k5_ell5_measurement",
+    "architecture": "baseline",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 84,
+    "source_clbits": 10,
+    "source_depth": 1,
+    "source_operations": 10,
+    "source_gate_counts": {
+      "measure": 10
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k1_ell1_preparation",
+    "architecture": "optimized_rccx",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 79,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 3,
+    "source_gate_counts": {
+      "h": 2,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k1_ell1_fourier",
+    "architecture": "optimized_rccx",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 79,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "h": 2
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k1_ell1_measurement",
+    "architecture": "optimized_rccx",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 79,
+    "source_clbits": 2,
+    "source_depth": 1,
+    "source_operations": 2,
+    "source_gate_counts": {
+      "measure": 2
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k2_ell2_preparation",
+    "architecture": "optimized_rccx",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 81,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 5,
+    "source_gate_counts": {
+      "h": 4,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k2_ell2_fourier",
+    "architecture": "optimized_rccx",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 81,
+    "source_clbits": 0,
+    "source_depth": 4,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "cp": 2,
+      "h": 4,
+      "swap": 2
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k2_ell2_measurement",
+    "architecture": "optimized_rccx",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 81,
+    "source_clbits": 4,
+    "source_depth": 1,
+    "source_operations": 4,
+    "source_gate_counts": {
+      "measure": 4
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k3_ell3_preparation",
+    "architecture": "optimized_rccx",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 83,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 7,
+    "source_gate_counts": {
+      "h": 6,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k3_ell3_fourier",
+    "architecture": "optimized_rccx",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 83,
+    "source_clbits": 0,
+    "source_depth": 6,
+    "source_operations": 14,
+    "source_gate_counts": {
+      "cp": 6,
+      "h": 6,
+      "swap": 2
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k3_ell3_measurement",
+    "architecture": "optimized_rccx",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 83,
+    "source_clbits": 6,
+    "source_depth": 1,
+    "source_operations": 6,
+    "source_gate_counts": {
+      "measure": 6
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k4_ell4_preparation",
+    "architecture": "optimized_rccx",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 85,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 9,
+    "source_gate_counts": {
+      "h": 8,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k4_ell4_fourier",
+    "architecture": "optimized_rccx",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 85,
+    "source_clbits": 0,
+    "source_depth": 8,
+    "source_operations": 24,
+    "source_gate_counts": {
+      "cp": 12,
+      "h": 8,
+      "swap": 4
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k4_ell4_measurement",
+    "architecture": "optimized_rccx",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 85,
+    "source_clbits": 8,
+    "source_depth": 1,
+    "source_operations": 8,
+    "source_gate_counts": {
+      "measure": 8
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k5_ell5_preparation",
+    "architecture": "optimized_rccx",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "preparation",
+    "measurement_status": "measured",
+    "source_qubits": 87,
+    "source_clbits": 0,
+    "source_depth": 1,
+    "source_operations": 11,
+    "source_gate_counts": {
+      "h": 10,
+      "x": 1
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k5_ell5_fourier",
+    "architecture": "optimized_rccx",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "fourier",
+    "measurement_status": "measured",
+    "source_qubits": 87,
+    "source_clbits": 0,
+    "source_depth": 10,
+    "source_operations": 34,
+    "source_gate_counts": {
+      "cp": 20,
+      "h": 10,
+      "swap": 4
+    }
+  },
+  {
+    "job_id": "optimized_rccx_k5_ell5_measurement",
+    "architecture": "optimized_rccx",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "qiskit_version": "2.1.2",
+    "stage": "measurement",
+    "measurement_status": "measured",
+    "source_qubits": 87,
+    "source_clbits": 10,
+    "source_depth": 1,
+    "source_operations": 10,
+    "source_gate_counts": {
+      "measure": 10
+    }
+  }
+]

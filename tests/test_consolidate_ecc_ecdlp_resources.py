@@ -281,3 +281,18 @@ def test_output_manifest_integrity(tmp_path):
 def test_existing_output_directory_rejected(tmp_path):
     with pytest.raises(FileExistsError):
         run_study(ROOT, tmp_path)
+
+
+def test_csv_line_endings(tmp_path):
+    from consolidate_ecc_ecdlp_resources import write_dataset
+
+    write_dataset(
+        tmp_path,
+        "sample",
+        [{"value": 1}, {"value": 2}],
+    )
+
+    raw = (tmp_path / "sample.csv").read_bytes()
+
+    assert raw == b"value\n1\n2\n"
+    assert b"\r\n" not in raw

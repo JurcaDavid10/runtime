@@ -891,7 +891,7 @@ def write_dataset(directory, name, rows):
     ))
 
     with csv_path.open("w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer = csv.DictWriter(handle, fieldnames=fields, lineterminator="\n")
 
         writer.writeheader()
 

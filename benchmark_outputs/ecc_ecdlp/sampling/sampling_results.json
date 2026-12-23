@@ -1,0 +1,257 @@
+{
+  "method": "conditional_scalar_statevector_multinomial",
+  "domain_size": 32,
+  "public_key": [
+    0,
+    6
+  ],
+  "max_reference_probability_error": 2.0816681711721685e-17,
+  "theoretical": {
+    "domain_size": 32,
+    "verified_candidate_probability": 0.7569571754746108,
+    "uninformative_probability": 0.05664062499999997,
+    "rejected_candidate_probability": 0.18640219952538892
+  },
+  "runs": [
+    {
+      "shots": 100,
+      "verified_count": 73,
+      "rejected_count": 20,
+      "uninformative_count": 7,
+      "verified_candidate_probability": 0.73,
+      "rejected_candidate_probability": 0.2,
+      "uninformative_probability": 0.07,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 73
+      },
+      "seed": 42,
+      "distinct_samples": 52
+    },
+    {
+      "shots": 100,
+      "verified_count": 72,
+      "rejected_count": 19,
+      "uninformative_count": 9,
+      "verified_candidate_probability": 0.72,
+      "rejected_candidate_probability": 0.19,
+      "uninformative_probability": 0.09,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 72
+      },
+      "seed": 101,
+      "distinct_samples": 50
+    },
+    {
+      "shots": 100,
+      "verified_count": 80,
+      "rejected_count": 16,
+      "uninformative_count": 4,
+      "verified_candidate_probability": 0.8,
+      "rejected_candidate_probability": 0.16,
+      "uninformative_probability": 0.04,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 80
+      },
+      "seed": 202,
+      "distinct_samples": 45
+    },
+    {
+      "shots": 100,
+      "verified_count": 82,
+      "rejected_count": 14,
+      "uninformative_count": 4,
+      "verified_candidate_probability": 0.82,
+      "rejected_candidate_probability": 0.14,
+      "uninformative_probability": 0.04,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 82
+      },
+      "seed": 303,
+      "distinct_samples": 45
+    },
+    {
+      "shots": 100,
+      "verified_count": 76,
+      "rejected_count": 20,
+      "uninformative_count": 4,
+      "verified_candidate_probability": 0.76,
+      "rejected_candidate_probability": 0.2,
+      "uninformative_probability": 0.04,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 76
+      },
+      "seed": 404,
+      "distinct_samples": 53
+    },
+    {
+      "shots": 1000,
+      "verified_count": 736,
+      "rejected_count": 200,
+      "uninformative_count": 64,
+      "verified_candidate_probability": 0.736,
+      "rejected_candidate_probability": 0.2,
+      "uninformative_probability": 0.064,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 736
+      },
+      "seed": 42,
+      "distinct_samples": 193
+    },
+    {
+      "shots": 1000,
+      "verified_count": 740,
+      "rejected_count": 187,
+      "uninformative_count": 73,
+      "verified_candidate_probability": 0.74,
+      "rejected_candidate_probability": 0.187,
+      "uninformative_probability": 0.073,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 740
+      },
+      "seed": 101,
+      "distinct_samples": 181
+    },
+    {
+      "shots": 1000,
+      "verified_count": 762,
+      "rejected_count": 177,
+      "uninformative_count": 61,
+      "verified_candidate_probability": 0.762,
+      "rejected_candidate_probability": 0.177,
+      "uninformative_probability": 0.061,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 762
+      },
+      "seed": 202,
+      "distinct_samples": 178
+    },
+    {
+      "shots": 1000,
+      "verified_count": 753,
+      "rejected_count": 190,
+      "uninformative_count": 57,
+      "verified_candidate_probability": 0.753,
+      "rejected_candidate_probability": 0.19,
+      "uninformative_probability": 0.057,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 753
+      },
+      "seed": 303,
+      "distinct_samples": 186
+    },
+    {
+      "shots": 1000,
+      "verified_count": 766,
+      "rejected_count": 174,
+      "uninformative_count": 60,
+      "verified_candidate_probability": 0.766,
+      "rejected_candidate_probability": 0.174,
+      "uninformative_probability": 0.06,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 766
+      },
+      "seed": 404,
+      "distinct_samples": 184
+    },
+    {
+      "shots": 10000,
+      "verified_count": 7610,
+      "rejected_count": 1833,
+      "uninformative_count": 557,
+      "verified_candidate_probability": 0.761,
+      "rejected_candidate_probability": 0.1833,
+      "uninformative_probability": 0.0557,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 7610
+      },
+      "seed": 42,
+      "distinct_samples": 591
+    },
+    {
+      "shots": 10000,
+      "verified_count": 7681,
+      "rejected_count": 1812,
+      "uninformative_count": 507,
+      "verified_candidate_probability": 0.7681,
+      "rejected_candidate_probability": 0.1812,
+      "uninformative_probability": 0.0507,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 7681
+      },
+      "seed": 101,
+      "distinct_samples": 589
+    },
+    {
+      "shots": 10000,
+      "verified_count": 7569,
+      "rejected_count": 1863,
+      "uninformative_count": 568,
+      "verified_candidate_probability": 0.7569,
+      "rejected_candidate_probability": 0.1863,
+      "uninformative_probability": 0.0568,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 7569
+      },
+      "seed": 202,
+      "distinct_samples": 591
+    },
+    {
+      "shots": 10000,
+      "verified_count": 7622,
+      "rejected_count": 1823,
+      "uninformative_count": 555,
+      "verified_candidate_probability": 0.7622,
+      "rejected_candidate_probability": 0.1823,
+      "uninformative_probability": 0.0555,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 7622
+      },
+      "seed": 303,
+      "distinct_samples": 596
+    },
+    {
+      "shots": 10000,
+      "verified_count": 7618,
+      "rejected_count": 1817,
+      "uninformative_count": 565,
+      "verified_candidate_probability": 0.7618,
+      "rejected_candidate_probability": 0.1817,
+      "uninformative_probability": 0.0565,
+      "recovered_scalar": 7,
+      "recovered": true,
+      "verified_candidates": {
+        "7": 7618
+      },
+      "seed": 404,
+      "distinct_samples": 584
+    }
+  ]
+}

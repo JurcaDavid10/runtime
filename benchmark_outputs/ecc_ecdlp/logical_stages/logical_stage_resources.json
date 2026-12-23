@@ -1,0 +1,518 @@
+[
+  {
+    "job_id": "qft_width1_eps0.01",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "epsilon_per_rotation": 0.01,
+    "required_denominators": [],
+    "missing_denominators": [],
+    "qft_logical_qubits": 2,
+    "preparation_clifford_count": 3,
+    "measurement_operations": 2,
+    "status": "validated",
+    "qft_t_count": 0,
+    "qft_t_depth": 0,
+    "qft_clifford_count": 2,
+    "qft_magic_states": 0,
+    "qft_gate_counts": {
+      "h": 2
+    },
+    "single_register_operator_error": 0.0,
+    "rotation_error_bound": 0.0,
+    "two_register_operator_error_bound": 0.0,
+    "rotation_counts": {},
+    "profiling_seconds": 0.00034225000126753,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width2_eps0.01",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "epsilon_per_rotation": 0.01,
+    "required_denominators": [
+      4
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 4,
+    "preparation_clifford_count": 5,
+    "measurement_operations": 4,
+    "status": "validated",
+    "qft_t_count": 6,
+    "qft_t_depth": 3,
+    "qft_clifford_count": 10,
+    "qft_magic_states": 6,
+    "qft_gate_counts": {
+      "cx": 4,
+      "h": 4,
+      "swap": 2,
+      "t": 2,
+      "tdg": 4
+    },
+    "single_register_operator_error": 1.4168636733637398e-16,
+    "rotation_error_bound": 6.661338147750939e-16,
+    "two_register_operator_error_bound": 2.8337273467274796e-16,
+    "rotation_counts": {
+      "4": 6
+    },
+    "profiling_seconds": 0.0010456669988343492,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width3_eps0.01",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "epsilon_per_rotation": 0.01,
+    "required_denominators": [
+      4,
+      8
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 6,
+    "preparation_clifford_count": 7,
+    "measurement_operations": 6,
+    "status": "validated",
+    "qft_t_count": 2880,
+    "qft_t_depth": 1438,
+    "qft_clifford_count": 2396,
+    "qft_magic_states": 2880,
+    "qft_gate_counts": {
+      "cx": 12,
+      "h": 2382,
+      "swap": 2,
+      "t": 1438,
+      "tdg": 1442
+    },
+    "single_register_operator_error": 0.006668677747338077,
+    "rotation_error_bound": 0.015122453707361191,
+    "two_register_operator_error_bound": 0.013337355494676155,
+    "rotation_counts": {
+      "4": 12,
+      "8": 6
+    },
+    "profiling_seconds": 0.04058858299686108,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width4_eps0.01",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "epsilon_per_rotation": 0.01,
+    "required_denominators": [
+      4,
+      8,
+      16
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 8,
+    "preparation_clifford_count": 9,
+    "measurement_operations": 8,
+    "status": "validated",
+    "qft_t_count": 8586,
+    "qft_t_depth": 3332,
+    "qft_clifford_count": 7092,
+    "qft_magic_states": 8586,
+    "qft_gate_counts": {
+      "cx": 24,
+      "h": 7064,
+      "swap": 4,
+      "t": 4290,
+      "tdg": 4296
+    },
+    "single_register_operator_error": 0.021917018058319353,
+    "rotation_error_bound": 0.07197587576084148,
+    "two_register_operator_error_bound": 0.043834036116638705,
+    "rotation_counts": {
+      "4": 18,
+      "8": 12,
+      "16": 6
+    },
+    "profiling_seconds": 0.07938054199985345,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width5_eps0.01",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "epsilon_per_rotation": 0.01,
+    "required_denominators": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 10,
+    "preparation_clifford_count": 11,
+    "measurement_operations": 10,
+    "status": "validated",
+    "qft_t_count": 17628,
+    "qft_t_depth": 5472,
+    "qft_clifford_count": 14574,
+    "qft_magic_states": 17628,
+    "qft_gate_counts": {
+      "cx": 40,
+      "h": 14530,
+      "swap": 4,
+      "t": 8810,
+      "tdg": 8818
+    },
+    "single_register_operator_error": 0.030575857217385122,
+    "rotation_error_bound": 0.14162221182528723,
+    "two_register_operator_error_bound": 0.061151714434770243,
+    "rotation_counts": {
+      "4": 24,
+      "8": 18,
+      "16": 12,
+      "32": 6
+    },
+    "profiling_seconds": 0.13269929099988076,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width1_eps0.001",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "epsilon_per_rotation": 0.001,
+    "required_denominators": [],
+    "missing_denominators": [],
+    "qft_logical_qubits": 2,
+    "preparation_clifford_count": 3,
+    "measurement_operations": 2,
+    "status": "validated",
+    "qft_t_count": 0,
+    "qft_t_depth": 0,
+    "qft_clifford_count": 2,
+    "qft_magic_states": 0,
+    "qft_gate_counts": {
+      "h": 2
+    },
+    "single_register_operator_error": 0.0,
+    "rotation_error_bound": 0.0,
+    "two_register_operator_error_bound": 0.0,
+    "rotation_counts": {},
+    "profiling_seconds": 0.000912750001589302,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width2_eps0.001",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "epsilon_per_rotation": 0.001,
+    "required_denominators": [
+      4
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 4,
+    "preparation_clifford_count": 5,
+    "measurement_operations": 4,
+    "status": "validated",
+    "qft_t_count": 6,
+    "qft_t_depth": 3,
+    "qft_clifford_count": 10,
+    "qft_magic_states": 6,
+    "qft_gate_counts": {
+      "cx": 4,
+      "h": 4,
+      "swap": 2,
+      "t": 2,
+      "tdg": 4
+    },
+    "single_register_operator_error": 1.4168636733637398e-16,
+    "rotation_error_bound": 6.661338147750939e-16,
+    "two_register_operator_error_bound": 2.8337273467274796e-16,
+    "rotation_counts": {
+      "4": 6
+    },
+    "profiling_seconds": 0.0010930839998763986,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width3_eps0.001",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "epsilon_per_rotation": 0.001,
+    "required_denominators": [
+      4,
+      8
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 6,
+    "preparation_clifford_count": 7,
+    "measurement_operations": 6,
+    "status": "validated",
+    "qft_t_count": 16020,
+    "qft_t_depth": 8008,
+    "qft_clifford_count": 13256,
+    "qft_magic_states": 16020,
+    "qft_gate_counts": {
+      "cx": 12,
+      "h": 13242,
+      "swap": 2,
+      "t": 8008,
+      "tdg": 8012
+    },
+    "single_register_operator_error": 0.002196884006276385,
+    "rotation_error_bound": 0.004758814793438992,
+    "two_register_operator_error_bound": 0.00439376801255277,
+    "rotation_counts": {
+      "4": 12,
+      "8": 6
+    },
+    "profiling_seconds": 0.21126012500099023,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width4_eps0.001",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "epsilon_per_rotation": 0.001,
+    "required_denominators": [
+      4,
+      8,
+      16
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 8,
+    "preparation_clifford_count": 9,
+    "measurement_operations": 8,
+    "status": "validated",
+    "qft_t_count": 48402,
+    "qft_t_depth": 18860,
+    "qft_clifford_count": 40020,
+    "qft_magic_states": 48402,
+    "qft_gate_counts": {
+      "cx": 24,
+      "h": 39992,
+      "swap": 4,
+      "t": 24198,
+      "tdg": 24204
+    },
+    "single_register_operator_error": 0.006911220437420026,
+    "rotation_error_bound": 0.015218172904667062,
+    "two_register_operator_error_bound": 0.013822440874840051,
+    "rotation_counts": {
+      "4": 18,
+      "8": 12,
+      "16": 6
+    },
+    "profiling_seconds": 0.46110745800251607,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width5_eps0.001",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "epsilon_per_rotation": 0.001,
+    "required_denominators": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 10,
+    "preparation_clifford_count": 11,
+    "measurement_operations": 10,
+    "status": "validated",
+    "qft_t_count": 96864,
+    "qft_t_depth": 29712,
+    "qft_clifford_count": 79722,
+    "qft_magic_states": 96864,
+    "qft_gate_counts": {
+      "cx": 40,
+      "h": 79678,
+      "swap": 4,
+      "t": 48428,
+      "tdg": 48436
+    },
+    "single_register_operator_error": 0.010553761636679163,
+    "rotation_error_bound": 0.02842628955864346,
+    "two_register_operator_error_bound": 0.021107523273358325,
+    "rotation_counts": {
+      "4": 24,
+      "8": 18,
+      "16": 12,
+      "32": 6
+    },
+    "profiling_seconds": 0.6745315000007395,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width1_eps0.0001",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "epsilon_per_rotation": 0.0001,
+    "required_denominators": [],
+    "missing_denominators": [],
+    "qft_logical_qubits": 2,
+    "preparation_clifford_count": 3,
+    "measurement_operations": 2,
+    "status": "validated",
+    "qft_t_count": 0,
+    "qft_t_depth": 0,
+    "qft_clifford_count": 2,
+    "qft_magic_states": 0,
+    "qft_gate_counts": {
+      "h": 2
+    },
+    "single_register_operator_error": 0.0,
+    "rotation_error_bound": 0.0,
+    "two_register_operator_error_bound": 0.0,
+    "rotation_counts": {},
+    "profiling_seconds": 0.0002736669994192198,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width2_eps0.0001",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "epsilon_per_rotation": 0.0001,
+    "required_denominators": [
+      4
+    ],
+    "missing_denominators": [],
+    "qft_logical_qubits": 4,
+    "preparation_clifford_count": 5,
+    "measurement_operations": 4,
+    "status": "validated",
+    "qft_t_count": 6,
+    "qft_t_depth": 3,
+    "qft_clifford_count": 10,
+    "qft_magic_states": 6,
+    "qft_gate_counts": {
+      "cx": 4,
+      "h": 4,
+      "swap": 2,
+      "t": 2,
+      "tdg": 4
+    },
+    "single_register_operator_error": 1.4168636733637398e-16,
+    "rotation_error_bound": 6.661338147750939e-16,
+    "two_register_operator_error_bound": 2.8337273467274796e-16,
+    "rotation_counts": {
+      "4": 6
+    },
+    "profiling_seconds": 0.0010291670005244669,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width3_eps0.0001",
+    "k_bits": 3,
+    "ell_bits": 3,
+    "total_scalar_bits": 6,
+    "epsilon_per_rotation": 0.0001,
+    "required_denominators": [
+      4,
+      8
+    ],
+    "missing_denominators": [
+      8
+    ],
+    "qft_logical_qubits": 6,
+    "preparation_clifford_count": 7,
+    "measurement_operations": 6,
+    "status": "unmet_precision",
+    "qft_t_count": null,
+    "qft_t_depth": null,
+    "qft_clifford_count": null,
+    "qft_magic_states": null,
+    "qft_gate_counts": null,
+    "single_register_operator_error": null,
+    "rotation_error_bound": null,
+    "two_register_operator_error_bound": null,
+    "rotation_counts": null,
+    "profiling_seconds": null,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width4_eps0.0001",
+    "k_bits": 4,
+    "ell_bits": 4,
+    "total_scalar_bits": 8,
+    "epsilon_per_rotation": 0.0001,
+    "required_denominators": [
+      4,
+      8,
+      16
+    ],
+    "missing_denominators": [
+      8,
+      16
+    ],
+    "qft_logical_qubits": 8,
+    "preparation_clifford_count": 9,
+    "measurement_operations": 8,
+    "status": "unmet_precision",
+    "qft_t_count": null,
+    "qft_t_depth": null,
+    "qft_clifford_count": null,
+    "qft_magic_states": null,
+    "qft_gate_counts": null,
+    "single_register_operator_error": null,
+    "rotation_error_bound": null,
+    "two_register_operator_error_bound": null,
+    "rotation_counts": null,
+    "profiling_seconds": null,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  },
+  {
+    "job_id": "qft_width5_eps0.0001",
+    "k_bits": 5,
+    "ell_bits": 5,
+    "total_scalar_bits": 10,
+    "epsilon_per_rotation": 0.0001,
+    "required_denominators": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "missing_denominators": [
+      8,
+      16,
+      32
+    ],
+    "qft_logical_qubits": 10,
+    "preparation_clifford_count": 11,
+    "measurement_operations": 10,
+    "status": "unmet_precision",
+    "qft_t_count": null,
+    "qft_t_depth": null,
+    "qft_clifford_count": null,
+    "qft_magic_states": null,
+    "qft_gate_counts": null,
+    "single_register_operator_error": null,
+    "rotation_error_bound": null,
+    "two_register_operator_error_bound": null,
+    "rotation_counts": null,
+    "profiling_seconds": null,
+    "count_method": "independent_scalar_qft_composition",
+    "error_method": "phase_aligned_operator_norm"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "operation": "ecdlp_mod17",
+  "stage": "logical_stage_profiling",
+  "qiskit_version": "2.1.2",
+  "precision_levels": [
+    0.01,
+    0.001,
+    0.0001
+  ],
+  "widths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "expected_configurations": 15,
+  "validated_configurations": 12,
+  "unmet_precision_configurations": 3,
+  "full_arithmetic_circuit_constructed": false,
+  "calibration_path": "benchmark_outputs/ecc_ecdlp/rotation_synthesis/rotation_calibration.json",
+  "calibration_sha256": "e16e79c101a9bb9eb68d01066586e364efcce92b9f3149736f9f2821575a8bac",
+  "output_sha256": {
+    "logical_stage_resources.json": "fd1a1ba6dcadf1e6fcbfdab9cc5bb39fd6bf0f0926f750126023ad37bad39c8e",
+    "logical_stage_resources.csv": "35a149d0acd3ef2192f4c52696cdf6ea706d3e11897867396c9c9241143da221"
+  }
+}

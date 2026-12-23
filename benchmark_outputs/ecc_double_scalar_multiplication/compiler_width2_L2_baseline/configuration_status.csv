@@ -1,0 +1,2 @@
+job_id,architecture,k_bits,ell_bits,total_scalar_bits,optimization_level,seed,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+baseline_k2_ell2_L2_seed42,baseline,2,2,4,2,42,aborted_memory_guard,aborted_memory_guard,-9,89.77092108299985,6452117504,6011174912,1800.0,Worker RSS exceeded memory limit: 6.009 GiB > 6.000 GiB.,jobs/baseline_k2_ell2_L2_seed42/result.json,jobs/baseline_k2_ell2_L2_seed42/worker.log

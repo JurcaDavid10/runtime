@@ -1,0 +1,2 @@
+Compiling optimized_rccx_k2_ell2_L0_seed42 in basis ['u', 'cx']
+Q=81 | depth=8570403 | ops=12828042 | CX=4374824 | time=28.8749s

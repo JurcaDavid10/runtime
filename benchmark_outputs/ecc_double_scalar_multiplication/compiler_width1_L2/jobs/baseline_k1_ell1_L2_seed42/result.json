@@ -1,0 +1,36 @@
+{
+  "operation": "ec_double_scalar_multiplication",
+  "architecture": "baseline",
+  "optimization_level": 2,
+  "seed": 42,
+  "source_qubits": 76,
+  "source_depth": 90276,
+  "source_operations": 111840,
+  "compiled_qubits": 76,
+  "compiled_depth": 4780630,
+  "compiled_operations": 5620285,
+  "cx_count": 2617262,
+  "u_count": 3003023,
+  "two_qubit_depth": 2479478,
+  "transpilation_seconds": 61.04686070800017,
+  "job_id": "baseline_k1_ell1_L2_seed42",
+  "k_bits": 1,
+  "ell_bits": 1,
+  "total_scalar_bits": 2,
+  "field_modulus": 17,
+  "curve_order": 19,
+  "base_g": [
+    5,
+    1
+  ],
+  "base_q": [
+    0,
+    6
+  ],
+  "point_bits": 11,
+  "basis_gates": [
+    "u",
+    "cx"
+  ],
+  "qiskit_version": "2.1.2"
+}

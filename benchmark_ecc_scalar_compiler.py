@@ -197,6 +197,12 @@ def validate_compiler_result(row, job, reference):
         if row[key] != reference[key]:
             raise ValueError(f"Construction reference mismatch: {key}")
 
+    validate_compiler_metrics(row)
+
+
+def validate_compiler_metrics(row):
+    """Validate compiler metrics in the u/CX basis."""
+
     for key in ("compiled_qubits", "compiled_depth", "compiled_operations"):
         if type(row[key]) is not int or row[key] <= 0:
             raise ValueError(f"Invalid compiler metric: {key}")

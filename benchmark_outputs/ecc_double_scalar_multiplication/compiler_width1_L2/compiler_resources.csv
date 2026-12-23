@@ -1,0 +1,3 @@
+job_id,operation,architecture,k_bits,ell_bits,total_scalar_bits,field_modulus,curve_order,base_g,base_q,point_bits,basis_gates,qiskit_version,optimization_level,seed,source_qubits,source_depth,source_operations,compiled_qubits,compiled_depth,compiled_operations,cx_count,u_count,two_qubit_depth,transpilation_seconds
+baseline_k1_ell1_L2_seed42,ec_double_scalar_multiplication,baseline,1,1,2,17,19,"[5, 1]","[0, 6]",11,"[""u"", ""cx""]",2.1.2,2,42,76,90276,111840,76,4780630,5620285,2617262,3003023,2479478,61.04686070800017
+optimized_rccx_k1_ell1_L2_seed42,ec_double_scalar_multiplication,optimized_rccx,1,1,2,17,19,"[5, 1]","[0, 6]",11,"[""u"", ""cx""]",2.1.2,2,42,79,470660,627808,79,3172150,4118358,1913546,2204812,1684375,131.96262095800012

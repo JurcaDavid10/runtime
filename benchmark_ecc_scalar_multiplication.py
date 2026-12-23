@@ -225,14 +225,16 @@ def run_construction_plan(
     worker_arguments,
     publish_progress,
     validate_worker_result,
+    manifest_metadata=None,
 ):
-    """Execute a construction benchmark using isolated guarded workers."""
+    """Execute a benchmark using isolated guarded workers."""
 
     output_dir = Path(output_dir).resolve()
     # Do not silently overwrite an earlier experimental dataset.
     output_dir.mkdir(parents=True, exist_ok=False)
 
     manifest = {
+        **(manifest_metadata or {}),
         "schema_version": 1,
         "operation": operation,
         "profile": profile,

@@ -1,0 +1,64 @@
+{
+  "stage": "compiler",
+  "basis_gates": [
+    "u",
+    "cx"
+  ],
+  "construction_reference": "benchmark_outputs/ecc_double_scalar_multiplication/consolidated_construction/construction_resources.json",
+  "construction_reference_sha256": "71bcb1da360a963d28eba59939907a184e3c2c8d4c0ec02e0fe3834ee86d4625",
+  "schema_version": 1,
+  "operation": "ec_double_scalar_multiplication",
+  "profile": "smoke",
+  "started_utc": "2026-12-23T15:35:19.401225+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.10.22",
+  "guard_limits": {
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "timeout_seconds": 1800.0,
+    "poll_interval_seconds": 0.1
+  },
+  "session_budget_seconds": 3600.0,
+  "status": "measurements_complete",
+  "jobs": [
+    {
+      "job_id": "baseline_k1_ell1_L0_seed42",
+      "architecture": "baseline",
+      "k_bits": 1,
+      "ell_bits": 1,
+      "total_scalar_bits": 2,
+      "optimization_level": 0,
+      "seed": 42,
+      "status": "measured",
+      "result_file": "jobs/baseline_k1_ell1_L0_seed42/result.json",
+      "log_file": "jobs/baseline_k1_ell1_L0_seed42/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 53.55357358299989,
+      "peak_rss_bytes": 2355757056,
+      "minimum_available_bytes": 6603440128,
+      "reason": null,
+      "guard_status": "completed"
+    },
+    {
+      "job_id": "optimized_rccx_k1_ell1_L0_seed42",
+      "architecture": "optimized_rccx",
+      "k_bits": 1,
+      "ell_bits": 1,
+      "total_scalar_bits": 2,
+      "optimization_level": 0,
+      "seed": 42,
+      "status": "measured",
+      "result_file": "jobs/optimized_rccx_k1_ell1_L0_seed42/result.json",
+      "log_file": "jobs/optimized_rccx_k1_ell1_L0_seed42/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 87.38287595899965,
+      "peak_rss_bytes": 3716120576,
+      "minimum_available_bytes": 6418055168,
+      "reason": null,
+      "guard_status": "completed"
+    }
+  ],
+  "finished_utc": "2026-12-23T15:37:40.360977+00:00"
+}

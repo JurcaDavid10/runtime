@@ -1,0 +1,248 @@
+[
+  {
+    "operation": "ec_double_scalar_multiplication",
+    "architecture": "baseline",
+    "optimization_level": 0,
+    "seed": 42,
+    "source_qubits": 76,
+    "source_depth": 90276,
+    "source_operations": 111840,
+    "compiled_qubits": 76,
+    "compiled_depth": 5554386,
+    "compiled_operations": 7200740,
+    "cx_count": 2632692,
+    "u_count": 4568048,
+    "two_qubit_depth": 2494488,
+    "transpilation_seconds": 12.05107954200048,
+    "job_id": "baseline_k1_ell1_L0_seed42",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "point_bits": 11,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2",
+    "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_smoke_first",
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "peak_rss_bytes": 2355757056,
+    "elapsed_seconds": 53.55357358299989
+  },
+  {
+    "operation": "ec_double_scalar_multiplication",
+    "architecture": "optimized_rccx",
+    "optimization_level": 0,
+    "seed": 42,
+    "source_qubits": 79,
+    "source_depth": 470660,
+    "source_operations": 627808,
+    "compiled_qubits": 79,
+    "compiled_depth": 4284685,
+    "compiled_operations": 6413780,
+    "cx_count": 2187252,
+    "u_count": 4226528,
+    "two_qubit_depth": 1864853,
+    "transpilation_seconds": 14.66076320799948,
+    "job_id": "optimized_rccx_k1_ell1_L0_seed42",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "point_bits": 11,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2",
+    "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_smoke_first",
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "peak_rss_bytes": 3716120576,
+    "elapsed_seconds": 87.38287595899965
+  },
+  {
+    "operation": "ec_double_scalar_multiplication",
+    "architecture": "baseline",
+    "optimization_level": 2,
+    "seed": 42,
+    "source_qubits": 76,
+    "source_depth": 90276,
+    "source_operations": 111840,
+    "compiled_qubits": 76,
+    "compiled_depth": 4780630,
+    "compiled_operations": 5620285,
+    "cx_count": 2617262,
+    "u_count": 3003023,
+    "two_qubit_depth": 2479478,
+    "transpilation_seconds": 61.04686070800017,
+    "job_id": "baseline_k1_ell1_L2_seed42",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "point_bits": 11,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2",
+    "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width1_L2",
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "peak_rss_bytes": 4063297536,
+    "elapsed_seconds": 93.12683366700003
+  },
+  {
+    "operation": "ec_double_scalar_multiplication",
+    "architecture": "optimized_rccx",
+    "optimization_level": 2,
+    "seed": 42,
+    "source_qubits": 79,
+    "source_depth": 470660,
+    "source_operations": 627808,
+    "compiled_qubits": 79,
+    "compiled_depth": 3172150,
+    "compiled_operations": 4118358,
+    "cx_count": 1913546,
+    "u_count": 2204812,
+    "two_qubit_depth": 1684375,
+    "transpilation_seconds": 131.96262095800012,
+    "job_id": "optimized_rccx_k1_ell1_L2_seed42",
+    "k_bits": 1,
+    "ell_bits": 1,
+    "total_scalar_bits": 2,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "point_bits": 11,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2",
+    "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width1_L2",
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "peak_rss_bytes": 5244059648,
+    "elapsed_seconds": 191.27630562500053
+  },
+  {
+    "operation": "ec_double_scalar_multiplication",
+    "architecture": "baseline",
+    "optimization_level": 0,
+    "seed": 42,
+    "source_qubits": 78,
+    "source_depth": 180546,
+    "source_operations": 223684,
+    "compiled_qubits": 78,
+    "compiled_depth": 11109778,
+    "compiled_operations": 14401963,
+    "cx_count": 5265714,
+    "u_count": 9136249,
+    "two_qubit_depth": 4989444,
+    "transpilation_seconds": 24.810870541999975,
+    "job_id": "baseline_k2_ell2_L0_seed42",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "point_bits": 11,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2",
+    "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width2_L0",
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "peak_rss_bytes": 4916166656,
+    "elapsed_seconds": 107.43456920799963
+  },
+  {
+    "operation": "ec_double_scalar_multiplication",
+    "architecture": "optimized_rccx",
+    "optimization_level": 0,
+    "seed": 42,
+    "source_qubits": 81,
+    "source_depth": 941314,
+    "source_operations": 1255620,
+    "compiled_qubits": 81,
+    "compiled_depth": 8570403,
+    "compiled_operations": 12828042,
+    "cx_count": 4374824,
+    "u_count": 8453218,
+    "two_qubit_depth": 3730159,
+    "transpilation_seconds": 28.904708541999753,
+    "job_id": "optimized_rccx_k2_ell2_L0_seed42",
+    "k_bits": 2,
+    "ell_bits": 2,
+    "total_scalar_bits": 4,
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "point_bits": 11,
+    "basis_gates": [
+      "u",
+      "cx"
+    ],
+    "qiskit_version": "2.1.2",
+    "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width2_L0_retry_7gib",
+    "memory_limit_bytes": 7516192768,
+    "reserve_bytes": 2147483648,
+    "peak_rss_bytes": 6503464960,
+    "elapsed_seconds": 157.28866658400057
+  }
+]

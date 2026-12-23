@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "operation": "ec_double_scalar_multiplication",
+  "stage": "compiler",
+  "status": "validated_partial_compiler_dataset",
+  "basis_gates": [
+    "u",
+    "cx"
+  ],
+  "construction_reference": "benchmark_outputs/ecc_double_scalar_multiplication/consolidated_construction/construction_resources.json",
+  "construction_reference_sha256": "71bcb1da360a963d28eba59939907a184e3c2c8d4c0ec02e0fe3834ee86d4625",
+  "planned_configurations": 20,
+  "measured_configurations": 6,
+  "total_attempts": 8,
+  "memory_aborted_attempts": 2,
+  "deferred_configurations": 13,
+  "l0_prediction_model": {
+    "method": "width1_linear_scaling",
+    "calibration_width": 1,
+    "held_out_metric_checks": 10,
+    "maximum_observed_relative_error_percent": 0.012144254440628402,
+    "limitation": "Predictions beyond measured widths are unvalidated extrapolations. No L2 predictions are generated."
+  },
+  "sources": [
+    {
+      "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_smoke_first",
+      "status": "measurements_complete",
+      "guard_limits": {
+        "memory_limit_bytes": 6442450944,
+        "reserve_bytes": 2147483648,
+        "timeout_seconds": 1800.0,
+        "poll_interval_seconds": 0.1
+      },
+      "attempts": 2,
+      "measurements": 2,
+      "file_sha256": {
+        "experiment_manifest.json": "55054e95278bb36841ae92cd66e746fe1e7f9ca87ab44a1ff446f2e3e44b0ff4",
+        "compiler_resources.json": "46da4387d9c8cd87157d1120dbdb3e6efceed1d0818e0eb4328f42cc0dd5f49c",
+        "compiler_resources.csv": "c2ccd8ea771c86bf2babe724a6f74f8ae0b58cbc09e555276cd47c0fefa92919",
+        "configuration_status.csv": "60043f9409a8f8cdac216b552453f127bebc398b25e1a491598f569405e3c296",
+        "jobs/baseline_k1_ell1_L0_seed42/result.json": "6095cfdc6e14bd64d47925b8958477b3ccd8d54a172f94dff1a9ff0d19877a27",
+        "jobs/baseline_k1_ell1_L0_seed42/worker.log": "f2b31ca80d21d17fa66b2767dc67127e5131d8773d32539352823b443920bf2f",
+        "jobs/optimized_rccx_k1_ell1_L0_seed42/result.json": "8e13d1a1aa9db9c619701bb735fc6126560d018944f1f67dc1eeaefb3f24bc01",
+        "jobs/optimized_rccx_k1_ell1_L0_seed42/worker.log": "0aa2f291f4f9acc9cc5ad00f3656c6c7824a6c9d3c6311b283a95c21bfe43448"
+      }
+    },
+    {
+      "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width1_L2",
+      "status": "measurements_complete",
+      "guard_limits": {
+        "memory_limit_bytes": 6442450944,
+        "reserve_bytes": 2147483648,
+        "timeout_seconds": 1800.0,
+        "poll_interval_seconds": 0.1
+      },
+      "attempts": 2,
+      "measurements": 2,
+      "file_sha256": {
+        "experiment_manifest.json": "73ed5382a00c1aca16b1ac8327343a9fe3bd23fe397889ba6fe444e188d88703",
+        "compiler_resources.json": "6704c55c63f401c54354a328ece06099c136d7d5e2ee8fcf2d13016560df61aa",
+        "compiler_resources.csv": "7095c4d20e923ebb6da3b60bcd719207cce1ed4f9b8748b42ee7334072581f48",
+        "configuration_status.csv": "34baaf1681893651a7b49c6e9b55beb5015f452955b7998e19edf9ac278b50b6",
+        "jobs/baseline_k1_ell1_L2_seed42/result.json": "7dad50ceddec441a1b98a00244158196bef544b89a260c9e5cf6e5aa0e698307",
+        "jobs/baseline_k1_ell1_L2_seed42/worker.log": "15de4b80b71c3039a5d0498d4190f1736c267691aa064f9e46bb8c27bea154c1",
+        "jobs/optimized_rccx_k1_ell1_L2_seed42/result.json": "203a778db114e3b6bc4299dda4feda04a544d936410a340a77696db0202b8197",
+        "jobs/optimized_rccx_k1_ell1_L2_seed42/worker.log": "5b64aa5fdf6a5bdc052f9a4ac6c3481f943f692d3e164b4dcbcb63ac39179134"
+      }
+    },
+    {
+      "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width2_L0",
+      "status": "finished_with_unmeasured_configurations",
+      "guard_limits": {
+        "memory_limit_bytes": 6442450944,
+        "reserve_bytes": 2147483648,
+        "timeout_seconds": 1800.0,
+        "poll_interval_seconds": 0.1
+      },
+      "attempts": 2,
+      "measurements": 1,
+      "file_sha256": {
+        "experiment_manifest.json": "eae63ca66a3b146955d7dcdb4613e0fec43bd5e578b73a8833321da10ddbd969",
+        "compiler_resources.json": "9666bca87f85bffd276f37c1b37e4a3b6b2b87273f0b15298d2287d7be14ef83",
+        "compiler_resources.csv": "0e193bd7bde4b1571bcaddaf2a2fa63cf3101e2c0b3461a01962738d316523ee",
+        "configuration_status.csv": "8ab4ddefb4ef28fc31ed87c43f788d21c608aca47c9a3a9b3850dc5014ebc5ca",
+        "jobs/baseline_k2_ell2_L0_seed42/result.json": "75118771a5eb48e3f508b695ca26fea43812bb726517e81b553dc75d918399d6",
+        "jobs/baseline_k2_ell2_L0_seed42/worker.log": "0ed6e4f40e751647db017ec426ff5a4e37a1515c99b3132ada49dd63b60abf58",
+        "jobs/optimized_rccx_k2_ell2_L0_seed42/result.json": "a33d19d7d1595e11a53a20d27fb219fdc0056fcfef8d0e8465c432f61acc8afa",
+        "jobs/optimized_rccx_k2_ell2_L0_seed42/worker.log": "9a4f0adcb29f3add4f5498570cdbbce026a505497d0b5b29bea05f115499f576"
+      }
+    },
+    {
+      "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width2_L0_retry_7gib",
+      "status": "measurements_complete",
+      "guard_limits": {
+        "memory_limit_bytes": 7516192768,
+        "reserve_bytes": 2147483648,
+        "timeout_seconds": 1800.0,
+        "poll_interval_seconds": 0.1
+      },
+      "attempts": 1,
+      "measurements": 1,
+      "file_sha256": {
+        "experiment_manifest.json": "a125a3393412b985e0980c20a7331b9ef9152a4498768a155195ae2287129291",
+        "compiler_resources.json": "5178845a53bc90fefe6e5f62d48d8faccd55623b9b9a1c8d7af4397242d33089",
+        "compiler_resources.csv": "28916b02970d9c73e64ba9175a70c1062871c23cb681c7aa90737aaeff011670",
+        "configuration_status.csv": "793b2653dfaf9e7559114df50add4c5a047004bb7a13788eb4a893045c905ae1",
+        "jobs/optimized_rccx_k2_ell2_L0_seed42/result.json": "76fbcf081ffe447529ca053c81206615f7704bfe5f171495c3c92e4dfad5c1a0",
+        "jobs/optimized_rccx_k2_ell2_L0_seed42/worker.log": "cf6063129a313c8afdbcceef04f7f886484754bef96a4853bf01a31253fe3ceb"
+      }
+    },
+    {
+      "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/compiler_width2_L2_baseline",
+      "status": "finished_with_unmeasured_configurations",
+      "guard_limits": {
+        "memory_limit_bytes": 6442450944,
+        "reserve_bytes": 2147483648,
+        "timeout_seconds": 1800.0,
+        "poll_interval_seconds": 0.1
+      },
+      "attempts": 1,
+      "measurements": 0,
+      "file_sha256": {
+        "experiment_manifest.json": "af4fa70aa3e90524ad5b42879a8b68b623d9fdec103763c5f41e58468e8d51b3",
+        "compiler_resources.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "compiler_resources.csv": "42a1f207120265582236cdf5b307a73a952d7b21599d212aa1f95da730f41f3d",
+        "configuration_status.csv": "68324fc0ebbaee09f8e87cf54f35e8e47b3384bfd402c11512989d3cdc2ebf77",
+        "jobs/baseline_k2_ell2_L2_seed42/worker.log": "6c09ce68b34acc957fc5d5c569243c1ac58e4f6cdf9245f0be1a0ce15cc117b1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Compiling baseline_k1_ell1_L0_seed42 in basis ['u', 'cx']
+Q=76 | depth=5554386 | ops=7200740 | CX=2632692 | time=12.0511s

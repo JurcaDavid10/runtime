@@ -1,0 +1,2 @@
+job_id,architecture,k_bits,ell_bits,total_scalar_bits,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+optimized_rccx_k5_ell5,optimized_rccx,5,5,10,measured,completed,0,107.82597887500015,6645923840,6021283840,1800.0,,jobs/optimized_rccx_k5_ell5/result.json,jobs/optimized_rccx_k5_ell5/worker.log

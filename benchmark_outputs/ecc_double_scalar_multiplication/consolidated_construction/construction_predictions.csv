@@ -1,0 +1,11 @@
+job_id,architecture,k_bits,ell_bits,translation_count,translator_source_operations,constant_loading_gates,predicted_source_operations,measured_source_operations,absolute_error,gate_histogram_match,is_calibration
+baseline_k1_ell1,baseline,1,1,2,55915,10,111840,111840,0,True,True
+optimized_rccx_k1_ell1,optimized_rccx,1,1,2,313899,10,627808,627808,0,True,True
+baseline_k2_ell2,baseline,2,2,4,55915,24,223684,223684,0,True,False
+optimized_rccx_k2_ell2,optimized_rccx,2,2,4,313899,24,1255620,1255620,0,True,False
+baseline_k3_ell3,baseline,3,3,6,55915,40,335530,335530,0,True,False
+optimized_rccx_k3_ell3,optimized_rccx,3,3,6,313899,40,1883434,1883434,0,True,False
+baseline_k4_ell4,baseline,4,4,8,55915,58,447378,447378,0,True,False
+optimized_rccx_k4_ell4,optimized_rccx,4,4,8,313899,58,2511250,2511250,0,True,False
+baseline_k5_ell5,baseline,5,5,10,55915,78,559228,559228,0,True,False
+optimized_rccx_k5_ell5,optimized_rccx,5,5,10,313899,78,3139068,3139068,0,True,False

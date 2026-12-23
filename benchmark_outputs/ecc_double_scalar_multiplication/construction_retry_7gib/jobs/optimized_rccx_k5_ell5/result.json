@@ -1,0 +1,50 @@
+{
+  "job_id": "optimized_rccx_k5_ell5",
+  "architecture": "optimized_rccx",
+  "k_bits": 5,
+  "ell_bits": 5,
+  "total_scalar_bits": 10,
+  "field_modulus": 17,
+  "curve_order": 19,
+  "base_g": [
+    5,
+    1
+  ],
+  "base_q": [
+    0,
+    6
+  ],
+  "point_bits": 11,
+  "qiskit_version": "2.1.2",
+  "source_qubits": 87,
+  "source_depth": 2353278,
+  "source_operations": 3139068,
+  "source_gate_counts": {
+    "ccx": 388160,
+    "cswap": 110,
+    "cx": 5640,
+    "mcx": 1000,
+    "mcx_o0": 40960,
+    "mcx_o1": 42560,
+    "mcx_o10": 5120,
+    "mcx_o11": 2880,
+    "mcx_o12": 2240,
+    "mcx_o13": 1600,
+    "mcx_o14": 3840,
+    "mcx_o15": 1600,
+    "mcx_o16": 1600,
+    "mcx_o2": 12480,
+    "mcx_o3": 13440,
+    "mcx_o4": 5440,
+    "mcx_o5": 5440,
+    "mcx_o6": 4800,
+    "mcx_o7": 7680,
+    "mcx_o8": 5440,
+    "mcx_o9": 3520,
+    "rccx": 668160,
+    "rccx_dg": 668160,
+    "x": 1247198
+  },
+  "construction_seconds": 93.92096666599991,
+  "metric_extraction_seconds": 5.6896905840003456
+}

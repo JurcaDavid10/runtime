@@ -1,0 +1,50 @@
+{
+  "job_id": "baseline_k3_ell3",
+  "architecture": "baseline",
+  "k_bits": 3,
+  "ell_bits": 3,
+  "total_scalar_bits": 6,
+  "field_modulus": 17,
+  "curve_order": 19,
+  "base_g": [
+    5,
+    1
+  ],
+  "base_q": [
+    0,
+    6
+  ],
+  "point_bits": 11,
+  "qiskit_version": "2.1.2",
+  "source_qubits": 80,
+  "source_depth": 270816,
+  "source_operations": 335530,
+  "source_gate_counts": {
+    "ccx": 10176,
+    "ccx_o1": 44544,
+    "cswap": 66,
+    "cx": 3384,
+    "mcx": 600,
+    "mcx_o0": 24576,
+    "mcx_o1": 78432,
+    "mcx_o10": 3072,
+    "mcx_o11": 1728,
+    "mcx_o12": 1344,
+    "mcx_o13": 42720,
+    "mcx_o14": 2304,
+    "mcx_o15": 960,
+    "mcx_o16": 960,
+    "mcx_o2": 7488,
+    "mcx_o29": 41760,
+    "mcx_o3": 8064,
+    "mcx_o4": 3264,
+    "mcx_o5": 45024,
+    "mcx_o6": 2880,
+    "mcx_o7": 4608,
+    "mcx_o8": 3264,
+    "mcx_o9": 2112,
+    "x": 2200
+  },
+  "construction_seconds": 3.1331262499998047,
+  "metric_extraction_seconds": 0.7475269999995362
+}

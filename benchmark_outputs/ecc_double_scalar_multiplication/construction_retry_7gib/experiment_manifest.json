@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "ec_double_scalar_multiplication",
+  "profile": "full_width",
+  "started_utc": "2026-12-23T15:20:27.332935+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.10.22",
+  "guard_limits": {
+    "memory_limit_bytes": 7516192768,
+    "reserve_bytes": 2147483648,
+    "timeout_seconds": 1800.0,
+    "poll_interval_seconds": 0.1
+  },
+  "session_budget_seconds": 3600.0,
+  "status": "measurements_complete",
+  "jobs": [
+    {
+      "job_id": "optimized_rccx_k5_ell5",
+      "architecture": "optimized_rccx",
+      "k_bits": 5,
+      "ell_bits": 5,
+      "total_scalar_bits": 10,
+      "status": "measured",
+      "result_file": "jobs/optimized_rccx_k5_ell5/result.json",
+      "log_file": "jobs/optimized_rccx_k5_ell5/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 107.82597887500015,
+      "peak_rss_bytes": 6645923840,
+      "minimum_available_bytes": 6021283840,
+      "reason": null,
+      "guard_status": "completed"
+    }
+  ],
+  "finished_utc": "2026-12-23T15:22:15.181043+00:00"
+}

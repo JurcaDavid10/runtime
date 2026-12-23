@@ -194,13 +194,47 @@ def validate_result(result, job):
 
 
 def run_construction(profile, output_dir, limits, session_budget_seconds):
+    """Run the original single-scalar construction benchmark."""
+
+    return run_construction_plan(
+        profile,
+        output_dir,
+        limits,
+        session_budget_seconds,
+        operation="ec_scalar_multiplication",
+        jobs=make_plan(profile),
+        worker_script=Path(__file__),
+        worker_arguments=lambda job: [
+            job["architecture"],
+            str(job["scalar_bits"]),
+        ],
+        publish_progress=save_progress,
+        validate_worker_result=validate_result,
+    )
+
+
+def run_construction_plan(
+    profile,
+    output_dir,
+    limits,
+    session_budget_seconds,
+    *,
+    operation,
+    jobs,
+    worker_script,
+    worker_arguments,
+    publish_progress,
+    validate_worker_result,
+):
+    """Execute a construction benchmark using isolated guarded workers."""
+
     output_dir = Path(output_dir).resolve()
     # Do not silently overwrite an earlier experimental dataset.
     output_dir.mkdir(parents=True, exist_ok=False)
 
     manifest = {
         "schema_version": 1,
-        "operation": "ec_scalar_multiplication",
+        "operation": operation,
         "profile": profile,
         "started_utc": datetime.now(timezone.utc).isoformat(),
         "platform": platform.platform(),
@@ -215,14 +249,14 @@ def run_construction(profile, output_dir, limits, session_budget_seconds):
                 "result_file": f"jobs/{job['job_id']}/result.json",
                 "log_file": f"jobs/{job['job_id']}/worker.log",
             }
-            for job in make_plan(profile)
+            for job in jobs
         ],
     }
 
     rows = []
-    save_progress(output_dir, manifest, rows)
+    publish_progress(output_dir, manifest, rows)
     started = perf_counter()
-    script = Path(__file__).resolve()
+    script = Path(worker_script).resolve()
 
     for job in manifest["jobs"]:
         remaining = session_budget_seconds - (perf_counter() - started)
@@ -232,7 +266,7 @@ def run_construction(profile, output_dir, limits, session_budget_seconds):
                 status="skipped_policy",
                 reason="Session time budget exhausted.",
             )
-            save_progress(output_dir, manifest, rows)
+            publish_progress(output_dir, manifest, rows)
             continue
 
         job_limits = replace(
@@ -245,14 +279,14 @@ def run_construction(profile, output_dir, limits, session_budget_seconds):
         result_file.parent.mkdir(parents=True, exist_ok=True)
 
         job["status"] = "running"
-        save_progress(output_dir, manifest, rows)
+        publish_progress(output_dir, manifest, rows)
         print(f"Running {job['job_id']}...", flush=True)
 
         try:
             guard = run_guarded(
                 command=[
                     sys.executable, "-u", str(script), "_worker",
-                    job["architecture"], str(job["scalar_bits"]),
+                    *worker_arguments(job),
                     str(result_file),
                 ],
                 log_path=output_dir / job["log_file"],
@@ -262,7 +296,7 @@ def run_construction(profile, output_dir, limits, session_budget_seconds):
         except KeyboardInterrupt:
             job.update(status="interrupted", reason="Controller interrupted.")
             manifest["status"] = "interrupted"
-            save_progress(output_dir, manifest, rows)
+            publish_progress(output_dir, manifest, rows)
             return 130
 
         job.update(asdict(guard))
@@ -271,14 +305,14 @@ def run_construction(profile, output_dir, limits, session_budget_seconds):
         if guard.status == "completed":
             try:
                 result = json.loads(result_file.read_text(encoding="utf-8"))
-                validate_result(result, job)
+                validate_worker_result(result, job)
             except (OSError, ValueError, TypeError) as exc:
                 job.update(status="failed_result", reason=str(exc))
             else:
                 job["status"] = "measured"
                 rows.append(result)
 
-        save_progress(output_dir, manifest, rows)
+        publish_progress(output_dir, manifest, rows)
 
         print(
             f"{job['job_id']}: {job['status']}"
@@ -292,7 +326,7 @@ def run_construction(profile, output_dir, limits, session_budget_seconds):
         else "finished_with_unmeasured_configurations"
     )
     manifest["finished_utc"] = datetime.now(timezone.utc).isoformat()
-    save_progress(output_dir, manifest, rows)
+    publish_progress(output_dir, manifest, rows)
 
     print(f"Measured: {len(rows)}/{len(manifest['jobs'])}")
     print(f"Output directory: {output_dir}")

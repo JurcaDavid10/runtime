@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "operation": "ec_double_scalar_multiplication",
+  "status": "validated",
+  "unique_configurations": 10,
+  "total_attempts": 11,
+  "validated_gate_histograms": 10,
+  "calibration_configurations": 2,
+  "sources": [
+    {
+      "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/construction_first",
+      "status": "finished_with_unmeasured_configurations",
+      "guard_limits": {
+        "memory_limit_bytes": 6442450944,
+        "reserve_bytes": 2147483648,
+        "timeout_seconds": 1800.0,
+        "poll_interval_seconds": 0.1
+      },
+      "attempts": 10,
+      "measurements": 9,
+      "file_sha256": {
+        "experiment_manifest.json": "54b122e947e41c75c9e8ae89ba7811adc4816b716e30bd4334ccfe60e5d301e7",
+        "construction_resources.json": "4d63edddf515e6bffba28ec915c4faefb265579a72e4fbaabf5fb790b4a2149d",
+        "construction_resources.csv": "7e64fe13cdc474f7e4ff62c00596e69eade05c342e9a0868d9ec9b5cc73cd4f7",
+        "configuration_status.csv": "0f6291e7bfd005a29070b9365bce1c097f3afb53b95d3075a4b2bfe8cfec0d88",
+        "jobs/baseline_k1_ell1/result.json": "07fed3a51b5f3a2845c756959fa95a879052e8756420ab0fc41c98caefd48104",
+        "jobs/optimized_rccx_k1_ell1/result.json": "f50985427c16fd77d137f9ab7f029eabe45997f1acd3aa992773ef91c327c17b",
+        "jobs/baseline_k2_ell2/result.json": "a864f8d984213ddd6d633c922d1ee25626f41aaecbc735af6905f07c4492d4f2",
+        "jobs/optimized_rccx_k2_ell2/result.json": "da668e48761fee0d8273d6d3e8571bddda6e685c0e4df931ffd7836568cb3b48",
+        "jobs/baseline_k3_ell3/result.json": "354ad644f8ba55290abad22b2b41a7b444004bb53c2d7ff8f99aee26f0a61b9e",
+        "jobs/optimized_rccx_k3_ell3/result.json": "bf633f77923284101182326e9b047b12930c2741819ad6872598103e85e9002f",
+        "jobs/baseline_k4_ell4/result.json": "f36b3a40bdde5393b9e063c254e5b0d1cca031daa4ecd294550a67bb8e732d3d",
+        "jobs/optimized_rccx_k4_ell4/result.json": "01ad842762a6eb055c425113225a1299b13484fbe8a5893a4c2c8c61687a6f89",
+        "jobs/baseline_k5_ell5/result.json": "2f17cd9d7f3953ad75c873ec5f23c73df4f5bd91d896806e332ce98d9685b861"
+      }
+    },
+    {
+      "source_run": "benchmark_outputs/ecc_double_scalar_multiplication/construction_retry_7gib",
+      "status": "measurements_complete",
+      "guard_limits": {
+        "memory_limit_bytes": 7516192768,
+        "reserve_bytes": 2147483648,
+        "timeout_seconds": 1800.0,
+        "poll_interval_seconds": 0.1
+      },
+      "attempts": 1,
+      "measurements": 1,
+      "file_sha256": {
+        "experiment_manifest.json": "3738676c58bd0d5e61617bdda1832a2b93844f20fc0c4234d8bc34f1834007db",
+        "construction_resources.json": "0fdedcd629ceb17c147ef729c527ddf5ea1718d0b05a4e6dffb73316ee1a36b8",
+        "construction_resources.csv": "9f2e3529a32d99cd62e4461885818f05945b86ec302e1102062a04f28bcbec53",
+        "configuration_status.csv": "48dda092c78f63886778815c42e8908b120891d96ec191d20dd8f5cd2edfcd1a",
+        "jobs/optimized_rccx_k5_ell5/result.json": "8b6a465bea5fdc0bf88d6e13c4949dfbd1345f4181b5a12b27a5106b61472f2d"
+      }
+    }
+  ]
+}

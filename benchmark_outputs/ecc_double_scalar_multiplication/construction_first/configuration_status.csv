@@ -1,0 +1,11 @@
+job_id,architecture,k_bits,ell_bits,total_scalar_bits,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+baseline_k1_ell1,baseline,1,1,2,measured,completed,0,2.639553832999809,132120576,7594213376,1800.0,,jobs/baseline_k1_ell1/result.json,jobs/baseline_k1_ell1/worker.log
+optimized_rccx_k1_ell1,optimized_rccx,1,1,2,measured,completed,0,37.16502000000037,2425487360,6805094400,1800.0,,jobs/optimized_rccx_k1_ell1/result.json,jobs/optimized_rccx_k1_ell1/worker.log
+baseline_k2_ell2,baseline,2,2,4,measured,completed,0,3.386009374999958,165658624,7966457856,1800.0,,jobs/baseline_k2_ell2/result.json,jobs/baseline_k2_ell2/worker.log
+optimized_rccx_k2_ell2,optimized_rccx,2,2,4,measured,completed,0,54.15792420800062,3528949760,6681477120,1800.0,,jobs/optimized_rccx_k2_ell2/result.json,jobs/optimized_rccx_k2_ell2/worker.log
+baseline_k3_ell3,baseline,3,3,6,measured,completed,0,4.261353625000083,198508544,8440217600,1800.0,,jobs/baseline_k3_ell3/result.json,jobs/baseline_k3_ell3/worker.log
+optimized_rccx_k3_ell3,optimized_rccx,3,3,6,measured,completed,0,72.28950149999946,4414930944,6534250496,1800.0,,jobs/optimized_rccx_k3_ell3/result.json,jobs/optimized_rccx_k3_ell3/worker.log
+baseline_k4_ell4,baseline,4,4,8,measured,completed,0,5.231236333000197,231161856,9765896192,1800.0,,jobs/baseline_k4_ell4/result.json,jobs/baseline_k4_ell4/worker.log
+optimized_rccx_k4_ell4,optimized_rccx,4,4,8,measured,completed,0,89.57703045900053,5524013056,6333349888,1800.0,,jobs/optimized_rccx_k4_ell4/result.json,jobs/optimized_rccx_k4_ell4/worker.log
+baseline_k5_ell5,baseline,5,5,10,measured,completed,0,6.134149874999821,263061504,6597246976,1800.0,,jobs/baseline_k5_ell5/result.json,jobs/baseline_k5_ell5/worker.log
+optimized_rccx_k5_ell5,optimized_rccx,5,5,10,aborted_memory_guard,aborted_memory_guard,-9,105.69892837499992,6463307776,6129483776,1800.0,Worker RSS exceeded memory limit: 6.019 GiB > 6.000 GiB.,jobs/optimized_rccx_k5_ell5/result.json,jobs/optimized_rccx_k5_ell5/worker.log

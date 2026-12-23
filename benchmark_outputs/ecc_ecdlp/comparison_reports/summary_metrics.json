@@ -1,0 +1,137 @@
+{
+  "operation": "ecdlp_mod17",
+  "field_modulus": 17,
+  "curve_order": 19,
+  "report_precision": 0.001,
+  "source_configurations": 10,
+  "compiler_status_counts": {
+    "composed_measured_components": 6,
+    "unmeasured_no_prediction": 8,
+    "composed_l0_extrapolation": 6
+  },
+  "logical_status_counts": {
+    "validated": 48,
+    "unmet_precision": 12
+  },
+  "full_width_principal_comparisons": [
+    {
+      "epsilon_per_rotation": 0.01,
+      "baseline_policy": "ccx_chain",
+      "optimized_policy": "rccx_chain",
+      "baseline": {
+        "logical_qubits": 87,
+        "t_count": 18431478,
+        "t_depth_lower_bound": 9428150,
+        "t_depth_upper_bound": 9433622,
+        "clifford_count": 23311083,
+        "magic_states": 18431478
+      },
+      "optimized_rccx": {
+        "logical_qubits": 90,
+        "t_count": 12189558,
+        "t_depth_lower_bound": 7284130,
+        "t_depth_upper_bound": 7289602,
+        "clifford_count": 17069163,
+        "magic_states": 12189558
+      },
+      "reduction_percent": {
+        "logical_qubits": -3.4482758620689653,
+        "t_count": 33.86554241607754,
+        "t_depth_lower_bound": 22.74062249752072,
+        "t_depth_upper_bound": 22.727431733007744,
+        "clifford_count": 26.776619516133163,
+        "magic_states": 33.86554241607754
+      },
+      "baseline_fourier_overhead_percent": 0.09573228846764799,
+      "optimized_fourier_overhead_percent": 0.144825019532646,
+      "fourier_operator_error_bound": 0.061151714434770243
+    },
+    {
+      "epsilon_per_rotation": 0.001,
+      "baseline_policy": "ccx_chain",
+      "optimized_policy": "rccx_chain",
+      "baseline": {
+        "logical_qubits": 87,
+        "t_count": 18510714,
+        "t_depth_lower_bound": 9428150,
+        "t_depth_upper_bound": 9457862,
+        "clifford_count": 23376231,
+        "magic_states": 18510714
+      },
+      "optimized_rccx": {
+        "logical_qubits": 90,
+        "t_count": 12268794,
+        "t_depth_lower_bound": 7284130,
+        "t_depth_upper_bound": 7313842,
+        "clifford_count": 17134311,
+        "magic_states": 12268794
+      },
+      "reduction_percent": {
+        "logical_qubits": -3.4482758620689653,
+        "t_count": 33.72057933583761,
+        "t_depth_lower_bound": 22.74062249752072,
+        "t_depth_upper_bound": 22.669182527721382,
+        "clifford_count": 26.701994859650387,
+        "magic_states": 33.72057933583761
+      },
+      "baseline_fourier_overhead_percent": 0.5260388240373415,
+      "optimized_fourier_overhead_percent": 0.7957982012712856,
+      "fourier_operator_error_bound": 0.021107523273358325
+    }
+  ],
+  "sampling_method": "conditional_scalar_statevector_multinomial",
+  "sampling_runs": 15,
+  "sampling_total_shots": 55500,
+  "sampling_verified_recoveries": 15,
+  "sampling_reference_error": 2.0816681711721685e-17,
+  "sampling_theoretical_probabilities": {
+    "verified": 0.7569571754746108,
+    "rejected": 0.18640219952538892,
+    "uninformative": 0.05664062499999997
+  },
+  "sampling_summary": [
+    {
+      "shots_per_run": 100,
+      "runs": 5,
+      "total_shots": 500,
+      "verified_recoveries": 5,
+      "verified_frequency_min": 0.72,
+      "verified_frequency_max": 0.82,
+      "verified_probability": 0.766,
+      "rejected_probability": 0.178,
+      "uninformative_probability": 0.056
+    },
+    {
+      "shots_per_run": 1000,
+      "runs": 5,
+      "total_shots": 5000,
+      "verified_recoveries": 5,
+      "verified_frequency_min": 0.736,
+      "verified_frequency_max": 0.766,
+      "verified_probability": 0.7514,
+      "rejected_probability": 0.1856,
+      "uninformative_probability": 0.063
+    },
+    {
+      "shots_per_run": 10000,
+      "runs": 5,
+      "total_shots": 50000,
+      "verified_recoveries": 5,
+      "verified_frequency_min": 0.7569,
+      "verified_frequency_max": 0.7681,
+      "verified_probability": 0.762,
+      "rejected_probability": 0.18296,
+      "uninformative_probability": 0.05504
+    }
+  ],
+  "limitations": [
+    "Toy curve over the field of order 17.",
+    "Compiler resources describe separately compiled stages.",
+    "Missing L0 oracle metrics are extrapolated.",
+    "Missing L2 metrics are not estimated.",
+    "Logical T-depth is represented by bounds.",
+    "Fourier synthesis precision is validated numerically.",
+    "Sampling uses conditional scalar statevectors.",
+    "No full arithmetic statevector or hardware execution."
+  ]
+}

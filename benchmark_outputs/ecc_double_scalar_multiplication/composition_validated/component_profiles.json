@@ -1,0 +1,526 @@
+[
+  {
+    "job_id": "baseline_ccx_chain",
+    "architecture": "baseline",
+    "mcx_policy": "ccx_chain",
+    "method": "independent_translator_max_plus_dependency_transfer",
+    "qiskit_version": "2.1.2",
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_point": [
+      5,
+      1
+    ],
+    "arithmetic_width": 74,
+    "addend_offset": 11,
+    "point_bits": 11,
+    "addends": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "encoded_addends": [
+      37,
+      102,
+      35,
+      237,
+      362
+    ],
+    "construction_seconds": 1.2534753330000967,
+    "source_qubits": 75,
+    "source_depth": 45140,
+    "source_operations": 55915,
+    "source_gate_counts": {
+      "ccx": 1696,
+      "ccx_o1": 7424,
+      "cswap": 11,
+      "cx": 564,
+      "mcx": 100,
+      "mcx_o0": 4096,
+      "mcx_o1": 13072,
+      "mcx_o10": 512,
+      "mcx_o11": 288,
+      "mcx_o12": 224,
+      "mcx_o13": 7120,
+      "mcx_o14": 384,
+      "mcx_o15": 160,
+      "mcx_o16": 160,
+      "mcx_o2": 1248,
+      "mcx_o29": 6960,
+      "mcx_o3": 1344,
+      "mcx_o4": 544,
+      "mcx_o5": 7504,
+      "mcx_o6": 480,
+      "mcx_o7": 768,
+      "mcx_o8": 544,
+      "mcx_o9": 352,
+      "x": 360
+    },
+    "lowered_qubits": 78,
+    "lowered_depth": 335625,
+    "lowered_operations": 488235,
+    "added_clean_ancillas": 3,
+    "logical_qubits": 78,
+    "t_count": 1841385,
+    "t_depth": 942815,
+    "clifford_count": 2329642,
+    "magic_states": 1841385,
+    "gate_counts": {
+      "cx": 1578916,
+      "h": 526110,
+      "t": 1052220,
+      "tdg": 789165,
+      "x": 224616
+    },
+    "decomposition_method": "exact_recursive_gate_definitions",
+    "lowering_seconds": 1.5486472920001688,
+    "profiling_seconds": 15.779999750999195,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "addends_q": [
+      [
+        0,
+        6
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        14
+      ]
+    ],
+    "encoded_addends_q": [
+      192,
+      41,
+      199,
+      517,
+      454
+    ]
+  },
+  {
+    "job_id": "baseline_rccx_chain",
+    "architecture": "baseline",
+    "mcx_policy": "rccx_chain",
+    "method": "independent_translator_max_plus_dependency_transfer",
+    "qiskit_version": "2.1.2",
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_point": [
+      5,
+      1
+    ],
+    "arithmetic_width": 74,
+    "addend_offset": 11,
+    "point_bits": 11,
+    "addends": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "encoded_addends": [
+      37,
+      102,
+      35,
+      237,
+      362
+    ],
+    "construction_seconds": 1.2199348750000354,
+    "source_qubits": 75,
+    "source_depth": 45140,
+    "source_operations": 55915,
+    "source_gate_counts": {
+      "ccx": 1696,
+      "ccx_o1": 7424,
+      "cswap": 11,
+      "cx": 564,
+      "mcx": 100,
+      "mcx_o0": 4096,
+      "mcx_o1": 13072,
+      "mcx_o10": 512,
+      "mcx_o11": 288,
+      "mcx_o12": 224,
+      "mcx_o13": 7120,
+      "mcx_o14": 384,
+      "mcx_o15": 160,
+      "mcx_o16": 160,
+      "mcx_o2": 1248,
+      "mcx_o29": 6960,
+      "mcx_o3": 1344,
+      "mcx_o4": 544,
+      "mcx_o5": 7504,
+      "mcx_o6": 480,
+      "mcx_o7": 768,
+      "mcx_o8": 544,
+      "mcx_o9": 352,
+      "x": 360
+    },
+    "lowered_qubits": 78,
+    "lowered_depth": 335625,
+    "lowered_operations": 488235,
+    "added_clean_ancillas": 3,
+    "logical_qubits": 78,
+    "t_count": 1217193,
+    "t_depth": 753704,
+    "clifford_count": 1705450,
+    "magic_states": 1217193,
+    "gate_counts": {
+      "cx": 954724,
+      "h": 526110,
+      "t": 636092,
+      "tdg": 581101,
+      "x": 224616
+    },
+    "decomposition_method": "exact_recursive_gate_definitions",
+    "lowering_seconds": 4.2455927089995384,
+    "profiling_seconds": 12.442403958000796,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "addends_q": [
+      [
+        0,
+        6
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        14
+      ]
+    ],
+    "encoded_addends_q": [
+      192,
+      41,
+      199,
+      517,
+      454
+    ]
+  },
+  {
+    "job_id": "optimized_rccx_ccx_chain",
+    "architecture": "optimized_rccx",
+    "mcx_policy": "ccx_chain",
+    "method": "independent_translator_max_plus_dependency_transfer",
+    "qiskit_version": "2.1.2",
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_point": [
+      5,
+      1
+    ],
+    "arithmetic_width": 77,
+    "addend_offset": 11,
+    "point_bits": 11,
+    "addends": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "encoded_addends": [
+      37,
+      102,
+      35,
+      237,
+      362
+    ],
+    "construction_seconds": 16.232982207999157,
+    "source_qubits": 78,
+    "source_depth": 235332,
+    "source_operations": 313899,
+    "source_gate_counts": {
+      "ccx": 38816,
+      "cswap": 11,
+      "cx": 564,
+      "mcx": 100,
+      "mcx_o0": 4096,
+      "mcx_o1": 4256,
+      "mcx_o10": 512,
+      "mcx_o11": 288,
+      "mcx_o12": 224,
+      "mcx_o13": 160,
+      "mcx_o14": 384,
+      "mcx_o15": 160,
+      "mcx_o16": 160,
+      "mcx_o2": 1248,
+      "mcx_o3": 1344,
+      "mcx_o4": 544,
+      "mcx_o5": 544,
+      "mcx_o6": 480,
+      "mcx_o7": 768,
+      "mcx_o8": 544,
+      "mcx_o9": 352,
+      "rccx": 66816,
+      "rccx_dg": 66816,
+      "x": 124712
+    },
+    "lowered_qubits": 81,
+    "lowered_depth": 324627,
+    "lowered_operations": 488235,
+    "added_clean_ancillas": 3,
+    "logical_qubits": 81,
+    "t_count": 1440489,
+    "t_depth": 788929,
+    "clifford_count": 1928746,
+    "magic_states": 1440489,
+    "gate_counts": {
+      "cx": 1178020,
+      "h": 526110,
+      "t": 784956,
+      "tdg": 655533,
+      "x": 224616
+    },
+    "decomposition_method": "exact_recursive_gate_definitions",
+    "lowering_seconds": 2.092122542000652,
+    "profiling_seconds": 15.92663970799913,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "addends_q": [
+      [
+        0,
+        6
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        14
+      ]
+    ],
+    "encoded_addends_q": [
+      192,
+      41,
+      199,
+      517,
+      454
+    ]
+  },
+  {
+    "job_id": "optimized_rccx_rccx_chain",
+    "architecture": "optimized_rccx",
+    "mcx_policy": "rccx_chain",
+    "method": "independent_translator_max_plus_dependency_transfer",
+    "qiskit_version": "2.1.2",
+    "field_modulus": 17,
+    "curve_order": 19,
+    "base_point": [
+      5,
+      1
+    ],
+    "arithmetic_width": 77,
+    "addend_offset": 11,
+    "point_bits": 11,
+    "addends": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        10,
+        11
+      ]
+    ],
+    "encoded_addends": [
+      37,
+      102,
+      35,
+      237,
+      362
+    ],
+    "construction_seconds": 16.294782375000068,
+    "source_qubits": 78,
+    "source_depth": 235332,
+    "source_operations": 313899,
+    "source_gate_counts": {
+      "ccx": 38816,
+      "cswap": 11,
+      "cx": 564,
+      "mcx": 100,
+      "mcx_o0": 4096,
+      "mcx_o1": 4256,
+      "mcx_o10": 512,
+      "mcx_o11": 288,
+      "mcx_o12": 224,
+      "mcx_o13": 160,
+      "mcx_o14": 384,
+      "mcx_o15": 160,
+      "mcx_o16": 160,
+      "mcx_o2": 1248,
+      "mcx_o3": 1344,
+      "mcx_o4": 544,
+      "mcx_o5": 544,
+      "mcx_o6": 480,
+      "mcx_o7": 768,
+      "mcx_o8": 544,
+      "mcx_o9": 352,
+      "rccx": 66816,
+      "rccx_dg": 66816,
+      "x": 124712
+    },
+    "lowered_qubits": 81,
+    "lowered_depth": 324627,
+    "lowered_operations": 488235,
+    "added_clean_ancillas": 3,
+    "logical_qubits": 81,
+    "t_count": 1217193,
+    "t_depth": 728413,
+    "clifford_count": 1705450,
+    "magic_states": 1217193,
+    "gate_counts": {
+      "cx": 954724,
+      "h": 526110,
+      "t": 636092,
+      "tdg": 581101,
+      "x": 224616
+    },
+    "decomposition_method": "exact_recursive_gate_definitions",
+    "lowering_seconds": 3.66418183299902,
+    "profiling_seconds": 14.374124625999684,
+    "base_g": [
+      5,
+      1
+    ],
+    "base_q": [
+      0,
+      6
+    ],
+    "addends_q": [
+      [
+        0,
+        6
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        5,
+        16
+      ],
+      [
+        6,
+        14
+      ]
+    ],
+    "encoded_addends_q": [
+      192,
+      41,
+      199,
+      517,
+      454
+    ]
+  }
+]

@@ -301,7 +301,7 @@ def profile_translator(source, policy, lower_controlled_x, estimator,
     return metrics, source_matrix, lowered_matrix, t_matrix
 
 
-def component_worker(architecture, policy, result_file):
+def build_component_profile(architecture, policy):
     import qiskit
     from benchmark_fault_tolerant import lower_controlled_x, estimate_fault_tolerant_resources
     from q8s.runtime.qprov.fault_tolerant_resources import (
@@ -341,6 +341,15 @@ def component_worker(architecture, policy, result_file):
         "construction_seconds": construction_seconds,
         **metrics,
     }
+    return component, source_matrix, lowered_matrix, t_matrix
+
+
+def component_worker(architecture, policy, result_file):
+
+    component, source_matrix, lowered_matrix, t_matrix = (
+        build_component_profile(architecture, policy)
+    )
+
     predictions = predict_prefixes(component, source_matrix, lowered_matrix, t_matrix)
     write_json(result_file, {"component": component, "predictions": predictions})
     print(f"Standalone component T={component['t_count']}, "
@@ -398,12 +407,12 @@ def validate_metrics(row):
             raise ValueError(f"Invalid predicted distribution: {metric}")
 
 
-def compare_prediction(predicted, measured):
+def compare_prediction(predicted, measured, ids=IDS):
     """Report signed scalar residuals and full dictionary equality."""
-    if any(predicted[key] != measured[key] for key in IDS):
+    if any(predicted[key] != measured[key] for key in ids):
         raise ValueError("Prediction configuration is incompatible with reference.")
     validate_metrics(predicted)
-    row = {key: predicted[key] for key in IDS}
+    row = {key: predicted[key] for key in ids}
     row.update({
         key: predicted[key] for key in (
             "component_job_id", "component_applications", "constant_x_operations",

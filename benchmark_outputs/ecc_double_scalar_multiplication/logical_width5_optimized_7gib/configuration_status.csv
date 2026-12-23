@@ -1,0 +1,3 @@
+job_id,architecture,k_bits,ell_bits,total_scalar_bits,mcx_policy,status,guard_status,return_code,elapsed_seconds,peak_rss_bytes,minimum_available_bytes,effective_timeout_seconds,reason,result_file,log_file
+optimized_rccx_k5_ell5_ccx_chain,optimized_rccx,5,5,10,ccx_chain,measured,completed,0,181.94243287500103,6528122880,5732827136,1800.0,,jobs/optimized_rccx_k5_ell5_ccx_chain/result.json,jobs/optimized_rccx_k5_ell5_ccx_chain/worker.log
+optimized_rccx_k5_ell5_rccx_chain,optimized_rccx,5,5,10,rccx_chain,measured,completed,0,189.5483382909988,6480642048,5422710784,1800.0,,jobs/optimized_rccx_k5_ell5_rccx_chain/result.json,jobs/optimized_rccx_k5_ell5_rccx_chain/worker.log

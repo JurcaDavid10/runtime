@@ -1,0 +1,202 @@
+{
+  "stage": "logical_consolidation",
+  "operation": "ec_double_scalar_multiplication",
+  "decomposition_method": "exact_recursive_gate_definitions",
+  "source_is_untranspiled": true,
+  "expected_configurations": 20,
+  "measured_configurations": 20,
+  "source_sessions": [
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib"
+  ],
+  "construction_reference": "benchmark_outputs/ecc_double_scalar_multiplication/consolidated_construction/construction_resources.json",
+  "construction_reference_sha256": "71bcb1da360a963d28eba59939907a184e3c2c8d4c0ec02e0fe3834ee86d4625",
+  "provenance": {
+    "baseline_k1_ell1_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_ccx_chain/result.json",
+      "result_sha256": "4771a783a3a481a7f5156ddaff040117160ec0584763714d2bba648b8ca23317",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_ccx_chain/worker.log"
+    },
+    "baseline_k1_ell1_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_rccx_chain/result.json",
+      "result_sha256": "5cb7afbb72ddd35cde2814ea75a92e90a9bfef70d25d1db99b413231124e0f66",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_rccx_chain/worker.log"
+    },
+    "optimized_rccx_k1_ell1_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_ccx_chain/result.json",
+      "result_sha256": "4a31c2ba683d43e6362d4ec0b04a24cf12d9031940d65cf6dda1af8e6e9996e6",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_ccx_chain/worker.log"
+    },
+    "optimized_rccx_k1_ell1_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_rccx_chain/result.json",
+      "result_sha256": "4fc6638329883d022db99c1b60deceb8ebaa1c0a1ef43e4e55284ce84162cb05",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_rccx_chain/worker.log"
+    },
+    "baseline_k2_ell2_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_ccx_chain/result.json",
+      "result_sha256": "6d61d5ff1c7aa5b8e021c95ff2ac52e9030d421df4983889093a8e4a66f63898",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_ccx_chain/worker.log"
+    },
+    "baseline_k2_ell2_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_rccx_chain/result.json",
+      "result_sha256": "ff2c3655dcf4a0f9868ffc1aa6521dc2cf3009da65abe441e020fe4be099166b",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_rccx_chain/worker.log"
+    },
+    "optimized_rccx_k2_ell2_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_ccx_chain/result.json",
+      "result_sha256": "43825543b64bfc0492a062ac1f654534ce9f1b6678a8d8cb4c41754e5b84c0a6",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_ccx_chain/worker.log"
+    },
+    "optimized_rccx_k2_ell2_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_rccx_chain/result.json",
+      "result_sha256": "44602f9bdf006fb8f077276802428c5e2244cfaa096e1bb47dd4d557585e51c4",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_rccx_chain/worker.log"
+    },
+    "baseline_k3_ell3_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_ccx_chain/result.json",
+      "result_sha256": "5c609cdc9be6cd2140944cf52c566303fbbda67ff9e58e5cf6b6fef27a6c9604",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_ccx_chain/worker.log"
+    },
+    "baseline_k3_ell3_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_rccx_chain/result.json",
+      "result_sha256": "7784b81955bae6b85fd46c79a8f284a1bafc707e74c65178da40ab4e7a872fde",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_rccx_chain/worker.log"
+    },
+    "optimized_rccx_k3_ell3_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_ccx_chain/result.json",
+      "result_sha256": "bc7e37a42152b5a29b21cae82c834dcd7a3e50acda7a39e0ba37d90868d865fe",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_ccx_chain/worker.log"
+    },
+    "optimized_rccx_k3_ell3_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_rccx_chain/result.json",
+      "result_sha256": "e12264072d9871dae797d6e8f16ed1fd74abc4a46ba62c8ee5d2393daab9aa90",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_rccx_chain/worker.log"
+    },
+    "baseline_k4_ell4_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_ccx_chain/result.json",
+      "result_sha256": "c9ccbee4b3fa1a620ce74af486be358868748798e0f23f1ab1d814e7e4bdd060",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_ccx_chain/worker.log"
+    },
+    "baseline_k4_ell4_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_rccx_chain/result.json",
+      "result_sha256": "987017a42c84bc0d2a097ce605a858583da95908e6f25d84218b6b3ad9687c85",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_rccx_chain/worker.log"
+    },
+    "optimized_rccx_k4_ell4_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_ccx_chain/result.json",
+      "result_sha256": "851b3f3dcaa75e749fb672e564f9353f637c582da3f6803cb116f20ec585732c",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_ccx_chain/worker.log"
+    },
+    "optimized_rccx_k4_ell4_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_rccx_chain/result.json",
+      "result_sha256": "81d4e4813623af8db8adbf5e05840389669775947c2ae12f10676f18c7496d49",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_rccx_chain/worker.log"
+    },
+    "baseline_k5_ell5_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_ccx_chain/result.json",
+      "result_sha256": "ab38746ace8d41c1931b3bf4ce3977324e2d21497aa50c330c6222de8c748385",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_ccx_chain/worker.log"
+    },
+    "baseline_k5_ell5_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_rccx_chain/result.json",
+      "result_sha256": "b084fc79fd23237242e52de2ad8e0c1b5a4de9cb84ce9a9c727b73645d23312e",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_rccx_chain/worker.log"
+    },
+    "optimized_rccx_k5_ell5_ccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_ccx_chain/result.json",
+      "result_sha256": "8e3a34c21b4e17a726cf4f7d432618b15cd7d6dcd2e52a2c228d656248ed6063",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_ccx_chain/worker.log"
+    },
+    "optimized_rccx_k5_ell5_rccx_chain": {
+      "session": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib",
+      "result_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_rccx_chain/result.json",
+      "result_sha256": "04f5af0861331fedf84b95b00efbd7476fd0bfc7c5146d1bdbcb652a11d0ac97",
+      "log_file": "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_rccx_chain/worker.log"
+    }
+  },
+  "input_sha256": {
+    "benchmark_outputs/ecc_double_scalar_multiplication/consolidated_construction/construction_resources.json": "71bcb1da360a963d28eba59939907a184e3c2c8d4c0ec02e0fe3834ee86d4625",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/experiment_manifest.json": "ce3c709db18a8de45114c0a7e7a2ef9a7c12b6db2af7f9e3d5f21beeae4d9c31",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/logical_resources.json": "6bc5a599f6e753858a34eff42da30d01b6ee9129067f9f13f1af5ceb565409e6",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/logical_resources.csv": "8d7e3c883317d9bd5d543e5cedbaa69a73cc31155bd9e4378b6be196026d051e",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/configuration_status.csv": "1f9ef459bd91d3cc104fbb26b0006e7811d9ccce47ce35768b6b90b4d4a32392",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_ccx_chain/result.json": "4771a783a3a481a7f5156ddaff040117160ec0584763714d2bba648b8ca23317",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_ccx_chain/worker.log": "961d19a463ee27916006eea15f8d50d7d8862a06b6e0b3c6842f942834bddf73",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_rccx_chain/result.json": "5cb7afbb72ddd35cde2814ea75a92e90a9bfef70d25d1db99b413231124e0f66",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/baseline_k1_ell1_rccx_chain/worker.log": "c087cec552d5cde3c86e7a74be24001c8c3b3c8b88cde15d354ca4a35bc27e2a",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_ccx_chain/result.json": "4a31c2ba683d43e6362d4ec0b04a24cf12d9031940d65cf6dda1af8e6e9996e6",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_ccx_chain/worker.log": "e8cf68c78d323870404214a5ff838f439383ece7ae6e71a5a924b7ef40774921",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_rccx_chain/result.json": "4fc6638329883d022db99c1b60deceb8ebaa1c0a1ef43e4e55284ce84162cb05",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_smoke_first/jobs/optimized_rccx_k1_ell1_rccx_chain/worker.log": "b48facda5c2f5522d455ae79fc5d6d441ff883da9c6262bcd31181c28430c7d1",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/experiment_manifest.json": "51ffa9efdc757c3ae30c6768916dcab8e9b4d01daa170aedd252f9562a9670a4",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/logical_resources.json": "824a791729ebc0f60ece746f246ef7f79568278fd5a204d7d0012b357981d315",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/logical_resources.csv": "cb20a8a2ab64d5b0011541b6606367ce4ecc649f374be0d0809926d47146cba0",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/configuration_status.csv": "554156309e00598046b8dacaa2575b147fc0335f4d4f686f74827c7b1bf40a7c",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_ccx_chain/result.json": "6d61d5ff1c7aa5b8e021c95ff2ac52e9030d421df4983889093a8e4a66f63898",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_ccx_chain/worker.log": "ac2d93b8e2565ea5adb8500edd84cd60d4a1a2fc5b8b98f86644ebbaa3184b05",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_rccx_chain/result.json": "ff2c3655dcf4a0f9868ffc1aa6521dc2cf3009da65abe441e020fe4be099166b",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k2_ell2_rccx_chain/worker.log": "5950b9f41f94f7601f4595d7667b0c159d283a32a24c88e3e07551961ec518cf",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_ccx_chain/result.json": "43825543b64bfc0492a062ac1f654534ce9f1b6678a8d8cb4c41754e5b84c0a6",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_ccx_chain/worker.log": "6f5de6b2709fd51d67163d5977740cf34a363eb68e512914321700b2fb9432da",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_rccx_chain/result.json": "44602f9bdf006fb8f077276802428c5e2244cfaa096e1bb47dd4d557585e51c4",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k2_ell2_rccx_chain/worker.log": "00170acdcc9e9840bf4180dff82de5d1b9a5cb862c0ff70373bb3d6ef7a4f652",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_ccx_chain/result.json": "5c609cdc9be6cd2140944cf52c566303fbbda67ff9e58e5cf6b6fef27a6c9604",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_ccx_chain/worker.log": "be71c5f217ea8640fbe75081444817f2908ad92d59a4d5d2fe991e6559ced0f9",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_rccx_chain/result.json": "7784b81955bae6b85fd46c79a8f284a1bafc707e74c65178da40ab4e7a872fde",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k3_ell3_rccx_chain/worker.log": "8376de22e13ec5dfc369c7a5451feb954513553deffa2074befa6c5e73d01590",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_ccx_chain/result.json": "bc7e37a42152b5a29b21cae82c834dcd7a3e50acda7a39e0ba37d90868d865fe",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_ccx_chain/worker.log": "7b693ea0301f3617fa0ca6fea28f68ecd8b31617257fd3e64b259fcef5ced71b",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_rccx_chain/result.json": "e12264072d9871dae797d6e8f16ed1fd74abc4a46ba62c8ee5d2393daab9aa90",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k3_ell3_rccx_chain/worker.log": "567d006259e373db937cf94ebdd7859c546739c1237beaf861967267df7965a1",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_ccx_chain/result.json": "c9ccbee4b3fa1a620ce74af486be358868748798e0f23f1ab1d814e7e4bdd060",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_ccx_chain/worker.log": "8fd52f33a3e640419643f03c60307455481dec7f4bb478c4c3ff09a942284ce8",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_rccx_chain/result.json": "987017a42c84bc0d2a097ce605a858583da95908e6f25d84218b6b3ad9687c85",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/baseline_k4_ell4_rccx_chain/worker.log": "30ac8612ae898bc8a117bd634214c9776d61080215ea847f1154aff8071ea0bb",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_ccx_chain/result.json": "851b3f3dcaa75e749fb672e564f9353f637c582da3f6803cb116f20ec585732c",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_ccx_chain/worker.log": "4f891a0cb5fdbcb4bbe49fb8df8037d760024265ae0d982f876f99e7394ef9eb",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_rccx_chain/result.json": "81d4e4813623af8db8adbf5e05840389669775947c2ae12f10676f18c7496d49",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_widths2to4/jobs/optimized_rccx_k4_ell4_rccx_chain/worker.log": "d650741fcef898090b53492a75a2331c7a56d33d0f0007213c8b4b103efe9999",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/experiment_manifest.json": "f5c76ff096048541523ef735427a87993d87350e20505f6d7b8260bca074093b",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/logical_resources.json": "f04c4d274d7f8c66f7bae48bc7ae490f64c39fef31b2d9ea04bcad230d833469",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/logical_resources.csv": "a44e1c595079437770b05e4acfabb0f6f191550bce391aef74448a700048273d",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/configuration_status.csv": "7d650cb5e4150f1341244a48be0e1d3df96c52dba008694ad7296f0cef3af6ac",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_ccx_chain/result.json": "ab38746ace8d41c1931b3bf4ce3977324e2d21497aa50c330c6222de8c748385",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_ccx_chain/worker.log": "76c6f9b5fe02cc44915a32d15d62db70edf2e64e7d43f463270a4fceaf79df69",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_rccx_chain/result.json": "b084fc79fd23237242e52de2ad8e0c1b5a4de9cb84ce9a9c727b73645d23312e",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_baseline/jobs/baseline_k5_ell5_rccx_chain/worker.log": "ed7149fae19e85c5e879d07f9398c186643e60d36db396b9932b240e60f9d0d1",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/experiment_manifest.json": "6b456e78127349331ce0c6a0bc0b26b0a1599e1514fe467813f6f0f03331d42c",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/logical_resources.json": "06e95e4ecfd96da54f2238de4a4d02a3b845de46abf781a3e6f95060daf53615",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/logical_resources.csv": "8ed0ea97cb1c849cae4dcd4fb962ef2ca9e895623ecae868f5dda4e5ea8254f9",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/configuration_status.csv": "e7f5476a3b628aae5cea2983aac428dc2b9e9d7ff5b24d9ef03b63b25c1216dc",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_ccx_chain/result.json": "8e3a34c21b4e17a726cf4f7d432618b15cd7d6dcd2e52a2c228d656248ed6063",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_ccx_chain/worker.log": "d8f0a412e1b62db433f27884b9275ba451f60acd55b3e942408eb6b2492ab99f",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_rccx_chain/result.json": "04f5af0861331fedf84b95b00efbd7476fd0bfc7c5146d1bdbcb652a11d0ac97",
+    "benchmark_outputs/ecc_double_scalar_multiplication/logical_width5_optimized_7gib/jobs/optimized_rccx_k5_ell5_rccx_chain/worker.log": "518fa31c3b8fef9d0efb90596915b8732d73b69bafd9e8773ae83ddda2c98ddf"
+  },
+  "output_sha256": {
+    "logical_resources.json": "8c395d519e5f216393cbf97a7d485aef44d2cb5d32fb3602e00d526aba0b1f1d",
+    "logical_resources.csv": "24e9375401dd5e6f262f9f14c61c2958143651ec53af26d2b6fbf676ac2cca35",
+    "configuration_status.csv": "b46e4e2318b3b6b851dfe0894f9e66bb6178202bf85d8046c4a9df99c535b297"
+  }
+}

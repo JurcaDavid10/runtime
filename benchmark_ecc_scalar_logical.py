@@ -69,7 +69,49 @@ def make_plan(profile, widths=None, policies=POLICIES,
 
 
 def logical_worker(architecture, bits, policy, result_file):
-    # All circuit construction, lowering and estimation occur in the worker.
+    """Estimate logical resources for fixed-base scalar multiplication."""
+
+    from ecc_reference import CURVE_ORDER, GENERATOR
+    from ecc_scalar_multiplication import (
+        build_ec_scalar_multiplier_17,
+        build_optimized_ec_scalar_multiplier_17,
+    )
+
+    builders = {
+        "baseline": build_ec_scalar_multiplier_17,
+        "optimized_rccx": build_optimized_ec_scalar_multiplier_17,
+    }
+
+    def builder():
+        return builders[architecture](
+            base_point=GENERATOR,
+            scalar_bits=bits,
+        )
+
+    metadata = {
+        **make_job(architecture, bits, policy),
+        "operation": OPERATION,
+        "field_modulus": 17,
+        "curve_order": CURVE_ORDER,
+        "base_point": list(GENERATOR),
+    }
+
+    measure_logical_circuit(
+        builder,
+        policy,
+        metadata,
+        result_file,
+    )
+
+
+def measure_logical_circuit(
+    builder,
+    policy,
+    metadata,
+    result_file,
+):
+    """Measure logical resources for an untranspiled circuit."""
+
     import qiskit
 
     from benchmark_fault_tolerant import (
@@ -77,47 +119,48 @@ def logical_worker(architecture, bits, policy, result_file):
         lower_controlled_x,
         estimate_fault_tolerant_resources,
     )
-    from ecc_reference import CURVE_ORDER, GENERATOR
-    from ecc_scalar_multiplication import (
-        build_ec_scalar_multiplier_17,
-        build_optimized_ec_scalar_multiplier_17,
-    )
 
     if tuple(EXISTING_POLICIES) != POLICIES:
-        raise ValueError(f"Unexpected MCX lowering policies: {EXISTING_POLICIES}")
+        raise ValueError(
+            f"Unexpected MCX lowering policies: {EXISTING_POLICIES}"
+        )
 
-    builders = {
-        "baseline": build_ec_scalar_multiplier_17,
-        "optimized_rccx": build_optimized_ec_scalar_multiplier_17,
-    }
-    job = make_job(architecture, bits, policy)
+    print(f"Building {metadata['job_id']}...", flush=True)
 
-    print(f"Building {job['job_id']}...", flush=True)
     start = perf_counter()
-    source = builders[architecture](
-        base_point=GENERATOR, scalar_bits=bits,
-    )
+
+    source = builder()
+
     construction_seconds = perf_counter() - start
 
     start = perf_counter()
+
     source_metrics = {
         "source_qubits": source.num_qubits,
         "source_depth": source.depth(),
         "source_operations": source.size(),
-        "source_gate_counts": dict(sorted(source.count_ops().items())),
+        "source_gate_counts": dict(
+            sorted(source.count_ops().items())
+        ),
     }
+
     source_metric_seconds = perf_counter() - start
 
-    print(f"Lowering controlled-X gates with {policy}...", flush=True)
+    print(
+        f"Lowering controlled-X gates with {policy}...",
+        flush=True,
+    )
+
     start = perf_counter()
+
     lowered = lower_controlled_x(source, policy)
+
     lowering_seconds = perf_counter() - start
 
-    # Source metrics are retained above; no need to keep an additional
-    # source circuit reference during the potentially expensive estimator.
     del source
 
     start = perf_counter()
+
     lowered_metrics = {
         "lowered_qubits": lowered.num_qubits,
         "lowered_depth": lowered.depth(),
@@ -126,19 +169,22 @@ def logical_worker(architecture, bits, policy, result_file):
             lowered.num_qubits - source_metrics["source_qubits"]
         ),
     }
+
     lowered_metric_seconds = perf_counter() - start
 
-    print("Estimating exact logical Clifford+T resources...", flush=True)
+    print(
+        "Estimating exact logical Clifford+T resources...",
+        flush=True,
+    )
+
     start = perf_counter()
+
     resources = estimate_fault_tolerant_resources(lowered)
+
     estimation_seconds = perf_counter() - start
 
     row = {
-        **job,
-        "operation": OPERATION,
-        "field_modulus": 17,
-        "curve_order": CURVE_ORDER,
-        "base_point": list(GENERATOR),
+        **metadata,
         "qiskit_version": qiskit.__version__,
         **source_metrics,
         **lowered_metrics,
@@ -151,6 +197,7 @@ def logical_worker(architecture, bits, policy, result_file):
     }
 
     write_json(result_file, row)
+
     print(
         f"Logical Q={row['logical_qubits']} | "
         f"T={row['t_count']} | "
@@ -179,6 +226,12 @@ def validate_logical_result(row, job, reference):
     ):
         if row[key] != reference[key]:
             raise ValueError(f"Construction reference mismatch: {key}")
+
+    validate_logical_metrics(row)
+
+
+def validate_logical_metrics(row):
+    """Validate logical Clifford+T resource metrics."""
 
     for key in (
         "lowered_qubits", "lowered_depth", "lowered_operations",

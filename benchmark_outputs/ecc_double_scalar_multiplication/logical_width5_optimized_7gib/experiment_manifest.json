@@ -1,0 +1,60 @@
+{
+  "stage": "logical",
+  "decomposition_method": "exact_recursive_gate_definitions",
+  "source_is_untranspiled": true,
+  "construction_reference": "benchmark_outputs/ecc_double_scalar_multiplication/consolidated_construction/construction_resources.json",
+  "construction_reference_sha256": "71bcb1da360a963d28eba59939907a184e3c2c8d4c0ec02e0fe3834ee86d4625",
+  "schema_version": 1,
+  "operation": "ec_double_scalar_multiplication",
+  "profile": "scaling",
+  "started_utc": "2026-12-23T17:13:09.764040+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.10.22",
+  "guard_limits": {
+    "memory_limit_bytes": 7516192768,
+    "reserve_bytes": 2147483648,
+    "timeout_seconds": 1800.0,
+    "poll_interval_seconds": 0.1
+  },
+  "session_budget_seconds": 3600.0,
+  "status": "measurements_complete",
+  "jobs": [
+    {
+      "job_id": "optimized_rccx_k5_ell5_ccx_chain",
+      "architecture": "optimized_rccx",
+      "k_bits": 5,
+      "ell_bits": 5,
+      "total_scalar_bits": 10,
+      "mcx_policy": "ccx_chain",
+      "status": "measured",
+      "result_file": "jobs/optimized_rccx_k5_ell5_ccx_chain/result.json",
+      "log_file": "jobs/optimized_rccx_k5_ell5_ccx_chain/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 181.94243287500103,
+      "peak_rss_bytes": 6528122880,
+      "minimum_available_bytes": 5732827136,
+      "reason": null,
+      "guard_status": "completed"
+    },
+    {
+      "job_id": "optimized_rccx_k5_ell5_rccx_chain",
+      "architecture": "optimized_rccx",
+      "k_bits": 5,
+      "ell_bits": 5,
+      "total_scalar_bits": 10,
+      "mcx_policy": "rccx_chain",
+      "status": "measured",
+      "result_file": "jobs/optimized_rccx_k5_ell5_rccx_chain/result.json",
+      "log_file": "jobs/optimized_rccx_k5_ell5_rccx_chain/worker.log",
+      "effective_timeout_seconds": 1800.0,
+      "return_code": 0,
+      "elapsed_seconds": 189.5483382909988,
+      "peak_rss_bytes": 6480642048,
+      "minimum_available_bytes": 5422710784,
+      "reason": null,
+      "guard_status": "completed"
+    }
+  ],
+  "finished_utc": "2026-12-23T17:19:21.276371+00:00"
+}

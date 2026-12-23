@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "ecdlp_mod17",
+  "stage": "end_to_end_resource_composition",
+  "field_modulus": 17,
+  "curve_order": 19,
+  "base_g": [
+    5,
+    1
+  ],
+  "base_q": [
+    0,
+    6
+  ],
+  "point_bits": 11,
+  "source_configurations": 10,
+  "compiler_configurations": 20,
+  "logical_configurations": 60,
+  "compiler_status_counts": {
+    "composed_measured_components": 6,
+    "unmeasured_no_prediction": 8,
+    "composed_l0_extrapolation": 6
+  },
+  "logical_status_counts": {
+    "validated": 48,
+    "unmet_precision": 12
+  },
+  "full_arithmetic_circuit_constructed": false,
+  "joint_compilation_performed": false,
+  "input_sha256": {
+    "ecc_double_scalar_multiplication/comparison_reports/report_manifest.json": "1e32e0ac3c0e98da7815d9a5bb6ff4046435651bf7fb614b445139700c9990a5",
+    "ecc_double_scalar_multiplication/consolidated_construction/construction_resources.json": "71bcb1da360a963d28eba59939907a184e3c2c8d4c0ec02e0fe3834ee86d4625",
+    "ecc_double_scalar_multiplication/consolidated_compiler/compiler_resources.json": "1ec3e9ad8dcf803b2f6cdb062eff3b3dbae0b23d4444ca9fc6c41e8b8766583f",
+    "ecc_double_scalar_multiplication/consolidated_compiler/compiler_l0_predictions.json": "e6738fa936aa82cbc7fe0b6a8270404e8b9abd043f8108b569cecab6235bc100",
+    "ecc_double_scalar_multiplication/consolidated_compiler/configuration_summary.json": "ca050f668f64b0868a32b63d01dbe718d71373474ad20cff66c9f687bbcbfec8",
+    "ecc_double_scalar_multiplication/logical_consolidated/logical_resources.json": "8c395d519e5f216393cbf97a7d485aef44d2cb5d32fb3602e00d526aba0b1f1d",
+    "ecc_ecdlp/stage_resources/experiment_manifest.json": "5509f4a24cb01ab8a4b3b98b89c5eaaa3b16619bd3f54c54fa4d1c9befbe6ec9",
+    "ecc_ecdlp/stage_resources/source_stage_resources.json": "c4d16d8b70444f3d1ea4ae1490c7f8fe9572a0d2e62c22d8e1d6e866db73a035",
+    "ecc_ecdlp/stage_resources/source_stage_resources.csv": "9e507fe26cc86c0867d629e68bcef1752595dd77d2ef37c88429d0fd82b7417b",
+    "ecc_ecdlp/stage_resources/compiler_stage_resources.json": "76ec3fe716089c7bf40b7fe3e821578256b5814805f6ac7aab0723301164238c",
+    "ecc_ecdlp/stage_resources/compiler_stage_resources.csv": "5cd694664fb97443cfffb8082b05e7e1fca719313a547d6af9a7ede1904623bd",
+    "ecc_ecdlp/stage_resources/source_composition.json": "aea373928175888ef9af42b31b0996ec6b5553b7293c63601acdfcbda5b76abe",
+    "ecc_ecdlp/stage_resources/source_composition.csv": "08dfe2ead8070ba8b367b53d413315b43e77aa4507366fb002f36379f0ce89bd",
+    "ecc_ecdlp/logical_stages/experiment_manifest.json": "1dfda9ffcb753d74336ee67dea14c917ff7761f6441de71a2410513e7241850f",
+    "ecc_ecdlp/logical_stages/logical_stage_resources.json": "fd1a1ba6dcadf1e6fcbfdab9cc5bb39fd6bf0f0926f750126023ad37bad39c8e",
+    "ecc_ecdlp/logical_stages/logical_stage_resources.csv": "35a149d0acd3ef2192f4c52696cdf6ea706d3e11897867396c9c9241143da221",
+    "ecc_ecdlp/rotation_synthesis/rotation_calibration.json": "e16e79c101a9bb9eb68d01066586e364efcce92b9f3149736f9f2821575a8bac"
+  },
+  "output_sha256": {
+    "source_resources.json": "a785f3cd9c6fcdb7d0b4b6e7aae1ae87e1a771d3db14e01c526899edc7103a40",
+    "source_resources.csv": "4249555bc3fc81b862176b844288774de87b4a5abe99cda28b047ffa49a713cc",
+    "compiler_resources.json": "a8f8beb3812f9d40595b15f89e709d08d29de666e055436ae5aa1913e59f82e0",
+    "compiler_resources.csv": "5393a355f5e3a2a1c6fde024c145e19c7605b0e9f1cd9eefd85056a5cd6e7c80",
+    "logical_resources.json": "de51dd21b4416393f054dede856af5dc84188d42c685d0a159cb627d40a53ec5",
+    "logical_resources.csv": "eaedcbc119788253cd280fa09e1bc7df58216c79059dcf59f94c99649436713d"
+  },
+  "limitations": [
+    "Compiler counts describe separately compiled components.",
+    "Unmeasured L0 oracle metrics are extrapolations.",
+    "No missing L2 compiler metrics are predicted.",
+    "T-depth is reported as component composition bounds.",
+    "Unmet synthesis precision yields null total resources.",
+    "Logical magic-state demand is not a factory count.",
+    "No physical execution or hardware error model is used."
+  ]
+}

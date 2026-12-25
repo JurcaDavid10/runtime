@@ -251,6 +251,11 @@ class TestECDLPScalarScaling(unittest.TestCase):
 
                 self.assertEqual(actual, expected)
 
+                if name.endswith(".csv"):
+                    contents = (output / name).read_bytes()
+                    self.assertNotIn(b"\r", contents)
+                    self.assertTrue(contents.endswith(b"\n"))
+
 
 if __name__ == "__main__":
     unittest.main()

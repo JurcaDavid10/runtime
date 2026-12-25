@@ -480,6 +480,7 @@ def write_csv(path, rows):
         writer = csv.DictWriter(
             handle,
             fieldnames=list(rows[0]),
+            lineterminator="\n",
         )
 
         writer.writeheader()

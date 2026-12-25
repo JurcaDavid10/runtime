@@ -1,0 +1,28 @@
+{
+  "limitations": [
+    "Logical resources are validated component compositions, not a fully constructed circuit.",
+    "Unmet rotation precision is retained as unavailable, not physical infeasibility.",
+    "No physical resource estimation is performed in this stage."
+  ],
+  "logical_configurations": 60,
+  "logical_status_counts": {
+    "unmet_precision": 12,
+    "validated": 48
+  },
+  "output_sha256": {
+    "physical_inputs.csv": "c3c44377248aceab1c45fe935f3586f306b881b1ae6143c68eee3491283e9b22",
+    "physical_inputs.json": "1a78e742d35773908c2d0efb9ae8181a4242b603a092264072af3c0d4886baba"
+  },
+  "physical_input_status_counts": {
+    "READY": 48,
+    "UNAVAILABLE": 12
+  },
+  "schema_version": 1,
+  "source_sha256": {
+    "experiment_manifest.json": "0a7bbc17c1cbc21d1f124cd9bbd8075812adca032e7bf21a80668e96c71fe64e",
+    "logical_resources.csv": "6b78f8f165fd13d082e3e516e6eb94ae87d235179bbd79b5428ff398c1d65a45",
+    "logical_resources.json": "de51dd21b4416393f054dede856af5dc84188d42c685d0a159cb627d40a53ec5"
+  },
+  "source_stage": "end_to_end_resource_composition",
+  "stage": "ecdlp_physical_input_validation"
+}

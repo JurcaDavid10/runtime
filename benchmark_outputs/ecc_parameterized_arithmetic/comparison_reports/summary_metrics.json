@@ -1,0 +1,766 @@
+{
+  "clean_rccx_policy_comparisons": 45,
+  "clean_rccx_policy_t_count_equal": 45,
+  "comparison_counts": {
+    "architecture_comparisons": 90,
+    "inversion_relative_costs": 36,
+    "policy_comparisons": 90,
+    "same_width_comparisons": 40,
+    "squaring_comparisons": 36
+  },
+  "hierarchical_inversions": 36,
+  "inverse_components": 72,
+  "largest_field_results": [
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 23608,
+      "logical_qubits": 31,
+      "mcx_policy": "ccx_chain",
+      "operation": "addition",
+      "t_count": 20272,
+      "t_depth_lower_bound": 10282,
+      "t_depth_upper_bound": 10282
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 16204,
+      "logical_qubits": 31,
+      "mcx_policy": "rccx_chain",
+      "operation": "addition",
+      "t_count": 12868,
+      "t_depth_lower_bound": 7540,
+      "t_depth_upper_bound": 7540
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 16204,
+      "logical_qubits": 31,
+      "mcx_policy": "ccx_chain",
+      "operation": "addition",
+      "t_count": 12868,
+      "t_depth_lower_bound": 7540,
+      "t_depth_upper_bound": 7540
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 16204,
+      "logical_qubits": 31,
+      "mcx_policy": "rccx_chain",
+      "operation": "addition",
+      "t_count": 12868,
+      "t_depth_lower_bound": 7540,
+      "t_depth_upper_bound": 7540
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 23608,
+      "logical_qubits": 31,
+      "mcx_policy": "ccx_chain",
+      "operation": "subtraction",
+      "t_count": 20272,
+      "t_depth_lower_bound": 10278,
+      "t_depth_upper_bound": 10278
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 16204,
+      "logical_qubits": 31,
+      "mcx_policy": "rccx_chain",
+      "operation": "subtraction",
+      "t_count": 12868,
+      "t_depth_lower_bound": 7539,
+      "t_depth_upper_bound": 7539
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 16204,
+      "logical_qubits": 31,
+      "mcx_policy": "ccx_chain",
+      "operation": "subtraction",
+      "t_count": 12868,
+      "t_depth_lower_bound": 7539,
+      "t_depth_upper_bound": 7539
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 16204,
+      "logical_qubits": 31,
+      "mcx_policy": "rccx_chain",
+      "operation": "subtraction",
+      "t_count": 12868,
+      "t_depth_lower_bound": 7539,
+      "t_depth_upper_bound": 7539
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 317294,
+      "logical_qubits": 43,
+      "mcx_policy": "ccx_chain",
+      "operation": "multiplication",
+      "t_count": 274568,
+      "t_depth_lower_bound": 138960,
+      "t_depth_upper_bound": 138960
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 213566,
+      "logical_qubits": 43,
+      "mcx_policy": "rccx_chain",
+      "operation": "multiplication",
+      "t_count": 170840,
+      "t_depth_lower_bound": 98124,
+      "t_depth_upper_bound": 98124
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 213566,
+      "logical_qubits": 43,
+      "mcx_policy": "ccx_chain",
+      "operation": "multiplication",
+      "t_count": 170840,
+      "t_depth_lower_bound": 98124,
+      "t_depth_upper_bound": 98124
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 213566,
+      "logical_qubits": 43,
+      "mcx_policy": "rccx_chain",
+      "operation": "multiplication",
+      "t_count": 170840,
+      "t_depth_lower_bound": 98124,
+      "t_depth_upper_bound": 98124
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 161832,
+      "logical_qubits": 32,
+      "mcx_policy": "ccx_chain",
+      "operation": "squaring",
+      "t_count": 139916,
+      "t_depth_lower_bound": 70912,
+      "t_depth_upper_bound": 70912
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 109740,
+      "logical_qubits": 32,
+      "mcx_policy": "rccx_chain",
+      "operation": "squaring",
+      "t_count": 87824,
+      "t_depth_lower_bound": 51118,
+      "t_depth_upper_bound": 51118
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 109740,
+      "logical_qubits": 32,
+      "mcx_policy": "ccx_chain",
+      "operation": "squaring",
+      "t_count": 87824,
+      "t_depth_lower_bound": 51118,
+      "t_depth_upper_bound": 51118
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 109740,
+      "logical_qubits": 32,
+      "mcx_policy": "rccx_chain",
+      "operation": "squaring",
+      "t_count": 87824,
+      "t_depth_lower_bound": 51118,
+      "t_depth_upper_bound": 51118
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 4169421,
+      "logical_qubits": 124,
+      "mcx_policy": "ccx_chain",
+      "operation": "inversion",
+      "t_count": 3606232,
+      "t_depth_lower_bound": 138960,
+      "t_depth_upper_bound": 1826514
+    },
+    {
+      "architecture": "exact_mcx",
+      "clifford_count": 2817765,
+      "logical_qubits": 124,
+      "mcx_policy": "rccx_chain",
+      "operation": "inversion",
+      "t_count": 2254576,
+      "t_depth_lower_bound": 98124,
+      "t_depth_upper_bound": 1304389
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 2817765,
+      "logical_qubits": 124,
+      "mcx_policy": "ccx_chain",
+      "operation": "inversion",
+      "t_count": 2254576,
+      "t_depth_lower_bound": 98124,
+      "t_depth_upper_bound": 1304389
+    },
+    {
+      "architecture": "clean_rccx",
+      "clifford_count": 2817765,
+      "logical_qubits": 124,
+      "mcx_policy": "rccx_chain",
+      "operation": "inversion",
+      "t_count": 2254576,
+      "t_depth_lower_bound": 98124,
+      "t_depth_upper_bound": 1304389
+    }
+  ],
+  "logical_configurations": 180,
+  "maximum_observed_worker_rss_bytes": 411860992,
+  "metric_ranges": [
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 23608,
+          "min": 966
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 20272,
+          "min": 791
+        },
+        "t_depth_lower_bound": {
+          "max": 10282,
+          "min": 390
+        },
+        "t_depth_upper_bound": {
+          "max": 10282,
+          "min": 390
+        }
+      },
+      "operation": "addition"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 16204,
+          "min": 714
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 12868,
+          "min": 539
+        },
+        "t_depth_lower_bound": {
+          "max": 7540,
+          "min": 333
+        },
+        "t_depth_upper_bound": {
+          "max": 7540,
+          "min": 333
+        }
+      },
+      "operation": "addition"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 16204,
+          "min": 714
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 12868,
+          "min": 539
+        },
+        "t_depth_lower_bound": {
+          "max": 7540,
+          "min": 333
+        },
+        "t_depth_upper_bound": {
+          "max": 7540,
+          "min": 333
+        }
+      },
+      "operation": "addition"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 16204,
+          "min": 714
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 12868,
+          "min": 539
+        },
+        "t_depth_lower_bound": {
+          "max": 7540,
+          "min": 333
+        },
+        "t_depth_upper_bound": {
+          "max": 7540,
+          "min": 333
+        }
+      },
+      "operation": "addition"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 23608,
+          "min": 966
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 20272,
+          "min": 791
+        },
+        "t_depth_lower_bound": {
+          "max": 10278,
+          "min": 386
+        },
+        "t_depth_upper_bound": {
+          "max": 10278,
+          "min": 386
+        }
+      },
+      "operation": "subtraction"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 16204,
+          "min": 714
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 12868,
+          "min": 539
+        },
+        "t_depth_lower_bound": {
+          "max": 7539,
+          "min": 332
+        },
+        "t_depth_upper_bound": {
+          "max": 7539,
+          "min": 332
+        }
+      },
+      "operation": "subtraction"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 16204,
+          "min": 714
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 12868,
+          "min": 539
+        },
+        "t_depth_lower_bound": {
+          "max": 7539,
+          "min": 332
+        },
+        "t_depth_upper_bound": {
+          "max": 7539,
+          "min": 332
+        }
+      },
+      "operation": "subtraction"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 16204,
+          "min": 714
+        },
+        "logical_qubits": {
+          "max": 31,
+          "min": 13
+        },
+        "t_count": {
+          "max": 12868,
+          "min": 539
+        },
+        "t_depth_lower_bound": {
+          "max": 7539,
+          "min": 332
+        },
+        "t_depth_upper_bound": {
+          "max": 7539,
+          "min": 332
+        }
+      },
+      "operation": "subtraction"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 317294,
+          "min": 4700
+        },
+        "logical_qubits": {
+          "max": 43,
+          "min": 19
+        },
+        "t_count": {
+          "max": 274568,
+          "min": 3983
+        },
+        "t_depth_lower_bound": {
+          "max": 138960,
+          "min": 1963
+        },
+        "t_depth_upper_bound": {
+          "max": 138960,
+          "min": 1963
+        }
+      },
+      "operation": "multiplication"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 213566,
+          "min": 3243
+        },
+        "logical_qubits": {
+          "max": 43,
+          "min": 19
+        },
+        "t_count": {
+          "max": 170840,
+          "min": 2532
+        },
+        "t_depth_lower_bound": {
+          "max": 98124,
+          "min": 1447
+        },
+        "t_depth_upper_bound": {
+          "max": 98124,
+          "min": 1447
+        }
+      },
+      "operation": "multiplication"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 213566,
+          "min": 3243
+        },
+        "logical_qubits": {
+          "max": 43,
+          "min": 19
+        },
+        "t_count": {
+          "max": 170840,
+          "min": 2532
+        },
+        "t_depth_lower_bound": {
+          "max": 98124,
+          "min": 1447
+        },
+        "t_depth_upper_bound": {
+          "max": 98124,
+          "min": 1447
+        }
+      },
+      "operation": "multiplication"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 213566,
+          "min": 3243
+        },
+        "logical_qubits": {
+          "max": 43,
+          "min": 19
+        },
+        "t_count": {
+          "max": 170840,
+          "min": 2532
+        },
+        "t_depth_lower_bound": {
+          "max": 98124,
+          "min": 1447
+        },
+        "t_depth_upper_bound": {
+          "max": 98124,
+          "min": 1447
+        }
+      },
+      "operation": "multiplication"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 161832,
+          "min": 2212
+        },
+        "logical_qubits": {
+          "max": 32,
+          "min": 14
+        },
+        "t_count": {
+          "max": 139916,
+          "min": 1855
+        },
+        "t_depth_lower_bound": {
+          "max": 70912,
+          "min": 910
+        },
+        "t_depth_upper_bound": {
+          "max": 70912,
+          "min": 910
+        }
+      },
+      "operation": "squaring"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 109740,
+          "min": 1588
+        },
+        "logical_qubits": {
+          "max": 32,
+          "min": 14
+        },
+        "t_count": {
+          "max": 87824,
+          "min": 1231
+        },
+        "t_depth_lower_bound": {
+          "max": 51118,
+          "min": 733
+        },
+        "t_depth_upper_bound": {
+          "max": 51118,
+          "min": 733
+        }
+      },
+      "operation": "squaring"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 109740,
+          "min": 1588
+        },
+        "logical_qubits": {
+          "max": 32,
+          "min": 14
+        },
+        "t_count": {
+          "max": 87824,
+          "min": 1231
+        },
+        "t_depth_lower_bound": {
+          "max": 51118,
+          "min": 733
+        },
+        "t_depth_upper_bound": {
+          "max": 51118,
+          "min": 733
+        }
+      },
+      "operation": "squaring"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 109740,
+          "min": 1588
+        },
+        "logical_qubits": {
+          "max": 32,
+          "min": 14
+        },
+        "t_count": {
+          "max": 87824,
+          "min": 1231
+        },
+        "t_depth_lower_bound": {
+          "max": 51118,
+          "min": 733
+        },
+        "t_depth_upper_bound": {
+          "max": 51118,
+          "min": 733
+        }
+      },
+      "operation": "squaring"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 4169421,
+          "min": 13827
+        },
+        "logical_qubits": {
+          "max": 124,
+          "min": 22
+        },
+        "t_count": {
+          "max": 3606232,
+          "min": 11676
+        },
+        "t_depth_lower_bound": {
+          "max": 138960,
+          "min": 1963
+        },
+        "t_depth_upper_bound": {
+          "max": 1826514,
+          "min": 5744
+        }
+      },
+      "operation": "inversion"
+    },
+    {
+      "architecture": "exact_mcx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 2817765,
+          "min": 9687
+        },
+        "logical_qubits": {
+          "max": 124,
+          "min": 22
+        },
+        "t_count": {
+          "max": 2254576,
+          "min": 7536
+        },
+        "t_depth_lower_bound": {
+          "max": 98124,
+          "min": 1447
+        },
+        "t_depth_upper_bound": {
+          "max": 1304389,
+          "min": 4359
+        }
+      },
+      "operation": "inversion"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "ccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 2817765,
+          "min": 9687
+        },
+        "logical_qubits": {
+          "max": 124,
+          "min": 22
+        },
+        "t_count": {
+          "max": 2254576,
+          "min": 7536
+        },
+        "t_depth_lower_bound": {
+          "max": 98124,
+          "min": 1447
+        },
+        "t_depth_upper_bound": {
+          "max": 1304389,
+          "min": 4359
+        }
+      },
+      "operation": "inversion"
+    },
+    {
+      "architecture": "clean_rccx",
+      "mcx_policy": "rccx_chain",
+      "metric_ranges": {
+        "clifford_count": {
+          "max": 2817765,
+          "min": 9687
+        },
+        "logical_qubits": {
+          "max": 124,
+          "min": 22
+        },
+        "t_count": {
+          "max": 2254576,
+          "min": 7536
+        },
+        "t_depth_lower_bound": {
+          "max": 98124,
+          "min": 1447
+        },
+        "t_depth_upper_bound": {
+          "max": 1304389,
+          "min": 4359
+        }
+      },
+      "operation": "inversion"
+    }
+  ],
+  "rccx_chain_architecture_comparisons": 45,
+  "rccx_chain_architecture_t_count_equal": 45,
+  "source_configurations": 90,
+  "total_worker_runtime_seconds": 279.740718,
+  "worker_status_counts": {
+    "completed": 36
+  }
+}

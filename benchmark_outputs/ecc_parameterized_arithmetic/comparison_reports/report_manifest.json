@@ -1,0 +1,53 @@
+{
+  "comparison_counts": {
+    "architecture_comparisons": 90,
+    "inversion_relative_costs": 36,
+    "policy_comparisons": 90,
+    "same_width_comparisons": 40,
+    "squaring_comparisons": 36
+  },
+  "extrapolation_performed": false,
+  "hierarchical_reconstruction_checks": 36,
+  "matplotlib_version": "3.10.9",
+  "model": "verified_arithmetic_comparison_v1",
+  "output_sha256": {
+    "architecture_comparisons.csv": "4d357a379cb70691ba6512c9f8d7859745d94ac7335c44a881a1a72cd4dad8ee",
+    "architecture_comparisons.json": "a44d39a1d8bbae853777f8269566c03095061ce545cbf49c07b6d3cc511e16bf",
+    "guard_runtime_memory.png": "3f68262fd03378be4d8b2c3f37858e65da95aa75b4f820a4fbc92970ef96ecf9",
+    "inversion_relative_costs.csv": "edfabaa01ab9b4bc906f11214e9fa57a1095075e5533e70f926762e980d81c57",
+    "inversion_relative_costs.json": "223a2d9a12d65a3b525a5e603d0032fed9e9005737d0732268277c82fb01cb13",
+    "inversion_relative_t_cost.png": "9104bb23c18b623f3bd205ebeb945afc56c58eabaa2a459f20d2638f430c84f0",
+    "inversion_t_depth_bounds.png": "3b99fe62f683c9ab5564f90e33778768cfa2b32241d1f75cd18d1b932a268100",
+    "logical_qubit_scaling.png": "c830e625ff3e6a1a556e025c52a8f20cc886f6f04008ffba0a9fbb3d5f923e1b",
+    "parameterized_arithmetic_report.md": "4846c61642844a01caf94ec177155d6e722de1736afe851576667002ff70af21",
+    "policy_architecture_t_count_effect.png": "1cdd7fbcc5d6a879565c51b324468b8ae02ea430b3c363179eb3dc8e02c96a5d",
+    "policy_comparisons.csv": "602f38c33f19830671a0f66974c584899b1b117a8a7c9d4e0ca9fd14bee8429e",
+    "policy_comparisons.json": "bb461363023a14e44e718c629fc72d34acb2393629e7927fe343b62af8c82c3d",
+    "same_width_comparisons.csv": "c81f6146893d6e7850c6c26c918927de5e862a2dbc79f2caccce8d06df258d18",
+    "same_width_comparisons.json": "89ae382d34d0f3cc8add2c65dbc01e203a1090bc9df4ea50895536d850ed8b6b",
+    "same_width_modulus_comparison.png": "eadbcd35559075c2b88a3f536757acc0d9e36d7c67462f29770f4a9cfbf93eb8",
+    "squaring_comparisons.csv": "5c772cf08d83e3f5446aaf3f6bad5a6c3ca381c1cd8603868febec5d52a93fca",
+    "squaring_comparisons.json": "2d51a982fb498503334f941c3d534a7fef6cd8fec64f1a3339e118da2db11489",
+    "squaring_t_count_reduction.png": "758cf1ef29e6ad8a845f04ebed40d6ff0f7d19df689f449160f18a5259c28c94",
+    "summary_metrics.json": "8613c4f855f41098a82ec526fb2a3d618d8c8863fa0be9e755026b0c069a9a02",
+    "t_count_scaling.png": "f035d77ccdc28b67210244535d0250e3cbb3f052aa40d7c20d715d32e7db0fb0"
+  },
+  "report_implementation_sha256": "90a4bb8dad719adbe2b4316633cf8d641ffa0660efb4e44a61154e89e7fa8af4",
+  "schema_version": 1,
+  "source_sha256": {
+    "logical": {
+      "execution_receipt.json": "8a41efb2b276b15f7ed5dc3b9412c084b96620f4de6192b1e7fc59ab000e3a35",
+      "experiment_manifest.json": "dcf525fed38a5956618a448c3cfa6184cb2ae9c9aa26d39601cd2366e320ecd8",
+      "inverse_components.csv": "8da94b175258257bad3c9404c614c43784c0d968657be7b3c797fee853cb0ffd",
+      "inverse_components.json": "4fe21f07a3c91b29dd8bca02373f73665beb1ba35341baca01707238ce214b63",
+      "logical_resources.csv": "760db7e72716bc859d19ccd4bf5ea7839e1a76224702397532ba61c1ce62a5b3",
+      "logical_resources.json": "28259d8c524a950d92cca02893e4217a87a3fcf03851ae94d761e7adcd1d8b2c"
+    },
+    "source": {
+      "experiment_manifest.json": "caf9c867c98f3d8c8250df2a2e65acd478826aeccc6b58c1acb2a95cd07ed9e3",
+      "source_resources.csv": "81b78958b9dfa09d3c26da9e1740a8c6e4f1fc2921e8e5d771bda8af620e9329",
+      "source_resources.json": "3da1d1276931db478921796c32e9cb75a22140dbd499178ab32cf120eb267387"
+    }
+  },
+  "stage": "parameterized_arithmetic_comparison_reports"
+}

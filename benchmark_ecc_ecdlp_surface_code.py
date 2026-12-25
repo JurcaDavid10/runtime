@@ -241,12 +241,8 @@ def summarize(rows, scenarios):
     return summary
 
 
-def write_results(
-    rows,
-    scenarios,
-    source_hashes,
-    output_dir,
-):
+def write_results(rows, scenarios, source_hashes, output_dir, *,
+                  stage=STAGE, analysis_summary=None):
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
 
@@ -287,7 +283,7 @@ def write_results(
 
     manifest = {
         "schema_version": 1,
-        "stage": STAGE,
+        "stage": stage,
         "model": MODEL,
         "source_sha256": source_hashes,
 
@@ -322,10 +318,9 @@ def write_results(
         ],
     }
 
-    inputs.write_json(
-        output_dir / "experiment_manifest.json",
-        manifest,
-    )
+    if analysis_summary is not None:
+        manifest["analysis_summary"] = analysis_summary
+    inputs.write_json(output_dir / "experiment_manifest.json", manifest)
 
     return manifest
 

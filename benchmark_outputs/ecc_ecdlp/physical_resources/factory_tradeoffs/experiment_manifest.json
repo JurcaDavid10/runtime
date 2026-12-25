@@ -1,0 +1,440 @@
+{
+  "analysis_summary": {
+    "factories_1": {
+      "conditional_metric_ranges": {
+        "factory_fraction_of_serial_time": {
+          "max": 0.8293844145995696,
+          "min": 0.820825698583885
+        },
+        "factory_runtime_s": {
+          "max": 5497.682057999999,
+          "min": 669.45615
+        },
+        "gate_runtime_s": {
+          "max": 1130.9475149999998,
+          "min": 146.132525
+        },
+        "modeled_physical_qubit_seconds": {
+          "max": 1796371871.5421457,
+          "min": 173173943.36275
+        },
+        "physical_qubit_ratio_vs_4_factories": {
+          "max": 0.9823437697526443,
+          "min": 0.8285714285714286
+        },
+        "serial_speedup_vs_4_factories": {
+          "max": 0.3843808103569235,
+          "min": 0.34782463691395854
+        }
+      },
+      "pareto_efficient_configurations": 36
+    },
+    "factories_16": {
+      "conditional_metric_ranges": {
+        "factory_fraction_of_serial_time": {
+          "max": 0.23302336171756702,
+          "min": 0.22259009997801554
+        },
+        "factory_runtime_s": {
+          "max": 318.15299999999996,
+          "min": 38.49395
+        },
+        "gate_runtime_s": {
+          "max": 1047.173625,
+          "min": 134.441923
+        },
+        "modeled_physical_qubit_seconds": {
+          "max": 624137221.3927499,
+          "min": 63977626.21635
+        },
+        "physical_qubit_ratio_vs_4_factories": {
+          "max": 1.6990291262135921,
+          "min": 1.631578947368421
+        },
+        "serial_speedup_vs_4_factories": {
+          "max": 1.6990698837356961,
+          "min": 1.6677682831022573
+        }
+      },
+      "pareto_efficient_configurations": 48
+    },
+    "factories_2": {
+      "conditional_metric_ranges": {
+        "factory_fraction_of_serial_time": {
+          "max": 0.708502795403893,
+          "min": 0.6961020924541218
+        },
+        "factory_runtime_s": {
+          "max": 2545.223175,
+          "min": 307.94982899999997
+        },
+        "gate_runtime_s": {
+          "max": 1047.173625,
+          "min": 134.441923
+        },
+        "modeled_physical_qubit_seconds": {
+          "max": 888406913.4336,
+          "min": 85104670.899248
+        },
+        "physical_qubit_ratio_vs_4_factories": {
+          "max": 1.0478749040538369,
+          "min": 0.883495145631068
+        },
+        "serial_speedup_vs_4_factories": {
+          "max": 0.6519492343519099,
+          "min": 0.5941859638237227
+        }
+      },
+      "pareto_efficient_configurations": 42
+    },
+    "factories_32": {
+      "conditional_metric_ranges": {
+        "factory_fraction_of_serial_time": {
+          "max": 0.13187687752571214,
+          "min": 0.12523320583164044
+        },
+        "factory_runtime_s": {
+          "max": 159.07649999999998,
+          "min": 19.246975
+        },
+        "gate_runtime_s": {
+          "max": 1047.173625,
+          "min": 134.441923
+        },
+        "modeled_physical_qubit_seconds": {
+          "max": 840686374.61775,
+          "min": 88047447.530812
+        },
+        "physical_qubit_ratio_vs_4_factories": {
+          "max": 3.1089913751136664,
+          "min": 2.473684210526316
+        },
+        "serial_speedup_vs_4_factories": {
+          "max": 1.9231379147007344,
+          "min": 1.7451920382215877
+        }
+      },
+      "pareto_efficient_configurations": 48
+    },
+    "factories_4": {
+      "conditional_metric_ranges": {
+        "factory_fraction_of_serial_time": {
+          "max": 0.548590293063106,
+          "min": 0.5338625222998526
+        },
+        "factory_runtime_s": {
+          "max": 1272.611725,
+          "min": 153.975041
+        },
+        "gate_runtime_s": {
+          "max": 1047.173625,
+          "min": 134.441923
+        },
+        "modeled_physical_qubit_seconds": {
+          "max": 643225442.2773,
+          "min": 62800486.575288005
+        },
+        "physical_qubit_ratio_vs_4_factories": {
+          "max": 1.0,
+          "min": 1.0
+        },
+        "serial_speedup_vs_4_factories": {
+          "max": 1.0,
+          "min": 1.0
+        }
+      },
+      "pareto_efficient_configurations": 48
+    },
+    "factories_8": {
+      "conditional_metric_ranges": {
+        "factory_fraction_of_serial_time": {
+          "max": 0.377970716455805,
+          "min": 0.3641287459828411
+        },
+        "factory_runtime_s": {
+          "max": 636.3059999999999,
+          "min": 76.987647
+        },
+        "gate_runtime_s": {
+          "max": 1047.173625,
+          "min": 134.441923
+        },
+        "modeled_physical_qubit_seconds": {
+          "max": 567719833.93875,
+          "min": 56764188.094459996
+        },
+        "physical_qubit_ratio_vs_4_factories": {
+          "max": 1.233009708737864,
+          "min": 1.2105263157894737
+        },
+        "serial_speedup_vs_4_factories": {
+          "max": 1.3779705531036648,
+          "min": 1.3641278464502389
+        }
+      },
+      "pareto_efficient_configurations": 48
+    }
+  },
+  "configurations": 360,
+  "limitations": [
+    "Conditional surface-code projections for the toy curve over F_17.",
+    "Residual magic-state error is exogenous and factory realizability is not established.",
+    "Serial non-overlapping gate/factory model; routing, measurement and injection overhead are not fully represented.",
+    "Rotation synthesis approximation is separate from the modeled patch and magic-state failure budget.",
+    "T-depth bounds are preserved, not treated as an actual physical schedule."
+  ],
+  "model": "surface_code_serial_scenario_v1",
+  "output_sha256": {
+    "physical_resources.csv": "cae65ed5293dc7e946bb3e48e39630654366bd8aa794144e9f9593f08ce1ec47",
+    "physical_resources.json": "e3edde5ab949a85dc44c0e0a9c4541660c383e1d16efe3e890be98f83bb1c277"
+  },
+  "scenario_assumptions": {
+    "factories_1": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 1,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "factories_16": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 16,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "factories_2": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 2,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "factories_32": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 32,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "factories_4": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "factories_8": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 8,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    }
+  },
+  "scenario_summary": {
+    "factories_1": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 27,
+          "min": 25
+        },
+        "serial_runtime_s": {
+          "max": 6628.629572999999,
+          "min": 815.588675
+        },
+        "total_physical_qubits": {
+          "max": 279744,
+          "min": 212330
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "factories_16": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 1365.326625,
+          "min": 172.935873
+        },
+        "total_physical_qubits": {
+          "max": 464628,
+          "min": 369950
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "factories_2": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 3592.3968,
+          "min": 442.391752
+        },
+        "total_physical_qubits": {
+          "max": 254796,
+          "min": 192374
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "factories_32": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 1206.250125,
+          "min": 153.688898
+        },
+        "total_physical_qubits": {
+          "max": 704436,
+          "min": 572894
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "factories_4": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 2319.78535,
+          "min": 288.416964
+        },
+        "total_physical_qubits": {
+          "max": 284772,
+          "min": 217742
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "factories_8": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 1683.479625,
+          "min": 211.42956999999998
+        },
+        "total_physical_qubits": {
+          "max": 344724,
+          "min": 268478
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    }
+  },
+  "schema_version": 1,
+  "source_sha256": {
+    "logical_source": {
+      "experiment_manifest.json": "0a7bbc17c1cbc21d1f124cd9bbd8075812adca032e7bf21a80668e96c71fe64e",
+      "logical_resources.csv": "6b78f8f165fd13d082e3e516e6eb94ae87d235179bbd79b5428ff398c1d65a45",
+      "logical_resources.json": "de51dd21b4416393f054dede856af5dc84188d42c685d0a159cb627d40a53ec5"
+    },
+    "physical_inputs": {
+      "experiment_manifest.json": "5084d918a8c7e4c67742f8893ce1b9a4d536a52f2768831dc72877641c449c31",
+      "physical_inputs.csv": "c3c44377248aceab1c45fe935f3586f306b881b1ae6143c68eee3491283e9b22",
+      "physical_inputs.json": "1a78e742d35773908c2d0efb9ae8181a4242b603a092264072af3c0d4886baba"
+    },
+    "reference_scenarios": {
+      "experiment_manifest.json": "c018d415654ba81d84ebcd835dd3aff5bcd241d103e96492680f8edc6a5c9603",
+      "physical_resources.csv": "20686af8d2c26f1af70f0249c97f630e962091a7462f872a6f7369de9f0a8cc2",
+      "physical_resources.json": "5e2f24f8ace0507162da73b56e79a2bd38ef57bc667190693ffa3ca3216d5a6b"
+    }
+  },
+  "stage": "ecdlp_factory_tradeoffs",
+  "status_counts": {
+    "NOT_EVALUATED": 72,
+    "OK": 288
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "comparison_selection": {
+    "ell_bits": 5,
+    "epsilon_per_rotation": 0.001,
+    "factory_and_sensitivity_policy": "ccx_chain",
+    "k_bits": 5
+  },
+  "coverage": {
+    "factory_tradeoffs": {
+      "NOT_EVALUATED": 72,
+      "OK": 288
+    },
+    "hardware_sensitivity": {
+      "INFEASIBLE": 558,
+      "NOT_EVALUATED": 324,
+      "OK": 738
+    },
+    "reference_scenarios": {
+      "INFEASIBLE": 48,
+      "NOT_EVALUATED": 24,
+      "OK": 48
+    }
+  },
+  "cycle_time_comparison": [
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "cycle_time_us": 0.1,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 231.978535,
+      "total_physical_qubits": 277278
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "cycle_time_us": 1.0,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 2319.78535,
+      "total_physical_qubits": 277278
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "cycle_time_us": 10.0,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 23197.853499999997,
+      "total_physical_qubits": 277278
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "cycle_time_us": 0.1,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 184.372135,
+      "total_physical_qubits": 284772
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "cycle_time_us": 1.0,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 1843.72135,
+      "total_physical_qubits": 284772
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "cycle_time_us": 10.0,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 18437.213499999998,
+      "total_physical_qubits": 284772
+    }
+  ],
+  "factory_comparison": [
+    {
+      "architecture": "baseline",
+      "code_distance": 27,
+      "factories": 1,
+      "factory_fraction_of_serial_time": 0.8293844145995696,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 1796371871.5421457,
+      "pareto_efficient": false,
+      "serial_runtime_s": 6628.629572999999,
+      "total_physical_qubits": 271002
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "factories": 2,
+      "factory_fraction_of_serial_time": 0.708502795403893,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 888406913.4336,
+      "pareto_efficient": true,
+      "serial_runtime_s": 3592.3968,
+      "total_physical_qubits": 247302
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "factories": 4,
+      "factory_fraction_of_serial_time": 0.548590293063106,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 643225442.2773,
+      "pareto_efficient": true,
+      "serial_runtime_s": 2319.78535,
+      "total_physical_qubits": 277278
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "factories": 8,
+      "factory_fraction_of_serial_time": 0.377970716455805,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 567719833.93875,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1683.479625,
+      "total_physical_qubits": 337230
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "factories": 16,
+      "factory_fraction_of_serial_time": 0.23302336171756702,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 624137221.3927499,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1365.326625,
+      "total_physical_qubits": 457134
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "factories": 32,
+      "factory_fraction_of_serial_time": 0.13187687752571214,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 840686374.61775,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1206.250125,
+      "total_physical_qubits": 696942
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 27,
+      "factories": 1,
+      "factory_fraction_of_serial_time": 0.824865197778569,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 1460678991.579072,
+      "pareto_efficient": false,
+      "serial_runtime_s": 5221.484613,
+      "total_physical_qubits": 279744
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "factories": 2,
+      "factory_fraction_of_serial_time": 0.7019324048775295,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 723803277.7728,
+      "pareto_efficient": true,
+      "serial_runtime_s": 2840.7167999999997,
+      "total_physical_qubits": 254796
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "factories": 4,
+      "factory_fraction_of_serial_time": 0.5407518468015787,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 525040216.2822,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1843.72135,
+      "total_physical_qubits": 284772
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "factories": 8,
+      "factory_fraction_of_serial_time": 0.37056887103064373,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 463730868.90449995,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1345.2236249999999,
+      "total_physical_qubits": 344724
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "factories": 16,
+      "factory_fraction_of_serial_time": 0.22742223616719226,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 509220498.06450003,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1095.974625,
+      "total_physical_qubits": 464628
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "factories": 32,
+      "factory_fraction_of_serial_time": 0.1283002871904711,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 684253996.6545,
+      "pareto_efficient": true,
+      "serial_runtime_s": 971.3501249999999,
+      "total_physical_qubits": 704436
+    }
+  ],
+  "magic_error_feasibility": [
+    {
+      "residual_magic_error": 1e-07,
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    {
+      "residual_magic_error": 1e-09,
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    {
+      "residual_magic_error": 1e-10,
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    }
+  ],
+  "minimum_tested_space_time": {
+    "baseline": {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "factories": 8,
+      "factory_fraction_of_serial_time": 0.377970716455805,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 567719833.93875,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1683.479625,
+      "total_physical_qubits": 337230
+    },
+    "optimized_rccx": {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "factories": 8,
+      "factory_fraction_of_serial_time": 0.37056887103064373,
+      "mcx_policy": "ccx_chain",
+      "modeled_physical_qubit_seconds": 463730868.90449995,
+      "pareto_efficient": true,
+      "serial_runtime_s": 1345.2236249999999,
+      "total_physical_qubits": 344724
+    }
+  },
+  "physical_error_comparison": [
+    {
+      "architecture": "baseline",
+      "code_distance": 13,
+      "mcx_policy": "ccx_chain",
+      "physical_error_rate": 0.0001,
+      "serial_runtime_s": 1206.288382,
+      "total_physical_qubits": 74814
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "mcx_policy": "ccx_chain",
+      "physical_error_rate": 0.001,
+      "serial_runtime_s": 2319.78535,
+      "total_physical_qubits": 277278
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 51,
+      "mcx_policy": "ccx_chain",
+      "physical_error_rate": 0.003,
+      "serial_runtime_s": 4732.362114,
+      "total_physical_qubits": 1154622
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 13,
+      "mcx_policy": "ccx_chain",
+      "physical_error_rate": 0.0001,
+      "serial_runtime_s": 958.735102,
+      "total_physical_qubits": 76836
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "mcx_policy": "ccx_chain",
+      "physical_error_rate": 0.001,
+      "serial_runtime_s": 1843.72135,
+      "total_physical_qubits": 284772
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 49,
+      "mcx_policy": "ccx_chain",
+      "physical_error_rate": 0.003,
+      "serial_runtime_s": 3613.6938459999997,
+      "total_physical_qubits": 1094628
+    }
+  ],
+  "reference_comparison": [
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 2319.78535,
+      "total_physical_qubits": 277278
+    },
+    {
+      "architecture": "baseline",
+      "code_distance": 25,
+      "mcx_policy": "rccx_chain",
+      "serial_runtime_s": 1578.55735,
+      "total_physical_qubits": 277278
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "mcx_policy": "ccx_chain",
+      "serial_runtime_s": 1843.72135,
+      "total_physical_qubits": 284772
+    },
+    {
+      "architecture": "optimized_rccx",
+      "code_distance": 25,
+      "mcx_policy": "rccx_chain",
+      "serial_runtime_s": 1578.55735,
+      "total_physical_qubits": 284772
+    }
+  ],
+  "scope": "Conditional ECDLP surface-code scenarios on the toy curve over F_17",
+  "total_scenario_records": 2100
+}

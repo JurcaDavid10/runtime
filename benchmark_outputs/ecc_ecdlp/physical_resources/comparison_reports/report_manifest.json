@@ -1,0 +1,48 @@
+{
+  "input_sha256": {
+    "logical_inputs": {
+      "logical_source": {
+        "experiment_manifest.json": "0a7bbc17c1cbc21d1f124cd9bbd8075812adca032e7bf21a80668e96c71fe64e",
+        "logical_resources.csv": "6b78f8f165fd13d082e3e516e6eb94ae87d235179bbd79b5428ff398c1d65a45",
+        "logical_resources.json": "de51dd21b4416393f054dede856af5dc84188d42c685d0a159cb627d40a53ec5"
+      },
+      "physical_inputs": {
+        "experiment_manifest.json": "5084d918a8c7e4c67742f8893ce1b9a4d536a52f2768831dc72877641c449c31",
+        "physical_inputs.csv": "c3c44377248aceab1c45fe935f3586f306b881b1ae6143c68eee3491283e9b22",
+        "physical_inputs.json": "1a78e742d35773908c2d0efb9ae8181a4242b603a092264072af3c0d4886baba"
+      }
+    },
+    "physical_datasets": {
+      "factory_tradeoffs": {
+        "experiment_manifest.json": "c7660fb85cffe9f0c3e08d2d5529f276a2498281000f55f15ba1e3f10e952c96",
+        "physical_resources.csv": "cae65ed5293dc7e946bb3e48e39630654366bd8aa794144e9f9593f08ce1ec47",
+        "physical_resources.json": "e3edde5ab949a85dc44c0e0a9c4541660c383e1d16efe3e890be98f83bb1c277"
+      },
+      "hardware_sensitivity": {
+        "experiment_manifest.json": "d726f52a02d84130a027a9060fdaaa752ea2bef886ec97680e87edde3ec593f6",
+        "physical_resources.csv": "84c3b07bbfd16e59321a00a4f9261c6bfb3e339155b84ba54156d544e33bfc28",
+        "physical_resources.json": "55871411d4f11bfb40c7c6f2363a2d8f9be26b8db741d6ecfe24d6ca4e4ee9f6"
+      },
+      "reference_scenarios": {
+        "experiment_manifest.json": "c018d415654ba81d84ebcd835dd3aff5bcd241d103e96492680f8edc6a5c9603",
+        "physical_resources.csv": "20686af8d2c26f1af70f0249c97f630e962091a7462f872a6f7369de9f0a8cc2",
+        "physical_resources.json": "5e2f24f8ace0507162da73b56e79a2bd38ef57bc667190693ffa3ca3216d5a6b"
+      }
+    }
+  },
+  "model": "surface_code_serial_scenario_v1",
+  "output_sha256": {
+    "architecture_tradeoffs.png": "7b6d95b833730166f34695403a33aa0b0cb5d245628ebb1b0e328300e3b2a9bf",
+    "cycle_time_scaling.png": "9f1ca944fa0f0a39c47868227333994238bb99d88a2c51c1b9fa30e2bd4c8ac7",
+    "factory_pareto_space_time.png": "58a21c8c2646df6e389283ea78424ea1ed104fbbf8bc1d2d43bb8785043e8d8e",
+    "factory_scaling.png": "7290b7928d6876bc51babe410893740f129774141d8c328ce9f35daf6d1699a6",
+    "magic_error_feasibility.png": "0fbe558fa20bdf81b37563ae7c3b6b3231069fd35687d8cbe32f5efe0e3a083f",
+    "physical_error_sensitivity.png": "6acce68ad8a6222f2a5d37050f584d09b0d32bc3a56a54ff6bb2373a5398f47b",
+    "physical_resource_report.md": "24f5ce3bdad81fa0f3323b58fbec3010ae527e3f3b5f95f4fc27e576da643fd0",
+    "scenario_coverage.png": "184e165065ec311e916bca31533d4efba1c4013546a1dbacc32e9ed2733c1c19",
+    "summary_metrics.json": "b74a5fda668207712c1042dd7833b39b1043df9204799b6fc62188f8d463687a"
+  },
+  "schema_version": 1,
+  "stage": "ecdlp_physical_comparison_reports",
+  "total_scenario_records": 2100
+}

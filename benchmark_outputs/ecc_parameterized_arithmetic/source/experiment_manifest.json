@@ -1,0 +1,58 @@
+{
+  "architectures": [
+    "exact_mcx",
+    "clean_rccx"
+  ],
+  "configurations": 90,
+  "count_method_counts": {
+    "direct_source_count": 72,
+    "verified_hierarchical_composition": 18
+  },
+  "hierarchical_component_checks": 36,
+  "limitations": [
+    "Uncompiled source circuit resources.",
+    "Raw gate granularities differ between architectures.",
+    "Inversion counts are verified hierarchical compositions.",
+    "Hierarchical source depth is bounded, not directly measured.",
+    "No Clifford+T or physical resource estimation performed.",
+    "Curve field moduli are limited to the validated toy catalog."
+  ],
+  "model": "verified_source_hierarchy_v1",
+  "moduli": [
+    5,
+    7,
+    11,
+    17,
+    31,
+    61,
+    127,
+    251,
+    257
+  ],
+  "operations": [
+    "addition",
+    "subtraction",
+    "multiplication",
+    "squaring",
+    "inversion"
+  ],
+  "output_sha256": {
+    "source_resources.csv": "81b78958b9dfa09d3c26da9e1740a8c6e4f1fc2921e8e5d771bda8af620e9329",
+    "source_resources.json": "3da1d1276931db478921796c32e9cb75a22140dbd499178ab32cf120eb267387"
+  },
+  "qiskit_version": "2.1.2",
+  "schema_version": 1,
+  "source_sha256": {
+    "benchmark_parameterized_modular_arithmetic.py": "d7690e198bfe8c9e2512a07a56c5ddc24450432fe22bb5b120fceaab60c0803e",
+    "ecc_parameterized_curve_selection.py": "03107d0a1c6336fac6496c4707d865de27a85001d9434ac90deb164f128fbdd4",
+    "ecc_parameterized_point_encoding.py": "710539013f7758649442f5c9ab5df9a5e91e85b22262efe0bea08156587f052a",
+    "ecc_parameterized_reference.py": "c659c36c5393af920fcb817070706b326dd2be0fc28d207e1aa8f11117fbd690",
+    "parameterized_modular_arithmetic.py": "c52a00ddea0760b4db0f67771364a5cef09d1acc862be76eba18759751361c08",
+    "parameterized_modular_inversion.py": "90f95a5061769c0621fa4ab51168f8d20efc2bf63ef390d8ad4b06c9a3ea17e5",
+    "parameterized_modular_products.py": "6f82c5d40ecfda9d335e29532baca5d844b7910d900c794ae01e4a8efdb5b4ba"
+  },
+  "stage": "parameterized_arithmetic_source_resources",
+  "status_counts": {
+    "constructed": 90
+  }
+}

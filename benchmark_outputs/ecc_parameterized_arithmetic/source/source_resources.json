@@ -1,0 +1,6263 @@
+[
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 50,
+    "outer_operations": 91,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 50,
+    "source_depth_lower_bound": 50,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 50,
+    "source_operation_counts": {
+      "ccx": 6,
+      "cx": 10,
+      "mcx": 23,
+      "x": 52
+    },
+    "source_operations": 91,
+    "source_qubits": 9,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 118,
+    "outer_operations": 175,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 118,
+    "source_depth_lower_bound": 118,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 118,
+    "source_operation_counts": {
+      "ccx": 29,
+      "cx": 10,
+      "rccx": 42,
+      "rccx_dg": 42,
+      "x": 52
+    },
+    "source_operations": 175,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 50,
+    "outer_operations": 91,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 50,
+    "source_depth_lower_bound": 50,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 50,
+    "source_operation_counts": {
+      "ccx": 6,
+      "cx": 10,
+      "mcx": 23,
+      "x": 52
+    },
+    "source_operations": 91,
+    "source_qubits": 9,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 118,
+    "outer_operations": 175,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 118,
+    "source_depth_lower_bound": 118,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 118,
+    "source_operation_counts": {
+      "ccx": 29,
+      "cx": 10,
+      "rccx": 42,
+      "rccx_dg": 42,
+      "x": 52
+    },
+    "source_operations": 175,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 139,
+    "outer_operations": 235,
+    "partial_product_terms": 9,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 139,
+    "source_depth_lower_bound": 139,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 139,
+    "source_operation_counts": {
+      "ccx": 18,
+      "cx": 24,
+      "mcx": 69,
+      "x": 124
+    },
+    "source_operations": 235,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 556,
+    "outer_operations": 717,
+    "partial_product_terms": 9,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 556,
+    "source_depth_lower_bound": 556,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 556,
+    "source_operation_counts": {
+      "ccx": 87,
+      "cx": 24,
+      "rccx": 241,
+      "rccx_dg": 241,
+      "x": 124
+    },
+    "source_operations": 717,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 92,
+    "outer_operations": 149,
+    "partial_product_terms": 6,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 92,
+    "source_depth_lower_bound": 92,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 92,
+    "source_operation_counts": {
+      "ccx": 12,
+      "cx": 16,
+      "mcx": 45,
+      "x": 76
+    },
+    "source_operations": 149,
+    "source_qubits": 9,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p5_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 265,
+    "outer_operations": 357,
+    "partial_product_terms": 6,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 265,
+    "source_depth_lower_bound": 265,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 265,
+    "source_operation_counts": {
+      "ccx": 57,
+      "cx": 16,
+      "rccx": 104,
+      "rccx_dg": 104,
+      "x": 76
+    },
+    "source_operations": 357,
+    "source_qubits": 14,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": 1,
+    "forward_squarings": 1,
+    "forward_stages": 2,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 1,
+        "source_depth": 139,
+        "source_operation_counts": {
+          "ccx": 18,
+          "cx": 24,
+          "mcx": 69,
+          "x": 124
+        },
+        "source_operations": 235,
+        "source_qubits": 13
+      },
+      "forward_square": {
+        "occurrences": 1,
+        "source_depth": 92,
+        "source_operation_counts": {
+          "ccx": 12,
+          "cx": 16,
+          "mcx": 45,
+          "x": 76
+        },
+        "source_operations": 149,
+        "source_qubits": 9
+      },
+      "inverse_multiply": {
+        "occurrences": 1,
+        "source_depth": 139,
+        "source_operation_counts": {
+          "ccx": 18,
+          "cx": 24,
+          "mcx": 69,
+          "x": 124
+        },
+        "source_operations": 235,
+        "source_qubits": 13
+      },
+      "inverse_square": {
+        "occurrences": 1,
+        "source_depth": 92,
+        "source_operation_counts": {
+          "ccx": 12,
+          "cx": 16,
+          "mcx": 45,
+          "x": 76
+        },
+        "source_operations": 149,
+        "source_qubits": 9
+      }
+    },
+    "inversion_exponent": 3,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 5,
+    "outer_operations": 7,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 139,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 463,
+    "source_operation_counts": {
+      "ccx": 60,
+      "cx": 83,
+      "mcx": 228,
+      "x": 400
+    },
+    "source_operations": 771,
+    "source_qubits": 16,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p5_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 5,
+    "forward_multiplications": 1,
+    "forward_squarings": 1,
+    "forward_stages": 2,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 7,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 1,
+        "source_depth": 556,
+        "source_operation_counts": {
+          "ccx": 87,
+          "cx": 24,
+          "rccx": 241,
+          "rccx_dg": 241,
+          "x": 124
+        },
+        "source_operations": 717,
+        "source_qubits": 19
+      },
+      "forward_square": {
+        "occurrences": 1,
+        "source_depth": 265,
+        "source_operation_counts": {
+          "ccx": 57,
+          "cx": 16,
+          "rccx": 104,
+          "rccx_dg": 104,
+          "x": 76
+        },
+        "source_operations": 357,
+        "source_qubits": 14
+      },
+      "inverse_multiply": {
+        "occurrences": 1,
+        "source_depth": 556,
+        "source_operation_counts": {
+          "ccx": 87,
+          "cx": 24,
+          "rccx": 241,
+          "rccx_dg": 241,
+          "x": 124
+        },
+        "source_operations": 717,
+        "source_qubits": 19
+      },
+      "inverse_square": {
+        "occurrences": 1,
+        "source_depth": 265,
+        "source_operation_counts": {
+          "ccx": 57,
+          "cx": 16,
+          "rccx": 104,
+          "rccx_dg": 104,
+          "x": 76
+        },
+        "source_operations": 357,
+        "source_qubits": 14
+      }
+    },
+    "inversion_exponent": 3,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 5,
+    "outer_operations": 7,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": false,
+    "public_key": [
+      1,
+      3
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 556,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 1643,
+    "source_operation_counts": {
+      "ccx": 288,
+      "cx": 83,
+      "rccx": 690,
+      "rccx_dg": 690,
+      "x": 400
+    },
+    "source_operations": 2151,
+    "source_qubits": 22,
+    "status": "constructed",
+    "subgroup_order": 7
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 50,
+    "outer_operations": 93,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 50,
+    "source_depth_lower_bound": 50,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 50,
+    "source_operation_counts": {
+      "ccx": 7,
+      "cx": 7,
+      "mcx": 25,
+      "x": 54
+    },
+    "source_operations": 93,
+    "source_qubits": 9,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 130,
+    "outer_operations": 187,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 130,
+    "source_depth_lower_bound": 130,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 130,
+    "source_operation_counts": {
+      "ccx": 32,
+      "cx": 7,
+      "rccx": 47,
+      "rccx_dg": 47,
+      "x": 54
+    },
+    "source_operations": 187,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 50,
+    "outer_operations": 93,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 50,
+    "source_depth_lower_bound": 50,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 50,
+    "source_operation_counts": {
+      "ccx": 7,
+      "cx": 7,
+      "mcx": 25,
+      "x": 54
+    },
+    "source_operations": 93,
+    "source_qubits": 9,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 130,
+    "outer_operations": 187,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 130,
+    "source_depth_lower_bound": 130,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 130,
+    "source_operation_counts": {
+      "ccx": 32,
+      "cx": 7,
+      "rccx": 47,
+      "rccx_dg": 47,
+      "x": 54
+    },
+    "source_operations": 187,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 123,
+    "outer_operations": 225,
+    "partial_product_terms": 9,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 123,
+    "source_depth_lower_bound": 123,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 123,
+    "source_operation_counts": {
+      "ccx": 15,
+      "cx": 15,
+      "mcx": 69,
+      "x": 126
+    },
+    "source_operations": 225,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 564,
+    "outer_operations": 711,
+    "partial_product_terms": 9,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 564,
+    "source_depth_lower_bound": 564,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 564,
+    "source_operation_counts": {
+      "ccx": 84,
+      "cx": 15,
+      "rccx": 243,
+      "rccx_dg": 243,
+      "x": 126
+    },
+    "source_operations": 711,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 86,
+    "outer_operations": 150,
+    "partial_product_terms": 6,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 86,
+    "source_depth_lower_bound": 86,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 86,
+    "source_operation_counts": {
+      "ccx": 10,
+      "cx": 10,
+      "mcx": 46,
+      "x": 84
+    },
+    "source_operations": 150,
+    "source_qubits": 9,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p7_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 273,
+    "outer_operations": 366,
+    "partial_product_terms": 6,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "direct_source_count",
+    "source_depth": 273,
+    "source_depth_lower_bound": 273,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 273,
+    "source_operation_counts": {
+      "ccx": 56,
+      "cx": 10,
+      "rccx": 108,
+      "rccx_dg": 108,
+      "x": 84
+    },
+    "source_operations": 366,
+    "source_qubits": 14,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        4,
+        1,
+        5
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": 1,
+    "forward_squarings": 2,
+    "forward_stages": 3,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 1,
+        "source_depth": 123,
+        "source_operation_counts": {
+          "ccx": 15,
+          "cx": 15,
+          "mcx": 69,
+          "x": 126
+        },
+        "source_operations": 225,
+        "source_qubits": 13
+      },
+      "forward_square": {
+        "occurrences": 2,
+        "source_depth": 86,
+        "source_operation_counts": {
+          "ccx": 10,
+          "cx": 10,
+          "mcx": 46,
+          "x": 84
+        },
+        "source_operations": 150,
+        "source_qubits": 9
+      },
+      "inverse_multiply": {
+        "occurrences": 1,
+        "source_depth": 123,
+        "source_operation_counts": {
+          "ccx": 15,
+          "cx": 15,
+          "mcx": 69,
+          "x": 126
+        },
+        "source_operations": 225,
+        "source_qubits": 13
+      },
+      "inverse_square": {
+        "occurrences": 2,
+        "source_depth": 86,
+        "source_operation_counts": {
+          "ccx": 10,
+          "cx": 10,
+          "mcx": 46,
+          "x": 84
+        },
+        "source_operations": 150,
+        "source_qubits": 9
+      }
+    },
+    "inversion_exponent": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 7,
+    "outer_operations": 9,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 123,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 591,
+    "source_operation_counts": {
+      "ccx": 70,
+      "cx": 73,
+      "mcx": 322,
+      "x": 588
+    },
+    "source_operations": 1053,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        4,
+        1,
+        5
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p7_a2_b1",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 1,
+    "field_bits": 3,
+    "field_modulus": 7,
+    "forward_multiplications": 1,
+    "forward_squarings": 2,
+    "forward_stages": 3,
+    "generator": [
+      0,
+      1
+    ],
+    "group_order": 5,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 1,
+        "source_depth": 564,
+        "source_operation_counts": {
+          "ccx": 84,
+          "cx": 15,
+          "rccx": 243,
+          "rccx_dg": 243,
+          "x": 126
+        },
+        "source_operations": 711,
+        "source_qubits": 19
+      },
+      "forward_square": {
+        "occurrences": 2,
+        "source_depth": 273,
+        "source_operation_counts": {
+          "ccx": 56,
+          "cx": 10,
+          "rccx": 108,
+          "rccx_dg": 108,
+          "x": 84
+        },
+        "source_operations": 366,
+        "source_qubits": 14
+      },
+      "inverse_multiply": {
+        "occurrences": 1,
+        "source_depth": 564,
+        "source_operation_counts": {
+          "ccx": 84,
+          "cx": 15,
+          "rccx": 243,
+          "rccx_dg": 243,
+          "x": 126
+        },
+        "source_operations": 711,
+        "source_qubits": 19
+      },
+      "inverse_square": {
+        "occurrences": 2,
+        "source_depth": 273,
+        "source_operation_counts": {
+          "ccx": 56,
+          "cx": 10,
+          "rccx": 108,
+          "rccx_dg": 108,
+          "x": 84
+        },
+        "source_operations": 366,
+        "source_qubits": 14
+      }
+    },
+    "inversion_exponent": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 7,
+    "outer_operations": 9,
+    "partial_product_terms": null,
+    "point_bits": 7,
+    "primary_case": true,
+    "public_key": [
+      1,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 3,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 564,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 2221,
+    "source_operation_counts": {
+      "ccx": 392,
+      "cx": 73,
+      "rccx": 918,
+      "rccx_dg": 918,
+      "x": 588
+    },
+    "source_operations": 2889,
+    "source_qubits": 25,
+    "status": "constructed",
+    "subgroup_order": 5
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 84,
+    "outer_operations": 161,
+    "partial_product_terms": null,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 84,
+    "source_depth_lower_bound": 84,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 84,
+    "source_operation_counts": {
+      "ccx": 8,
+      "cx": 12,
+      "mcx": 43,
+      "x": 98
+    },
+    "source_operations": 161,
+    "source_qubits": 11,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 251,
+    "outer_operations": 353,
+    "partial_product_terms": null,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 251,
+    "source_depth_lower_bound": 251,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 251,
+    "source_operation_counts": {
+      "ccx": 51,
+      "cx": 12,
+      "rccx": 96,
+      "rccx_dg": 96,
+      "x": 98
+    },
+    "source_operations": 353,
+    "source_qubits": 16,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 84,
+    "outer_operations": 161,
+    "partial_product_terms": null,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 84,
+    "source_depth_lower_bound": 84,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 84,
+    "source_operation_counts": {
+      "ccx": 8,
+      "cx": 12,
+      "mcx": 43,
+      "x": 98
+    },
+    "source_operations": 161,
+    "source_qubits": 11,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 251,
+    "outer_operations": 353,
+    "partial_product_terms": null,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 251,
+    "source_depth_lower_bound": 251,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 251,
+    "source_operation_counts": {
+      "ccx": 51,
+      "cx": 12,
+      "rccx": 96,
+      "rccx_dg": 96,
+      "x": 98
+    },
+    "source_operations": 353,
+    "source_qubits": 16,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 309,
+    "outer_operations": 537,
+    "partial_product_terms": 16,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 309,
+    "source_depth_lower_bound": 309,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 309,
+    "source_operation_counts": {
+      "ccx": 32,
+      "cx": 38,
+      "mcx": 165,
+      "x": 302
+    },
+    "source_operations": 537,
+    "source_qubits": 16,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 1423,
+    "outer_operations": 1783,
+    "partial_product_terms": 16,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1423,
+    "source_depth_lower_bound": 1423,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1423,
+    "source_operation_counts": {
+      "ccx": 197,
+      "cx": 38,
+      "rccx": 623,
+      "rccx_dg": 623,
+      "x": 302
+    },
+    "source_operations": 1783,
+    "source_qubits": 23,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 212,
+    "outer_operations": 354,
+    "partial_product_terms": 10,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 212,
+    "source_depth_lower_bound": 212,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 212,
+    "source_operation_counts": {
+      "ccx": 20,
+      "cx": 24,
+      "mcx": 114,
+      "x": 196
+    },
+    "source_operations": 354,
+    "source_qubits": 11,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p11_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 768,
+    "outer_operations": 990,
+    "partial_product_terms": 10,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 768,
+    "source_depth_lower_bound": 768,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 768,
+    "source_operation_counts": {
+      "ccx": 134,
+      "cx": 24,
+      "rccx": 318,
+      "rccx_dg": 318,
+      "x": 196
+    },
+    "source_operations": 990,
+    "source_qubits": 17,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        4,
+        4,
+        8
+      ],
+      [
+        8,
+        1,
+        9
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": 1,
+    "forward_squarings": 3,
+    "forward_stages": 4,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 1,
+        "source_depth": 309,
+        "source_operation_counts": {
+          "ccx": 32,
+          "cx": 38,
+          "mcx": 165,
+          "x": 302
+        },
+        "source_operations": 537,
+        "source_qubits": 16
+      },
+      "forward_square": {
+        "occurrences": 3,
+        "source_depth": 212,
+        "source_operation_counts": {
+          "ccx": 20,
+          "cx": 24,
+          "mcx": 114,
+          "x": 196
+        },
+        "source_operations": 354,
+        "source_qubits": 11
+      },
+      "inverse_multiply": {
+        "occurrences": 1,
+        "source_depth": 309,
+        "source_operation_counts": {
+          "ccx": 32,
+          "cx": 38,
+          "mcx": 165,
+          "x": 302
+        },
+        "source_operations": 537,
+        "source_qubits": 16
+      },
+      "inverse_square": {
+        "occurrences": 3,
+        "source_depth": 212,
+        "source_operation_counts": {
+          "ccx": 20,
+          "cx": 24,
+          "mcx": 114,
+          "x": 196
+        },
+        "source_operations": 354,
+        "source_qubits": 11
+      }
+    },
+    "inversion_exponent": 9,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 9,
+    "outer_operations": 12,
+    "partial_product_terms": null,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 309,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 1891,
+    "source_operation_counts": {
+      "ccx": 184,
+      "cx": 224,
+      "mcx": 1014,
+      "x": 1780
+    },
+    "source_operations": 3202,
+    "source_qubits": 28,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        4,
+        4,
+        8
+      ],
+      [
+        8,
+        1,
+        9
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p11_a2_b4",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 4,
+    "field_bits": 4,
+    "field_modulus": 11,
+    "forward_multiplications": 1,
+    "forward_squarings": 3,
+    "forward_stages": 4,
+    "generator": [
+      0,
+      2
+    ],
+    "group_order": 17,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 1,
+        "source_depth": 1423,
+        "source_operation_counts": {
+          "ccx": 197,
+          "cx": 38,
+          "rccx": 623,
+          "rccx_dg": 623,
+          "x": 302
+        },
+        "source_operations": 1783,
+        "source_qubits": 23
+      },
+      "forward_square": {
+        "occurrences": 3,
+        "source_depth": 768,
+        "source_operation_counts": {
+          "ccx": 134,
+          "cx": 24,
+          "rccx": 318,
+          "rccx_dg": 318,
+          "x": 196
+        },
+        "source_operations": 990,
+        "source_qubits": 17
+      },
+      "inverse_multiply": {
+        "occurrences": 1,
+        "source_depth": 1423,
+        "source_operation_counts": {
+          "ccx": 197,
+          "cx": 38,
+          "rccx": 623,
+          "rccx_dg": 623,
+          "x": 302
+        },
+        "source_operations": 1783,
+        "source_qubits": 23
+      },
+      "inverse_square": {
+        "occurrences": 3,
+        "source_depth": 768,
+        "source_operation_counts": {
+          "ccx": 134,
+          "cx": 24,
+          "rccx": 318,
+          "rccx_dg": 318,
+          "x": 196
+        },
+        "source_operations": 990,
+        "source_qubits": 17
+      }
+    },
+    "inversion_exponent": 9,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 9,
+    "outer_operations": 12,
+    "partial_product_terms": null,
+    "point_bits": 9,
+    "primary_case": true,
+    "public_key": [
+      3,
+      2
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 1423,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 7455,
+    "source_operation_counts": {
+      "ccx": 1198,
+      "cx": 224,
+      "rccx": 3154,
+      "rccx_dg": 3154,
+      "x": 1780
+    },
+    "source_operations": 9510,
+    "source_qubits": 35,
+    "status": "constructed",
+    "subgroup_order": 17
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 141,
+    "outer_operations": 238,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 141,
+    "source_depth_lower_bound": 141,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 141,
+    "source_operation_counts": {
+      "ccx": 20,
+      "cx": 24,
+      "mcx": 70,
+      "x": 124
+    },
+    "source_operations": 238,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 440,
+    "outer_operations": 578,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 440,
+    "source_depth_lower_bound": 440,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 440,
+    "source_operation_counts": {
+      "ccx": 90,
+      "cx": 24,
+      "rccx": 170,
+      "rccx_dg": 170,
+      "x": 124
+    },
+    "source_operations": 578,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 141,
+    "outer_operations": 238,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 141,
+    "source_depth_lower_bound": 141,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 141,
+    "source_operation_counts": {
+      "ccx": 20,
+      "cx": 24,
+      "mcx": 70,
+      "x": 124
+    },
+    "source_operations": 238,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 440,
+    "outer_operations": 578,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 440,
+    "source_depth_lower_bound": 440,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 440,
+    "source_operation_counts": {
+      "ccx": 90,
+      "cx": 24,
+      "rccx": 170,
+      "rccx_dg": 170,
+      "x": 124
+    },
+    "source_operations": 578,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 744,
+    "outer_operations": 1117,
+    "partial_product_terms": 25,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 744,
+    "source_depth_lower_bound": 744,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 744,
+    "source_operation_counts": {
+      "ccx": 100,
+      "cx": 106,
+      "mcx": 407,
+      "x": 504
+    },
+    "source_operations": 1117,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 3497,
+    "outer_operations": 4101,
+    "partial_product_terms": 25,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 3497,
+    "source_depth_lower_bound": 3497,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 3497,
+    "source_operation_counts": {
+      "ccx": 507,
+      "cx": 106,
+      "rccx": 1492,
+      "rccx_dg": 1492,
+      "x": 504
+    },
+    "source_operations": 4101,
+    "source_qubits": 27,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 446,
+    "outer_operations": 664,
+    "partial_product_terms": 15,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 446,
+    "source_depth_lower_bound": 446,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 446,
+    "source_operation_counts": {
+      "ccx": 60,
+      "cx": 64,
+      "mcx": 248,
+      "x": 292
+    },
+    "source_operations": 664,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p17_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 1743,
+    "outer_operations": 2088,
+    "partial_product_terms": 15,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1743,
+    "source_depth_lower_bound": 1743,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1743,
+    "source_operation_counts": {
+      "ccx": 308,
+      "cx": 64,
+      "rccx": 712,
+      "rccx_dg": 712,
+      "x": 292
+    },
+    "source_operations": 2088,
+    "source_qubits": 20,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        3,
+        15
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": 2,
+    "forward_squarings": 3,
+    "forward_stages": 5,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 2,
+        "source_depth": 744,
+        "source_operation_counts": {
+          "ccx": 100,
+          "cx": 106,
+          "mcx": 407,
+          "x": 504
+        },
+        "source_operations": 1117,
+        "source_qubits": 19
+      },
+      "forward_square": {
+        "occurrences": 3,
+        "source_depth": 446,
+        "source_operation_counts": {
+          "ccx": 60,
+          "cx": 64,
+          "mcx": 248,
+          "x": 292
+        },
+        "source_operations": 664,
+        "source_qubits": 13
+      },
+      "inverse_multiply": {
+        "occurrences": 2,
+        "source_depth": 744,
+        "source_operation_counts": {
+          "ccx": 100,
+          "cx": 106,
+          "mcx": 407,
+          "x": 504
+        },
+        "source_operations": 1117,
+        "source_qubits": 19
+      },
+      "inverse_square": {
+        "occurrences": 3,
+        "source_depth": 446,
+        "source_operation_counts": {
+          "ccx": 60,
+          "cx": 64,
+          "mcx": 248,
+          "x": 292
+        },
+        "source_operations": 664,
+        "source_qubits": 13
+      }
+    },
+    "inversion_exponent": 15,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 11,
+    "outer_operations": 15,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 744,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 5653,
+    "source_operation_counts": {
+      "ccx": 760,
+      "cx": 813,
+      "mcx": 3116,
+      "x": 3768
+    },
+    "source_operations": 8457,
+    "source_qubits": 39,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        3,
+        15
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p17_a2_b2",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 2,
+    "field_bits": 5,
+    "field_modulus": 17,
+    "forward_multiplications": 2,
+    "forward_squarings": 3,
+    "forward_stages": 5,
+    "generator": [
+      5,
+      1
+    ],
+    "group_order": 19,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 2,
+        "source_depth": 3497,
+        "source_operation_counts": {
+          "ccx": 507,
+          "cx": 106,
+          "rccx": 1492,
+          "rccx_dg": 1492,
+          "x": 504
+        },
+        "source_operations": 4101,
+        "source_qubits": 27
+      },
+      "forward_square": {
+        "occurrences": 3,
+        "source_depth": 1743,
+        "source_operation_counts": {
+          "ccx": 308,
+          "cx": 64,
+          "rccx": 712,
+          "rccx_dg": 712,
+          "x": 292
+        },
+        "source_operations": 2088,
+        "source_qubits": 20
+      },
+      "inverse_multiply": {
+        "occurrences": 2,
+        "source_depth": 3497,
+        "source_operation_counts": {
+          "ccx": 507,
+          "cx": 106,
+          "rccx": 1492,
+          "rccx_dg": 1492,
+          "x": 504
+        },
+        "source_operations": 4101,
+        "source_qubits": 27
+      },
+      "inverse_square": {
+        "occurrences": 3,
+        "source_depth": 1743,
+        "source_operation_counts": {
+          "ccx": 308,
+          "cx": 64,
+          "rccx": 712,
+          "rccx_dg": 712,
+          "x": 292
+        },
+        "source_operations": 2088,
+        "source_qubits": 20
+      }
+    },
+    "inversion_exponent": 15,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 11,
+    "outer_operations": 15,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": true,
+    "public_key": [
+      0,
+      6
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 7,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 3497,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 24447,
+    "source_operation_counts": {
+      "ccx": 3876,
+      "cx": 813,
+      "rccx": 10240,
+      "rccx_dg": 10240,
+      "x": 3768
+    },
+    "source_operations": 28937,
+    "source_qubits": 47,
+    "status": "constructed",
+    "subgroup_order": 19
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 122,
+    "outer_operations": 220,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 122,
+    "source_depth_lower_bound": 122,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 122,
+    "source_operation_counts": {
+      "ccx": 9,
+      "cx": 9,
+      "mcx": 72,
+      "x": 130
+    },
+    "source_operations": 220,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 479,
+    "outer_operations": 608,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 479,
+    "source_depth_lower_bound": 479,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 479,
+    "source_operation_counts": {
+      "ccx": 81,
+      "cx": 9,
+      "rccx": 194,
+      "rccx_dg": 194,
+      "x": 130
+    },
+    "source_operations": 608,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 122,
+    "outer_operations": 220,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 122,
+    "source_depth_lower_bound": 122,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 122,
+    "source_operation_counts": {
+      "ccx": 9,
+      "cx": 9,
+      "mcx": 72,
+      "x": 130
+    },
+    "source_operations": 220,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 479,
+    "outer_operations": 608,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 479,
+    "source_depth_lower_bound": 479,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 479,
+    "source_operation_counts": {
+      "ccx": 81,
+      "cx": 9,
+      "rccx": 194,
+      "rccx_dg": 194,
+      "x": 130
+    },
+    "source_operations": 608,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 525,
+    "outer_operations": 890,
+    "partial_product_terms": 25,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 525,
+    "source_depth_lower_bound": 525,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 525,
+    "source_operation_counts": {
+      "ccx": 31,
+      "cx": 31,
+      "mcx": 318,
+      "x": 510
+    },
+    "source_operations": 890,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 3011,
+    "outer_operations": 3562,
+    "partial_product_terms": 25,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 3011,
+    "source_depth_lower_bound": 3011,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 3011,
+    "source_operation_counts": {
+      "ccx": 349,
+      "cx": 31,
+      "rccx": 1336,
+      "rccx_dg": 1336,
+      "x": 510
+    },
+    "source_operations": 3562,
+    "source_qubits": 27,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 322,
+    "outer_operations": 540,
+    "partial_product_terms": 15,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 322,
+    "source_depth_lower_bound": 322,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 322,
+    "source_operation_counts": {
+      "ccx": 19,
+      "cx": 19,
+      "mcx": 192,
+      "x": 310
+    },
+    "source_operations": 540,
+    "source_qubits": 13,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p31_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 1459,
+    "outer_operations": 1788,
+    "partial_product_terms": 15,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1459,
+    "source_depth_lower_bound": 1459,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1459,
+    "source_operation_counts": {
+      "ccx": 211,
+      "cx": 19,
+      "rccx": 624,
+      "rccx_dg": 624,
+      "x": 310
+    },
+    "source_operations": 1788,
+    "source_qubits": 20,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        1,
+        7
+      ],
+      [
+        7,
+        7,
+        14
+      ],
+      [
+        14,
+        14,
+        28
+      ],
+      [
+        28,
+        1,
+        29
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": 3,
+    "forward_squarings": 4,
+    "forward_stages": 7,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 3,
+        "source_depth": 525,
+        "source_operation_counts": {
+          "ccx": 31,
+          "cx": 31,
+          "mcx": 318,
+          "x": 510
+        },
+        "source_operations": 890,
+        "source_qubits": 19
+      },
+      "forward_square": {
+        "occurrences": 4,
+        "source_depth": 322,
+        "source_operation_counts": {
+          "ccx": 19,
+          "cx": 19,
+          "mcx": 192,
+          "x": 310
+        },
+        "source_operations": 540,
+        "source_qubits": 13
+      },
+      "inverse_multiply": {
+        "occurrences": 3,
+        "source_depth": 525,
+        "source_operation_counts": {
+          "ccx": 31,
+          "cx": 31,
+          "mcx": 318,
+          "x": 510
+        },
+        "source_operations": 890,
+        "source_qubits": 19
+      },
+      "inverse_square": {
+        "occurrences": 4,
+        "source_depth": 322,
+        "source_operation_counts": {
+          "ccx": 19,
+          "cx": 19,
+          "mcx": 192,
+          "x": 310
+        },
+        "source_operations": 540,
+        "source_qubits": 13
+      }
+    },
+    "inversion_exponent": 29,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 15,
+    "outer_operations": 19,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 525,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 5727,
+    "source_operation_counts": {
+      "ccx": 338,
+      "cx": 343,
+      "mcx": 3444,
+      "x": 5540
+    },
+    "source_operations": 9665,
+    "source_qubits": 49,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        1,
+        7
+      ],
+      [
+        7,
+        7,
+        14
+      ],
+      [
+        14,
+        14,
+        28
+      ],
+      [
+        28,
+        1,
+        29
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p31_a2_b14",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 14,
+    "field_bits": 5,
+    "field_modulus": 31,
+    "forward_multiplications": 3,
+    "forward_squarings": 4,
+    "forward_stages": 7,
+    "generator": [
+      0,
+      13
+    ],
+    "group_order": 23,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 3,
+        "source_depth": 3011,
+        "source_operation_counts": {
+          "ccx": 349,
+          "cx": 31,
+          "rccx": 1336,
+          "rccx_dg": 1336,
+          "x": 510
+        },
+        "source_operations": 3562,
+        "source_qubits": 27
+      },
+      "forward_square": {
+        "occurrences": 4,
+        "source_depth": 1459,
+        "source_operation_counts": {
+          "ccx": 211,
+          "cx": 19,
+          "rccx": 624,
+          "rccx_dg": 624,
+          "x": 310
+        },
+        "source_operations": 1788,
+        "source_qubits": 20
+      },
+      "inverse_multiply": {
+        "occurrences": 3,
+        "source_depth": 3011,
+        "source_operation_counts": {
+          "ccx": 349,
+          "cx": 31,
+          "rccx": 1336,
+          "rccx_dg": 1336,
+          "x": 510
+        },
+        "source_operations": 3562,
+        "source_qubits": 27
+      },
+      "inverse_square": {
+        "occurrences": 4,
+        "source_depth": 1459,
+        "source_operation_counts": {
+          "ccx": 211,
+          "cx": 19,
+          "rccx": 624,
+          "rccx_dg": 624,
+          "x": 310
+        },
+        "source_operations": 1788,
+        "source_qubits": 20
+      }
+    },
+    "inversion_exponent": 29,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 15,
+    "outer_operations": 19,
+    "partial_product_terms": null,
+    "point_bits": 11,
+    "primary_case": false,
+    "public_key": [
+      20,
+      26
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 5,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 3011,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 29739,
+    "source_operation_counts": {
+      "ccx": 3782,
+      "cx": 343,
+      "rccx": 13008,
+      "rccx_dg": 13008,
+      "x": 5540
+    },
+    "source_operations": 35681,
+    "source_qubits": 57,
+    "status": "constructed",
+    "subgroup_order": 23
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 184,
+    "outer_operations": 316,
+    "partial_product_terms": null,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 184,
+    "source_depth_lower_bound": 184,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 184,
+    "source_operation_counts": {
+      "ccx": 16,
+      "cx": 16,
+      "mcx": 112,
+      "x": 172
+    },
+    "source_operations": 316,
+    "source_qubits": 15,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 777,
+    "outer_operations": 954,
+    "partial_product_terms": null,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 777,
+    "source_depth_lower_bound": 777,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 777,
+    "source_operation_counts": {
+      "ccx": 128,
+      "cx": 16,
+      "rccx": 319,
+      "rccx_dg": 319,
+      "x": 172
+    },
+    "source_operations": 954,
+    "source_qubits": 22,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 184,
+    "outer_operations": 316,
+    "partial_product_terms": null,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 184,
+    "source_depth_lower_bound": 184,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 184,
+    "source_operation_counts": {
+      "ccx": 16,
+      "cx": 16,
+      "mcx": 112,
+      "x": 172
+    },
+    "source_operations": 316,
+    "source_qubits": 15,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 777,
+    "outer_operations": 954,
+    "partial_product_terms": null,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 777,
+    "source_depth_lower_bound": 777,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 777,
+    "source_operation_counts": {
+      "ccx": 128,
+      "cx": 16,
+      "rccx": 319,
+      "rccx_dg": 319,
+      "x": 172
+    },
+    "source_operations": 954,
+    "source_qubits": 22,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 1084,
+    "outer_operations": 1760,
+    "partial_product_terms": 36,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1084,
+    "source_depth_lower_bound": 1084,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1084,
+    "source_operation_counts": {
+      "ccx": 78,
+      "cx": 78,
+      "mcx": 682,
+      "x": 922
+    },
+    "source_operations": 1760,
+    "source_qubits": 22,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 6391,
+    "outer_operations": 7382,
+    "partial_product_terms": 36,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 6391,
+    "source_depth_lower_bound": 6391,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 6391,
+    "source_operation_counts": {
+      "ccx": 760,
+      "cx": 78,
+      "rccx": 2811,
+      "rccx_dg": 2811,
+      "x": 922
+    },
+    "source_operations": 7382,
+    "source_qubits": 31,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 647,
+    "outer_operations": 1060,
+    "partial_product_terms": 21,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 647,
+    "source_depth_lower_bound": 647,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 647,
+    "source_operation_counts": {
+      "ccx": 46,
+      "cx": 46,
+      "mcx": 412,
+      "x": 556
+    },
+    "source_operations": 1060,
+    "source_qubits": 15,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p61_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 3228,
+    "outer_operations": 3820,
+    "partial_product_terms": 21,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "direct_source_count",
+    "source_depth": 3228,
+    "source_depth_lower_bound": 3228,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 3228,
+    "source_operation_counts": {
+      "ccx": 458,
+      "cx": 46,
+      "rccx": 1380,
+      "rccx_dg": 1380,
+      "x": 556
+    },
+    "source_operations": 3820,
+    "source_qubits": 23,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        1,
+        7
+      ],
+      [
+        7,
+        7,
+        14
+      ],
+      [
+        14,
+        14,
+        28
+      ],
+      [
+        28,
+        1,
+        29
+      ],
+      [
+        29,
+        29,
+        58
+      ],
+      [
+        58,
+        1,
+        59
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": 4,
+    "forward_squarings": 5,
+    "forward_stages": 9,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 4,
+        "source_depth": 1084,
+        "source_operation_counts": {
+          "ccx": 78,
+          "cx": 78,
+          "mcx": 682,
+          "x": 922
+        },
+        "source_operations": 1760,
+        "source_qubits": 22
+      },
+      "forward_square": {
+        "occurrences": 5,
+        "source_depth": 647,
+        "source_operation_counts": {
+          "ccx": 46,
+          "cx": 46,
+          "mcx": 412,
+          "x": 556
+        },
+        "source_operations": 1060,
+        "source_qubits": 15
+      },
+      "inverse_multiply": {
+        "occurrences": 4,
+        "source_depth": 1084,
+        "source_operation_counts": {
+          "ccx": 78,
+          "cx": 78,
+          "mcx": 682,
+          "x": 922
+        },
+        "source_operations": 1760,
+        "source_qubits": 22
+      },
+      "inverse_square": {
+        "occurrences": 5,
+        "source_depth": 647,
+        "source_operation_counts": {
+          "ccx": 46,
+          "cx": 46,
+          "mcx": 412,
+          "x": 556
+        },
+        "source_operations": 1060,
+        "source_qubits": 15
+      }
+    },
+    "inversion_exponent": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 19,
+    "outer_operations": 24,
+    "partial_product_terms": null,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 1084,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 15143,
+    "source_operation_counts": {
+      "ccx": 1084,
+      "cx": 1090,
+      "mcx": 9576,
+      "x": 12936
+    },
+    "source_operations": 24686,
+    "source_qubits": 70,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        1,
+        7
+      ],
+      [
+        7,
+        7,
+        14
+      ],
+      [
+        14,
+        14,
+        28
+      ],
+      [
+        28,
+        1,
+        29
+      ],
+      [
+        29,
+        29,
+        58
+      ],
+      [
+        58,
+        1,
+        59
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p61_a2_b5",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 5,
+    "field_bits": 6,
+    "field_modulus": 61,
+    "forward_multiplications": 4,
+    "forward_squarings": 5,
+    "forward_stages": 9,
+    "generator": [
+      0,
+      26
+    ],
+    "group_order": 59,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 4,
+        "source_depth": 6391,
+        "source_operation_counts": {
+          "ccx": 760,
+          "cx": 78,
+          "rccx": 2811,
+          "rccx_dg": 2811,
+          "x": 922
+        },
+        "source_operations": 7382,
+        "source_qubits": 31
+      },
+      "forward_square": {
+        "occurrences": 5,
+        "source_depth": 3228,
+        "source_operation_counts": {
+          "ccx": 458,
+          "cx": 46,
+          "rccx": 1380,
+          "rccx_dg": 1380,
+          "x": 556
+        },
+        "source_operations": 3820,
+        "source_qubits": 23
+      },
+      "inverse_multiply": {
+        "occurrences": 4,
+        "source_depth": 6391,
+        "source_operation_counts": {
+          "ccx": 760,
+          "cx": 78,
+          "rccx": 2811,
+          "rccx_dg": 2811,
+          "x": 922
+        },
+        "source_operations": 7382,
+        "source_qubits": 31
+      },
+      "inverse_square": {
+        "occurrences": 5,
+        "source_depth": 3228,
+        "source_operation_counts": {
+          "ccx": 458,
+          "cx": 46,
+          "rccx": 1380,
+          "rccx_dg": 1380,
+          "x": 556
+        },
+        "source_operations": 3820,
+        "source_qubits": 23
+      }
+    },
+    "inversion_exponent": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 19,
+    "outer_operations": 24,
+    "partial_product_terms": null,
+    "point_bits": 13,
+    "primary_case": true,
+    "public_key": [
+      49,
+      12
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 6,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 6391,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 83409,
+    "source_operation_counts": {
+      "ccx": 10660,
+      "cx": 1090,
+      "rccx": 36288,
+      "rccx_dg": 36288,
+      "x": 12936
+    },
+    "source_operations": 97262,
+    "source_qubits": 79,
+    "status": "constructed",
+    "subgroup_order": 59
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 226,
+    "outer_operations": 399,
+    "partial_product_terms": null,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 226,
+    "source_depth_lower_bound": 226,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 226,
+    "source_operation_counts": {
+      "ccx": 11,
+      "cx": 11,
+      "mcx": 139,
+      "x": 238
+    },
+    "source_operations": 399,
+    "source_qubits": 17,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 1168,
+    "outer_operations": 1401,
+    "partial_product_terms": null,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1168,
+    "source_depth_lower_bound": 1168,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1168,
+    "source_operation_counts": {
+      "ccx": 150,
+      "cx": 11,
+      "rccx": 501,
+      "rccx_dg": 501,
+      "x": 238
+    },
+    "source_operations": 1401,
+    "source_qubits": 25,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 226,
+    "outer_operations": 399,
+    "partial_product_terms": null,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 226,
+    "source_depth_lower_bound": 226,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 226,
+    "source_operation_counts": {
+      "ccx": 11,
+      "cx": 11,
+      "mcx": 139,
+      "x": 238
+    },
+    "source_operations": 399,
+    "source_qubits": 17,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 1168,
+    "outer_operations": 1401,
+    "partial_product_terms": null,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1168,
+    "source_depth_lower_bound": 1168,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1168,
+    "source_operation_counts": {
+      "ccx": 150,
+      "cx": 11,
+      "rccx": 501,
+      "rccx_dg": 501,
+      "x": 238
+    },
+    "source_operations": 1401,
+    "source_qubits": 25,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 1407,
+    "outer_operations": 2331,
+    "partial_product_terms": 49,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1407,
+    "source_depth_lower_bound": 1407,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1407,
+    "source_operation_counts": {
+      "ccx": 55,
+      "cx": 55,
+      "mcx": 863,
+      "x": 1358
+    },
+    "source_operations": 2331,
+    "source_qubits": 25,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 9602,
+    "outer_operations": 11037,
+    "partial_product_terms": 49,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 9602,
+    "source_depth_lower_bound": 9602,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 9602,
+    "source_operation_counts": {
+      "ccx": 918,
+      "cx": 55,
+      "rccx": 4353,
+      "rccx_dg": 4353,
+      "x": 1358
+    },
+    "source_operations": 11037,
+    "source_qubits": 35,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 814,
+    "outer_operations": 1344,
+    "partial_product_terms": 28,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 814,
+    "source_depth_lower_bound": 814,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 814,
+    "source_operation_counts": {
+      "ccx": 32,
+      "cx": 32,
+      "mcx": 496,
+      "x": 784
+    },
+    "source_operations": 1344,
+    "source_qubits": 17,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p127_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 4675,
+    "outer_operations": 5496,
+    "partial_product_terms": 28,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "direct_source_count",
+    "source_depth": 4675,
+    "source_depth_lower_bound": 4675,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 4675,
+    "source_operation_counts": {
+      "ccx": 528,
+      "cx": 32,
+      "rccx": 2076,
+      "rccx_dg": 2076,
+      "x": 784
+    },
+    "source_operations": 5496,
+    "source_qubits": 26,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        12,
+        24
+      ],
+      [
+        24,
+        1,
+        25
+      ],
+      [
+        25,
+        25,
+        50
+      ],
+      [
+        50,
+        50,
+        100
+      ],
+      [
+        100,
+        25,
+        125
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": 3,
+    "forward_squarings": 6,
+    "forward_stages": 9,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 3,
+        "source_depth": 1407,
+        "source_operation_counts": {
+          "ccx": 55,
+          "cx": 55,
+          "mcx": 863,
+          "x": 1358
+        },
+        "source_operations": 2331,
+        "source_qubits": 25
+      },
+      "forward_square": {
+        "occurrences": 6,
+        "source_depth": 814,
+        "source_operation_counts": {
+          "ccx": 32,
+          "cx": 32,
+          "mcx": 496,
+          "x": 784
+        },
+        "source_operations": 1344,
+        "source_qubits": 17
+      },
+      "inverse_multiply": {
+        "occurrences": 3,
+        "source_depth": 1407,
+        "source_operation_counts": {
+          "ccx": 55,
+          "cx": 55,
+          "mcx": 863,
+          "x": 1358
+        },
+        "source_operations": 2331,
+        "source_qubits": 25
+      },
+      "inverse_square": {
+        "occurrences": 6,
+        "source_depth": 814,
+        "source_operation_counts": {
+          "ccx": 32,
+          "cx": 32,
+          "mcx": 496,
+          "x": 784
+        },
+        "source_operations": 1344,
+        "source_qubits": 17
+      }
+    },
+    "inversion_exponent": 125,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 19,
+    "outer_operations": 25,
+    "partial_product_terms": null,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 1407,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 18211,
+    "source_operation_counts": {
+      "ccx": 714,
+      "cx": 721,
+      "mcx": 11130,
+      "x": 17556
+    },
+    "source_operations": 30121,
+    "source_qubits": 81,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        12,
+        24
+      ],
+      [
+        24,
+        1,
+        25
+      ],
+      [
+        25,
+        25,
+        50
+      ],
+      [
+        50,
+        50,
+        100
+      ],
+      [
+        100,
+        25,
+        125
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p127_a2_b51",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 51,
+    "field_bits": 7,
+    "field_modulus": 127,
+    "forward_multiplications": 3,
+    "forward_squarings": 6,
+    "forward_stages": 9,
+    "generator": [
+      3,
+      46
+    ],
+    "group_order": 109,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 3,
+        "source_depth": 9602,
+        "source_operation_counts": {
+          "ccx": 918,
+          "cx": 55,
+          "rccx": 4353,
+          "rccx_dg": 4353,
+          "x": 1358
+        },
+        "source_operations": 11037,
+        "source_qubits": 35
+      },
+      "forward_square": {
+        "occurrences": 6,
+        "source_depth": 4675,
+        "source_operation_counts": {
+          "ccx": 528,
+          "cx": 32,
+          "rccx": 2076,
+          "rccx_dg": 2076,
+          "x": 784
+        },
+        "source_operations": 5496,
+        "source_qubits": 26
+      },
+      "inverse_multiply": {
+        "occurrences": 3,
+        "source_depth": 9602,
+        "source_operation_counts": {
+          "ccx": 918,
+          "cx": 55,
+          "rccx": 4353,
+          "rccx_dg": 4353,
+          "x": 1358
+        },
+        "source_operations": 11037,
+        "source_qubits": 35
+      },
+      "inverse_square": {
+        "occurrences": 6,
+        "source_depth": 4675,
+        "source_operation_counts": {
+          "ccx": 528,
+          "cx": 32,
+          "rccx": 2076,
+          "rccx_dg": 2076,
+          "x": 784
+        },
+        "source_operations": 5496,
+        "source_qubits": 26
+      }
+    },
+    "inversion_exponent": 125,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 19,
+    "outer_operations": 25,
+    "partial_product_terms": null,
+    "point_bits": 15,
+    "primary_case": true,
+    "public_key": [
+      12,
+      5
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 7,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 9602,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 113713,
+    "source_operation_counts": {
+      "ccx": 11844,
+      "cx": 721,
+      "rccx": 51030,
+      "rccx_dg": 51030,
+      "x": 17556
+    },
+    "source_operations": 132181,
+    "source_qubits": 91,
+    "status": "constructed",
+    "subgroup_order": 109
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 320,
+    "outer_operations": 555,
+    "partial_product_terms": null,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 320,
+    "source_depth_lower_bound": 320,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 320,
+    "source_operation_counts": {
+      "ccx": 20,
+      "cx": 20,
+      "mcx": 201,
+      "x": 314
+    },
+    "source_operations": 555,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 1736,
+    "outer_operations": 2051,
+    "partial_product_terms": null,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1736,
+    "source_depth_lower_bound": 1736,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1736,
+    "source_operation_counts": {
+      "ccx": 221,
+      "cx": 20,
+      "rccx": 748,
+      "rccx_dg": 748,
+      "x": 314
+    },
+    "source_operations": 2051,
+    "source_qubits": 28,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 320,
+    "outer_operations": 555,
+    "partial_product_terms": null,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 320,
+    "source_depth_lower_bound": 320,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 320,
+    "source_operation_counts": {
+      "ccx": 20,
+      "cx": 20,
+      "mcx": 201,
+      "x": 314
+    },
+    "source_operations": 555,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 1736,
+    "outer_operations": 2051,
+    "partial_product_terms": null,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1736,
+    "source_depth_lower_bound": 1736,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1736,
+    "source_operation_counts": {
+      "ccx": 221,
+      "cx": 20,
+      "rccx": 748,
+      "rccx_dg": 748,
+      "x": 314
+    },
+    "source_operations": 2051,
+    "source_qubits": 28,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 2518,
+    "outer_operations": 4196,
+    "partial_product_terms": 64,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 2518,
+    "source_depth_lower_bound": 2518,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 2518,
+    "source_operation_counts": {
+      "ccx": 134,
+      "cx": 134,
+      "mcx": 1612,
+      "x": 2316
+    },
+    "source_operations": 4196,
+    "source_qubits": 28,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 17505,
+    "outer_operations": 19934,
+    "partial_product_terms": 64,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 17505,
+    "source_depth_lower_bound": 17505,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 17505,
+    "source_operation_counts": {
+      "ccx": 1746,
+      "cx": 134,
+      "rccx": 7869,
+      "rccx_dg": 7869,
+      "x": 2316
+    },
+    "source_operations": 19934,
+    "source_qubits": 39,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 1478,
+    "outer_operations": 2475,
+    "partial_product_terms": 36,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 1478,
+    "source_depth_lower_bound": 1478,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 1478,
+    "source_operation_counts": {
+      "ccx": 76,
+      "cx": 76,
+      "mcx": 951,
+      "x": 1372
+    },
+    "source_operations": 2475,
+    "source_qubits": 19,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p251_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 9025,
+    "outer_operations": 10453,
+    "partial_product_terms": 36,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "direct_source_count",
+    "source_depth": 9025,
+    "source_depth_lower_bound": 9025,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 9025,
+    "source_operation_counts": {
+      "ccx": 1027,
+      "cx": 76,
+      "rccx": 3989,
+      "rccx_dg": 3989,
+      "x": 1372
+    },
+    "source_operations": 10453,
+    "source_qubits": 29,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        3,
+        15
+      ],
+      [
+        15,
+        15,
+        30
+      ],
+      [
+        30,
+        30,
+        60
+      ],
+      [
+        60,
+        60,
+        120
+      ],
+      [
+        120,
+        3,
+        123
+      ],
+      [
+        123,
+        123,
+        246
+      ],
+      [
+        246,
+        3,
+        249
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": 4,
+    "forward_squarings": 7,
+    "forward_stages": 11,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 4,
+        "source_depth": 2518,
+        "source_operation_counts": {
+          "ccx": 134,
+          "cx": 134,
+          "mcx": 1612,
+          "x": 2316
+        },
+        "source_operations": 4196,
+        "source_qubits": 28
+      },
+      "forward_square": {
+        "occurrences": 7,
+        "source_depth": 1478,
+        "source_operation_counts": {
+          "ccx": 76,
+          "cx": 76,
+          "mcx": 951,
+          "x": 1372
+        },
+        "source_operations": 2475,
+        "source_qubits": 19
+      },
+      "inverse_multiply": {
+        "occurrences": 4,
+        "source_depth": 2518,
+        "source_operation_counts": {
+          "ccx": 134,
+          "cx": 134,
+          "mcx": 1612,
+          "x": 2316
+        },
+        "source_operations": 4196,
+        "source_qubits": 28
+      },
+      "inverse_square": {
+        "occurrences": 7,
+        "source_depth": 1478,
+        "source_operation_counts": {
+          "ccx": 76,
+          "cx": 76,
+          "mcx": 951,
+          "x": 1372
+        },
+        "source_operations": 2475,
+        "source_qubits": 19
+      }
+    },
+    "inversion_exponent": 249,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 23,
+    "outer_operations": 30,
+    "partial_product_terms": null,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 2518,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 40837,
+    "source_operation_counts": {
+      "ccx": 2136,
+      "cx": 2144,
+      "mcx": 26210,
+      "x": 37736
+    },
+    "source_operations": 68226,
+    "source_qubits": 108,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        3,
+        15
+      ],
+      [
+        15,
+        15,
+        30
+      ],
+      [
+        30,
+        30,
+        60
+      ],
+      [
+        60,
+        60,
+        120
+      ],
+      [
+        120,
+        3,
+        123
+      ],
+      [
+        123,
+        123,
+        246
+      ],
+      [
+        246,
+        3,
+        249
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p251_a2_b34",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 34,
+    "field_bits": 8,
+    "field_modulus": 251,
+    "forward_multiplications": 4,
+    "forward_squarings": 7,
+    "forward_stages": 11,
+    "generator": [
+      3,
+      103
+    ],
+    "group_order": 239,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 4,
+        "source_depth": 17505,
+        "source_operation_counts": {
+          "ccx": 1746,
+          "cx": 134,
+          "rccx": 7869,
+          "rccx_dg": 7869,
+          "x": 2316
+        },
+        "source_operations": 19934,
+        "source_qubits": 39
+      },
+      "forward_square": {
+        "occurrences": 7,
+        "source_depth": 9025,
+        "source_operation_counts": {
+          "ccx": 1027,
+          "cx": 76,
+          "rccx": 3989,
+          "rccx_dg": 3989,
+          "x": 1372
+        },
+        "source_operations": 10453,
+        "source_qubits": 29
+      },
+      "inverse_multiply": {
+        "occurrences": 4,
+        "source_depth": 17505,
+        "source_operation_counts": {
+          "ccx": 1746,
+          "cx": 134,
+          "rccx": 7869,
+          "rccx_dg": 7869,
+          "x": 2316
+        },
+        "source_operations": 19934,
+        "source_qubits": 39
+      },
+      "inverse_square": {
+        "occurrences": 7,
+        "source_depth": 9025,
+        "source_operation_counts": {
+          "ccx": 1027,
+          "cx": 76,
+          "rccx": 3989,
+          "rccx_dg": 3989,
+          "x": 1372
+        },
+        "source_operations": 10453,
+        "source_qubits": 29
+      }
+    },
+    "inversion_exponent": 249,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 23,
+    "outer_operations": 30,
+    "partial_product_terms": null,
+    "point_bits": 17,
+    "primary_case": true,
+    "public_key": [
+      73,
+      221
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 8,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 17505,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 266391,
+    "source_operation_counts": {
+      "ccx": 28346,
+      "cx": 2144,
+      "rccx": 118798,
+      "rccx_dg": 118798,
+      "x": 37736
+    },
+    "source_operations": 305822,
+    "source_qubits": 119,
+    "status": "constructed",
+    "subgroup_order": 239
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_addition_exact_mcx",
+    "operation": "addition",
+    "outer_depth": 587,
+    "outer_operations": 868,
+    "partial_product_terms": null,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 587,
+    "source_depth_lower_bound": 587,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 587,
+    "source_operation_counts": {
+      "ccx": 72,
+      "cx": 76,
+      "mcx": 356,
+      "x": 364
+    },
+    "source_operations": 868,
+    "source_qubits": 21,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_addition_clean_rccx",
+    "operation": "addition",
+    "outer_depth": 2942,
+    "outer_operations": 3336,
+    "partial_product_terms": null,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 2942,
+    "source_depth_lower_bound": 2942,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 2942,
+    "source_operation_counts": {
+      "ccx": 428,
+      "cx": 76,
+      "rccx": 1234,
+      "rccx_dg": 1234,
+      "x": 364
+    },
+    "source_operations": 3336,
+    "source_qubits": 31,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_subtraction_exact_mcx",
+    "operation": "subtraction",
+    "outer_depth": 587,
+    "outer_operations": 868,
+    "partial_product_terms": null,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 587,
+    "source_depth_lower_bound": 587,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 587,
+    "source_operation_counts": {
+      "ccx": 72,
+      "cx": 76,
+      "mcx": 356,
+      "x": 364
+    },
+    "source_operations": 868,
+    "source_qubits": 21,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_subtraction_clean_rccx",
+    "operation": "subtraction",
+    "outer_depth": 2942,
+    "outer_operations": 3336,
+    "partial_product_terms": null,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 2942,
+    "source_depth_lower_bound": 2942,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 2942,
+    "source_operation_counts": {
+      "ccx": 428,
+      "cx": 76,
+      "rccx": 1234,
+      "rccx_dg": 1234,
+      "x": 364
+    },
+    "source_operations": 3336,
+    "source_qubits": 31,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_multiplication_exact_mcx",
+    "operation": "multiplication",
+    "outer_depth": 6059,
+    "outer_operations": 8150,
+    "partial_product_terms": 81,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 6059,
+    "source_depth_lower_bound": 6059,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 6059,
+    "source_operation_counts": {
+      "ccx": 648,
+      "cx": 654,
+      "mcx": 4000,
+      "x": 2848
+    },
+    "source_operations": 8150,
+    "source_qubits": 31,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_multiplication_clean_rccx",
+    "operation": "multiplication",
+    "outer_depth": 39558,
+    "outer_operations": 42726,
+    "partial_product_terms": 81,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 39558,
+    "source_depth_lower_bound": 39558,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 39558,
+    "source_operation_counts": {
+      "ccx": 4648,
+      "cx": 654,
+      "rccx": 17288,
+      "rccx_dg": 17288,
+      "x": 2848
+    },
+    "source_operations": 42726,
+    "source_qubits": 43,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": null,
+    "architecture": "exact_mcx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_squaring_exact_mcx",
+    "operation": "squaring",
+    "outer_depth": 3394,
+    "outer_operations": 4552,
+    "partial_product_terms": 45,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 3394,
+    "source_depth_lower_bound": 3394,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 3394,
+    "source_operation_counts": {
+      "ccx": 360,
+      "cx": 364,
+      "mcx": 2264,
+      "x": 1564
+    },
+    "source_operations": 4552,
+    "source_qubits": 21,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": null,
+    "architecture": "clean_rccx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": null,
+    "forward_squarings": null,
+    "forward_stages": null,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": false,
+    "hierarchical_components": null,
+    "inversion_exponent": null,
+    "inversion_schedule": null,
+    "job_id": "p257_squaring_clean_rccx",
+    "operation": "squaring",
+    "outer_depth": 20187,
+    "outer_operations": 21916,
+    "partial_product_terms": 45,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "direct_source_count",
+    "source_depth": 20187,
+    "source_depth_lower_bound": 20187,
+    "source_depth_method": "direct_source_depth",
+    "source_depth_upper_bound": 20187,
+    "source_operation_counts": {
+      "ccx": 2624,
+      "cx": 364,
+      "rccx": 8682,
+      "rccx_dg": 8682,
+      "x": 1564
+    },
+    "source_operations": 21916,
+    "source_qubits": 32,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        3,
+        15
+      ],
+      [
+        15,
+        15,
+        30
+      ],
+      [
+        30,
+        30,
+        60
+      ],
+      [
+        60,
+        60,
+        120
+      ],
+      [
+        120,
+        120,
+        240
+      ],
+      [
+        240,
+        15,
+        255
+      ]
+    ],
+    "architecture": "exact_mcx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": 3,
+    "forward_squarings": 7,
+    "forward_stages": 10,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 3,
+        "source_depth": 6059,
+        "source_operation_counts": {
+          "ccx": 648,
+          "cx": 654,
+          "mcx": 4000,
+          "x": 2848
+        },
+        "source_operations": 8150,
+        "source_qubits": 31
+      },
+      "forward_square": {
+        "occurrences": 7,
+        "source_depth": 3394,
+        "source_operation_counts": {
+          "ccx": 360,
+          "cx": 364,
+          "mcx": 2264,
+          "x": 1564
+        },
+        "source_operations": 4552,
+        "source_qubits": 21
+      },
+      "inverse_multiply": {
+        "occurrences": 3,
+        "source_depth": 6059,
+        "source_operation_counts": {
+          "ccx": 648,
+          "cx": 654,
+          "mcx": 4000,
+          "x": 2848
+        },
+        "source_operations": 8150,
+        "source_qubits": 31
+      },
+      "inverse_square": {
+        "occurrences": 7,
+        "source_depth": 3394,
+        "source_operation_counts": {
+          "ccx": 360,
+          "cx": 364,
+          "mcx": 2264,
+          "x": 1564
+        },
+        "source_operations": 4552,
+        "source_qubits": 21
+      }
+    },
+    "inversion_exponent": 255,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_inversion_exact_mcx",
+    "operation": "inversion",
+    "outer_depth": 21,
+    "outer_operations": 29,
+    "partial_product_terms": null,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 6059,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 83871,
+    "source_operation_counts": {
+      "ccx": 8928,
+      "cx": 9029,
+      "mcx": 55696,
+      "x": 38984
+    },
+    "source_operations": 112637,
+    "source_qubits": 112,
+    "status": "constructed",
+    "subgroup_order": 269
+  },
+  {
+    "addition_chain": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        6
+      ],
+      [
+        6,
+        6,
+        12
+      ],
+      [
+        12,
+        3,
+        15
+      ],
+      [
+        15,
+        15,
+        30
+      ],
+      [
+        30,
+        30,
+        60
+      ],
+      [
+        60,
+        60,
+        120
+      ],
+      [
+        120,
+        120,
+        240
+      ],
+      [
+        240,
+        15,
+        255
+      ]
+    ],
+    "architecture": "clean_rccx",
+    "case_id": "toy_p257_a2_b18",
+    "cofactor": 1,
+    "curve_a": 2,
+    "curve_b": 18,
+    "field_bits": 9,
+    "field_modulus": 257,
+    "forward_multiplications": 3,
+    "forward_squarings": 7,
+    "forward_stages": 10,
+    "generator": [
+      0,
+      77
+    ],
+    "group_order": 269,
+    "hierarchical": true,
+    "hierarchical_components": {
+      "forward_multiply": {
+        "occurrences": 3,
+        "source_depth": 39558,
+        "source_operation_counts": {
+          "ccx": 4648,
+          "cx": 654,
+          "rccx": 17288,
+          "rccx_dg": 17288,
+          "x": 2848
+        },
+        "source_operations": 42726,
+        "source_qubits": 43
+      },
+      "forward_square": {
+        "occurrences": 7,
+        "source_depth": 20187,
+        "source_operation_counts": {
+          "ccx": 2624,
+          "cx": 364,
+          "rccx": 8682,
+          "rccx_dg": 8682,
+          "x": 1564
+        },
+        "source_operations": 21916,
+        "source_qubits": 32
+      },
+      "inverse_multiply": {
+        "occurrences": 3,
+        "source_depth": 39558,
+        "source_operation_counts": {
+          "ccx": 4648,
+          "cx": 654,
+          "rccx": 17288,
+          "rccx_dg": 17288,
+          "x": 2848
+        },
+        "source_operations": 42726,
+        "source_qubits": 43
+      },
+      "inverse_square": {
+        "occurrences": 7,
+        "source_depth": 20187,
+        "source_operation_counts": {
+          "ccx": 2624,
+          "cx": 364,
+          "rccx": 8682,
+          "rccx_dg": 8682,
+          "x": 1564
+        },
+        "source_operations": 21916,
+        "source_qubits": 32
+      }
+    },
+    "inversion_exponent": 255,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_inversion_clean_rccx",
+    "operation": "inversion",
+    "outer_depth": 21,
+    "outer_operations": 29,
+    "partial_product_terms": null,
+    "point_bits": 19,
+    "primary_case": true,
+    "public_key": [
+      100,
+      152
+    ],
+    "qiskit_version": "2.1.2",
+    "reference_scalar": 2,
+    "requires_clean_workspace": true,
+    "scalar_bits": 9,
+    "source_count_method": "verified_hierarchical_composition",
+    "source_depth": null,
+    "source_depth_lower_bound": 39558,
+    "source_depth_method": "component_maximum_and_sum_bounds",
+    "source_depth_upper_bound": 519967,
+    "source_operation_counts": {
+      "ccx": 64624,
+      "cx": 9029,
+      "rccx": 225276,
+      "rccx_dg": 225276,
+      "x": 38984
+    },
+    "source_operations": 563189,
+    "source_qubits": 124,
+    "status": "constructed",
+    "subgroup_order": 269
+  }
+]

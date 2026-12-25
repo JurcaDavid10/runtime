@@ -1,0 +1,42 @@
+[
+  {
+    "completed_configurations": 5,
+    "elapsed_seconds": 0.44676733300002525,
+    "group_id": "p5_exact_mcx_ccx_chain",
+    "minimum_available_bytes": 6907756544,
+    "peak_rss_bytes": 68403200,
+    "reason": null,
+    "return_code": 0,
+    "status": "completed"
+  },
+  {
+    "completed_configurations": 5,
+    "elapsed_seconds": 0.6701963750001596,
+    "group_id": "p5_exact_mcx_rccx_chain",
+    "minimum_available_bytes": 6876561408,
+    "peak_rss_bytes": 71450624,
+    "reason": null,
+    "return_code": 0,
+    "status": "completed"
+  },
+  {
+    "completed_configurations": 5,
+    "elapsed_seconds": 1.1053322500010836,
+    "group_id": "p5_clean_rccx_ccx_chain",
+    "minimum_available_bytes": 6880133120,
+    "peak_rss_bytes": 73547776,
+    "reason": null,
+    "return_code": 0,
+    "status": "completed"
+  },
+  {
+    "completed_configurations": 5,
+    "elapsed_seconds": 0.9937947910002549,
+    "group_id": "p5_clean_rccx_rccx_chain",
+    "minimum_available_bytes": 6879543296,
+    "peak_rss_bytes": 73367552,
+    "reason": null,
+    "return_code": 0,
+    "status": "completed"
+  }
+]

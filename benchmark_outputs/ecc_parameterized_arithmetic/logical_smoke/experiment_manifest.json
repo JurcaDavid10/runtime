@@ -1,0 +1,70 @@
+{
+  "configurations": 20,
+  "count_method_counts": {
+    "exact_lowered_gate_definitions": 16,
+    "verified_hierarchical_logical_composition": 4
+  },
+  "groups": [
+    [
+      5,
+      "exact_mcx",
+      "ccx_chain"
+    ],
+    [
+      5,
+      "exact_mcx",
+      "rccx_chain"
+    ],
+    [
+      5,
+      "clean_rccx",
+      "ccx_chain"
+    ],
+    [
+      5,
+      "clean_rccx",
+      "rccx_chain"
+    ]
+  ],
+  "guard_limits": {
+    "job_timeout_seconds": 1800.0,
+    "memory_limit_bytes": 6442450944,
+    "reserve_bytes": 2147483648,
+    "session_budget_seconds": 3600.0
+  },
+  "implementation_sha256": {
+    "arithmetic_validation.py": "656e9a05970ebfc19e1dca34d608da091d4cafe799a5627b15c32bef287db404",
+    "benchmark_fault_tolerant.py": "c0b3ff953ee07e5afcfe5ef8985a498a03f9d48ba368ce8627223897b04176db",
+    "benchmark_memory_guard.py": "790271ea5e8a820eaedb57dbc8de2e217bc1bcc92a7cc2210395a79c57529673",
+    "benchmark_parameterized_arithmetic_logical.py": "c35a1c0ffed16434523a002c8fe9b8d7fb0c101ce2d7b3217e1387604b308ad4",
+    "consolidate_ecc_ecdlp_resources.py": "22b6331a55344ac6e67987e84cc15bcc70f49cb685a5fda75838a331290ff798",
+    "src/q8s/runtime/qprov/fault_tolerant_resources.py": "2480756833f7074025ac226051df92dcf748c5ab2f8da6ab241f8ab9754997b8"
+  },
+  "inverse_components": 8,
+  "limitations": [
+    "Logical Clifford+T resource estimates, not physical costs.",
+    "Direct T-depth is decomposition-dependent.",
+    "Hierarchical inversion T-depth is bounded.",
+    "Lowering equivalence checks are deterministic samples.",
+    "No unavailable configuration is treated as zero.",
+    "Worker timing and memory telemetry are stored separately."
+  ],
+  "model": "verified_logical_composition_v1",
+  "output_sha256": {
+    "inverse_components.csv": "da029c4f69f26b38c65743cb14e78698e9f236b7f87edc78ee5678c12aa49748",
+    "inverse_components.json": "17e28109d412834c987439034e3657e54e63ecb1f3a16a51b724ac7516589fbd",
+    "logical_resources.csv": "f47737396f7128e2a3c3f0df17a6e6331787004e2a896b7e026410ed3c1cb327",
+    "logical_resources.json": "c53323279ae41c622fd720c8445e8bf941922ca637d727c4068dc225f2cb258d"
+  },
+  "qiskit_version": "2.1.2",
+  "schema_version": 1,
+  "source_sha256": {
+    "experiment_manifest.json": "caf9c867c98f3d8c8250df2a2e65acd478826aeccc6b58c1acb2a95cd07ed9e3",
+    "source_resources.csv": "81b78958b9dfa09d3c26da9e1740a8c6e4f1fc2921e8e5d771bda8af620e9329",
+    "source_resources.json": "3da1d1276931db478921796c32e9cb75a22140dbd499178ab32cf120eb267387"
+  },
+  "stage": "parameterized_arithmetic_logical_resources",
+  "status_counts": {
+    "OK": 20
+  }
+}

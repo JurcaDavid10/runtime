@@ -1,0 +1,205 @@
+{
+  "experiment": "QARW-ECC-ECDLP-Physical-Resources",
+  "tracking_uri": "http://127.0.0.1:5002",
+  "snapshot_sha256": "ea9ed522b281d1181075877f88e6f6d5874bd8c7563d075081a7bf56e13c1572",
+  "planned_runs": 36,
+  "stage_counts": {
+    "reference_scenarios": 2,
+    "factory_tradeoffs": 6,
+    "hardware_sensitivity": 27,
+    "summary": 1
+  },
+  "scenario_records": 2100,
+  "feasible_records": 1074,
+  "infeasible_records": 606,
+  "not_evaluated_records": 420,
+  "snapshot_artifacts": 25,
+  "experiment_id": "600194927140297232",
+  "created": 0,
+  "skipped": 36,
+  "runs": [
+    {
+      "key": "reference_scenarios:legacy_magic_error",
+      "run_id": "f60416498c6642fda7a07950ae9a6d2e",
+      "action": "skipped"
+    },
+    {
+      "key": "reference_scenarios:low_magic_error",
+      "run_id": "1faeead1d6284cb6949822a46c5be7b8",
+      "action": "skipped"
+    },
+    {
+      "key": "factory_tradeoffs:factories_1",
+      "run_id": "7a8067610ca64aedad8509d3f342f020",
+      "action": "skipped"
+    },
+    {
+      "key": "factory_tradeoffs:factories_16",
+      "run_id": "a5548faa7c0c4628adf148201a2c091a",
+      "action": "skipped"
+    },
+    {
+      "key": "factory_tradeoffs:factories_2",
+      "run_id": "d391888ed5ab4e81901b6955fb2ae624",
+      "action": "skipped"
+    },
+    {
+      "key": "factory_tradeoffs:factories_32",
+      "run_id": "16a114dc9f1742339aff74c102c0f826",
+      "action": "skipped"
+    },
+    {
+      "key": "factory_tradeoffs:factories_4",
+      "run_id": "dc9196dc7d1b48b2953f68ce0f4d3e08",
+      "action": "skipped"
+    },
+    {
+      "key": "factory_tradeoffs:factories_8",
+      "run_id": "ebadff355d96416fa29bc923a8c2745d",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-07_cycle0.1us",
+      "run_id": "057353dbb46344cf9e3790c4a83654ab",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-07_cycle10us",
+      "run_id": "1e97f3c5f89045be872346e0fff3cce4",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-07_cycle1us",
+      "run_id": "a6065943289a43cbbb3ca5fb60924268",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-09_cycle0.1us",
+      "run_id": "aa157f49e2c7494a94e46bf7cdaf31c5",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-09_cycle10us",
+      "run_id": "6b64478de72747b28391c592b5215156",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-09_cycle1us",
+      "run_id": "85eadffb199e4be89f297fd32d0c51af",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-10_cycle0.1us",
+      "run_id": "24523500e4d046df993ab298883057e0",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-10_cycle10us",
+      "run_id": "565c54b47e4e462eb4a0c881e83a0e25",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.0001_magic1e-10_cycle1us",
+      "run_id": "46a52fd326524ca59be342ddfdc131a7",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-07_cycle0.1us",
+      "run_id": "d55c7da6d1654d7a963464d15887e8d5",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-07_cycle10us",
+      "run_id": "dbddfd76c6b946cf94a2c241b1fd016d",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-07_cycle1us",
+      "run_id": "183f4cf8e6dc45a09d181147f276cba2",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-09_cycle0.1us",
+      "run_id": "3ce883dcbce546c0bc1c666781687ef8",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-09_cycle10us",
+      "run_id": "85196dfa298649809816808a8a1e0ee6",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-09_cycle1us",
+      "run_id": "db2f93aed0b84555903162c6521d8b5d",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-10_cycle0.1us",
+      "run_id": "b3804c294e0e41469464244c88239cae",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-10_cycle10us",
+      "run_id": "938f37a2fcf645c8ab117f2b727d283d",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.001_magic1e-10_cycle1us",
+      "run_id": "0d26762d06dd41fd957ace1c73a66da6",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-07_cycle0.1us",
+      "run_id": "fb5f6729d52f44bf9f2c25f5ef778d16",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-07_cycle10us",
+      "run_id": "cf1f15597db34e6c9c05111e6a2a962b",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-07_cycle1us",
+      "run_id": "47882bd9902d4e63a7c3d5c606946611",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-09_cycle0.1us",
+      "run_id": "5daa04a9f05e4ec0a1d8a860f6e6fc37",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-09_cycle10us",
+      "run_id": "7842ffe8dc8045d3a35c8f87e3ae6928",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-09_cycle1us",
+      "run_id": "21c695e6856d41bc84f1cb636b29a26e",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-10_cycle0.1us",
+      "run_id": "6e6bf3fd0e0d4f5b8d7a0cef95635b9f",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-10_cycle10us",
+      "run_id": "33734ddf25c148ad83b1cd465245d22f",
+      "action": "skipped"
+    },
+    {
+      "key": "hardware_sensitivity:p0.003_magic1e-10_cycle1us",
+      "run_id": "0f403d587b464f6f8799f717380230c6",
+      "action": "skipped"
+    },
+    {
+      "key": "summary:study",
+      "run_id": "76be57755fcf4666b090483db9f1cfc7",
+      "action": "skipped"
+    }
+  ],
+  "summary_run_id": "76be57755fcf4666b090483db9f1cfc7",
+  "verified_configuration_artifacts": 36,
+  "verified_snapshot_artifacts": 25
+}

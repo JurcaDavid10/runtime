@@ -36,6 +36,14 @@ class SurfaceCodeAssumptions:
             raise ValueError('max_distance must be odd and >= 3')
 
 
+class SurfaceCodeInfeasibleError(ValueError):
+    """A valid scenario cannot satisfy the conditional model."""
+
+    def __init__(self, reason_code, message):
+        super().__init__(message)
+        self.reason_code = reason_code
+
+
 def estimate_surface_code(logical_qubits, t_count, t_depth, clifford_count, assumptions=SurfaceCodeAssumptions()):
     """Serial, non-overlapping gate/factory scenario; all reserved patches accrue error.
 
@@ -50,7 +58,7 @@ def estimate_surface_code(logical_qubits, t_count, t_depth, clifford_count, assu
         raise ValueError('Inconsistent logical resources')
     a = assumptions
     if t_count and not a.factories:
-        raise ValueError('T gates require at least one factory in this model')
+        raise SurfaceCodeInfeasibleError('no_magic_factory', 'T gates require at least one factory in this model')
     f = min(a.factories, t_count)
     batches = (t_count + f - 1) // f if f else 0
     data_patches = logical_qubits * (1 + a.extra_data_patches_per_qubit)
@@ -59,7 +67,7 @@ def estimate_surface_code(logical_qubits, t_count, t_depth, clifford_count, assu
     patches = data_patches + factory_patches + buffer_patches
     residual = t_count * a.residual_magic_error
     if residual >= a.failure_budget:
-        raise ValueError('Residual magic-state error exhausts model failure budget')
+        raise SurfaceCodeInfeasibleError('magic_budget_exhausted', 'Residual magic-state error exhausts model failure budget')
     for d in range(3, a.max_distance + 1, 2):
         gate_cycles = (t_count + clifford_count) * d
         factory_cycles = batches * a.factory_steps * d
@@ -85,4 +93,96 @@ def estimate_surface_code(logical_qubits, t_count, t_depth, clifford_count, assu
                     'gate_cycles': gate_cycles, 'factory_cycles': factory_cycles,
                     'total_cycles': cycles, 'serial_runtime_s': cycles * a.cycle_time_us * 1e-6,
                     'idealized_t_layer_time_s': t_depth * d * a.cycle_time_us * 1e-6}
-    raise ValueError('No code distance satisfies the model budget up to max_distance')
+    raise SurfaceCodeInfeasibleError('distance_limit_exceeded', 'No code distance satisfies the model budget up to max_distance')
+
+
+def evaluate_surface_code_scenario(
+    logical_qubits,
+    t_count,
+    t_depth_lower_bound,
+    t_depth_upper_bound,
+    clifford_count,
+    assumptions=SurfaceCodeAssumptions(),
+):
+    """Evaluate logical resources with bounded T-depth.
+
+    The serial gate/factory model is unchanged. The T-depth interval is
+    retained for idealized T-layer time, not interpreted as a full schedule.
+    Invalid logical inputs raise ValueError; valid infeasible scenarios
+    return structured diagnostics. The magic-state error is exogenous.
+    """
+    if not isinstance(assumptions, SurfaceCodeAssumptions):
+        raise ValueError("Invalid assumptions")
+
+    if type(t_count) is not int or t_count < 0:
+        raise ValueError("Invalid t_count")
+
+    if (
+        type(t_depth_lower_bound) is not int
+        or type(t_depth_upper_bound) is not int
+        or not 0 <= t_depth_lower_bound <= t_depth_upper_bound <= t_count
+        or (t_count > 0 and t_depth_lower_bound == 0)
+    ):
+        raise ValueError("Invalid T-depth bounds")
+
+    try:
+        estimate = estimate_surface_code(
+            logical_qubits,
+            t_count,
+            t_depth_upper_bound,
+            clifford_count,
+            assumptions,
+        )
+    except SurfaceCodeInfeasibleError as exc:
+        estimate = None
+        status, code, reason = (
+            "INFEASIBLE",
+            exc.reason_code,
+            str(exc),
+        )
+    else:
+        status, code, reason = "OK", "", ""
+
+    residual = t_count * assumptions.residual_magic_error
+
+    row = {
+        **asdict(assumptions),
+        "logical_qubits": logical_qubits,
+        "t_count": t_count,
+        "t_depth_lower_bound": t_depth_lower_bound,
+        "t_depth_upper_bound": t_depth_upper_bound,
+        "clifford_count": clifford_count,
+        "status": status,
+        "reason_code": code,
+        "reason": reason,
+        "magic_failure_union_term": residual,
+        "remaining_patch_failure_budget": (
+            assumptions.failure_budget - residual
+        ),
+        "residual_magic_error_ceiling_exclusive": (
+            assumptions.failure_budget / t_count
+            if t_count else None
+        ),
+    }
+
+    if estimate is not None:
+        estimate.pop("t_depth")
+        estimate.pop("idealized_t_layer_time_s")
+        row.update(estimate)
+
+        scale = (
+            estimate["code_distance"]
+            * assumptions.cycle_time_us
+            * 1e-6
+        )
+
+        row.update(
+            idealized_t_layer_time_lower_bound_s=(
+                t_depth_lower_bound * scale
+            ),
+            idealized_t_layer_time_upper_bound_s=(
+                t_depth_upper_bound * scale
+            ),
+        )
+
+    return row

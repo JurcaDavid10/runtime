@@ -1,0 +1,1013 @@
+{
+  "analysis_summary": {
+    "cycle_time_invariance_groups_checked": 540,
+    "fixed_factories": 4,
+    "interpretation": [
+      "Counts refer to logical configuration/scenario pairs, not unique logical circuits.",
+      "Only the specified parameters vary; factory fidelity is not independently established.",
+      "Cycle time changes durations, not the per-cycle error probability or code distance in this model."
+    ],
+    "reference_scenario_id": "p0.001_magic1e-10_cycle1us",
+    "status_counts_by_parameter": {
+      "cycle_time_us": {
+        "0.1": {
+          "INFEASIBLE": 186,
+          "NOT_EVALUATED": 108,
+          "OK": 246
+        },
+        "1": {
+          "INFEASIBLE": 186,
+          "NOT_EVALUATED": 108,
+          "OK": 246
+        },
+        "10": {
+          "INFEASIBLE": 186,
+          "NOT_EVALUATED": 108,
+          "OK": 246
+        }
+      },
+      "physical_error_rate": {
+        "0.0001": {
+          "INFEASIBLE": 186,
+          "NOT_EVALUATED": 108,
+          "OK": 246
+        },
+        "0.001": {
+          "INFEASIBLE": 186,
+          "NOT_EVALUATED": 108,
+          "OK": 246
+        },
+        "0.003": {
+          "INFEASIBLE": 186,
+          "NOT_EVALUATED": 108,
+          "OK": 246
+        }
+      },
+      "residual_magic_error": {
+        "1e-07": {
+          "INFEASIBLE": 432,
+          "NOT_EVALUATED": 108
+        },
+        "1e-09": {
+          "INFEASIBLE": 126,
+          "NOT_EVALUATED": 108,
+          "OK": 306
+        },
+        "1e-10": {
+          "NOT_EVALUATED": 108,
+          "OK": 432
+        }
+      }
+    }
+  },
+  "configurations": 1620,
+  "limitations": [
+    "Conditional surface-code projections for the toy curve over F_17.",
+    "Residual magic-state error is exogenous and factory realizability is not established.",
+    "Serial non-overlapping gate/factory model; routing, measurement and injection overhead are not fully represented.",
+    "Rotation synthesis approximation is separate from the modeled patch and magic-state failure budget.",
+    "T-depth bounds are preserved, not treated as an actual physical schedule."
+  ],
+  "model": "surface_code_serial_scenario_v1",
+  "output_sha256": {
+    "physical_resources.csv": "84c3b07bbfd16e59321a00a4f9261c6bfb3e339155b84ba54156d544e33bfc28",
+    "physical_resources.json": "55871411d4f11bfb40c7c6f2363a2d8f9be26b8db741d6ecfe24d6ca4e4ee9f6"
+  },
+  "scenario_assumptions": {
+    "p0.0001_magic1e-07_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-07_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-07_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-09_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-09_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-09_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-10_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-10_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.0001_magic1e-10_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.0001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-07_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-07_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-07_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-09_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-09_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-09_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-10_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-10_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.001_magic1e-10_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.001,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-07_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-07_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-07_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-07,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-09_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-09_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-09_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-09,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-10_cycle0.1us": {
+      "cycle_time_us": 0.1,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-10_cycle10us": {
+      "cycle_time_us": 10.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    },
+    "p0.003_magic1e-10_cycle1us": {
+      "cycle_time_us": 1.0,
+      "extra_data_patches_per_qubit": 1,
+      "factories": 4,
+      "factory_patches": 11,
+      "factory_steps": 11,
+      "failure_budget": 0.01,
+      "max_distance": 99,
+      "physical_error_rate": 0.003,
+      "prefactor": 0.1,
+      "residual_magic_error": 1e-10,
+      "threshold": 0.01
+    }
+  },
+  "scenario_summary": {
+    "p0.0001_magic1e-07_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.0001_magic1e-07_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.0001_magic1e-07_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.0001_magic1e-09_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 13,
+          "min": 11
+        },
+        "serial_runtime_s": {
+          "max": 65.49528699999999,
+          "min": 13.7938548
+        },
+        "total_physical_qubits": {
+          "max": 75488,
+          "min": 49646
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.0001_magic1e-09_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 13,
+          "min": 11
+        },
+        "serial_runtime_s": {
+          "max": 6549.5287,
+          "min": 1379.38548
+        },
+        "total_physical_qubits": {
+          "max": 75488,
+          "min": 49646
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.0001_magic1e-09_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 13,
+          "min": 11
+        },
+        "serial_runtime_s": {
+          "max": 654.95287,
+          "min": 137.938548
+        },
+        "total_physical_qubits": {
+          "max": 75488,
+          "min": 49646
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.0001_magic1e-10_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 13,
+          "min": 11
+        },
+        "serial_runtime_s": {
+          "max": 120.6288382,
+          "min": 13.7938548
+        },
+        "total_physical_qubits": {
+          "max": 76836,
+          "min": 49646
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.0001_magic1e-10_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 13,
+          "min": 11
+        },
+        "serial_runtime_s": {
+          "max": 12062.88382,
+          "min": 1379.38548
+        },
+        "total_physical_qubits": {
+          "max": 76836,
+          "min": 49646
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.0001_magic1e-10_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 13,
+          "min": 11
+        },
+        "serial_runtime_s": {
+          "max": 1206.288382,
+          "min": 137.938548
+        },
+        "total_physical_qubits": {
+          "max": 76836,
+          "min": 49646
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.001_magic1e-07_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.001_magic1e-07_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.001_magic1e-07_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.001_magic1e-09_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 29,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 146.104871,
+          "min": 28.8416964
+        },
+        "total_physical_qubits": {
+          "max": 376544,
+          "min": 217742
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.001_magic1e-09_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 29,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 14610.487099999998,
+          "min": 2884.16964
+        },
+        "total_physical_qubits": {
+          "max": 376544,
+          "min": 217742
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.001_magic1e-09_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 29,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 1461.04871,
+          "min": 288.416964
+        },
+        "total_physical_qubits": {
+          "max": 376544,
+          "min": 217742
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.001_magic1e-10_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 231.978535,
+          "min": 28.8416964
+        },
+        "total_physical_qubits": {
+          "max": 284772,
+          "min": 217742
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.001_magic1e-10_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 23197.853499999997,
+          "min": 2884.16964
+        },
+        "total_physical_qubits": {
+          "max": 284772,
+          "min": 217742
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.001_magic1e-10_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 25,
+          "min": 23
+        },
+        "serial_runtime_s": {
+          "max": 2319.78535,
+          "min": 288.416964
+        },
+        "total_physical_qubits": {
+          "max": 284772,
+          "min": 217742
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.003_magic1e-07_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.003_magic1e-07_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.003_magic1e-07_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {},
+      "reason_counts": {
+        "magic_budget_exhausted": 48,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 48,
+        "NOT_EVALUATED": 12
+      }
+    },
+    "p0.003_magic1e-09_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 55,
+          "min": 47
+        },
+        "serial_runtime_s": {
+          "max": 277.095445,
+          "min": 58.9373796
+        },
+        "total_physical_qubits": {
+          "max": 1354976,
+          "min": 909902
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.003_magic1e-09_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 55,
+          "min": 47
+        },
+        "serial_runtime_s": {
+          "max": 27709.5445,
+          "min": 5893.7379599999995
+        },
+        "total_physical_qubits": {
+          "max": 1354976,
+          "min": 909902
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.003_magic1e-09_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 55,
+          "min": 47
+        },
+        "serial_runtime_s": {
+          "max": 2770.9544499999997,
+          "min": 589.373796
+        },
+        "total_physical_qubits": {
+          "max": 1354976,
+          "min": 909902
+        }
+      },
+      "reason_counts": {
+        "magic_budget_exhausted": 14,
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "INFEASIBLE": 14,
+        "NOT_EVALUATED": 12,
+        "OK": 34
+      }
+    },
+    "p0.003_magic1e-10_cycle0.1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 51,
+          "min": 47
+        },
+        "serial_runtime_s": {
+          "max": 473.2362114,
+          "min": 58.9373796
+        },
+        "total_physical_qubits": {
+          "max": 1154622,
+          "min": 909902
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.003_magic1e-10_cycle10us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 51,
+          "min": 47
+        },
+        "serial_runtime_s": {
+          "max": 47323.621139999996,
+          "min": 5893.7379599999995
+        },
+        "total_physical_qubits": {
+          "max": 1154622,
+          "min": 909902
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    },
+    "p0.003_magic1e-10_cycle1us": {
+      "configurations": 60,
+      "feasible_metric_ranges": {
+        "code_distance": {
+          "max": 51,
+          "min": 47
+        },
+        "serial_runtime_s": {
+          "max": 4732.362114,
+          "min": 589.373796
+        },
+        "total_physical_qubits": {
+          "max": 1154622,
+          "min": 909902
+        }
+      },
+      "reason_counts": {
+        "unmet_rotation_precision": 12
+      },
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 48
+      }
+    }
+  },
+  "schema_version": 1,
+  "source_sha256": {
+    "logical_source": {
+      "experiment_manifest.json": "0a7bbc17c1cbc21d1f124cd9bbd8075812adca032e7bf21a80668e96c71fe64e",
+      "logical_resources.csv": "6b78f8f165fd13d082e3e516e6eb94ae87d235179bbd79b5428ff398c1d65a45",
+      "logical_resources.json": "de51dd21b4416393f054dede856af5dc84188d42c685d0a159cb627d40a53ec5"
+    },
+    "physical_inputs": {
+      "experiment_manifest.json": "5084d918a8c7e4c67742f8893ce1b9a4d536a52f2768831dc72877641c449c31",
+      "physical_inputs.csv": "c3c44377248aceab1c45fe935f3586f306b881b1ae6143c68eee3491283e9b22",
+      "physical_inputs.json": "1a78e742d35773908c2d0efb9ae8181a4242b603a092264072af3c0d4886baba"
+    },
+    "reference_scenarios": {
+      "experiment_manifest.json": "c018d415654ba81d84ebcd835dd3aff5bcd241d103e96492680f8edc6a5c9603",
+      "physical_resources.csv": "20686af8d2c26f1af70f0249c97f630e962091a7462f872a6f7369de9f0a8cc2",
+      "physical_resources.json": "5e2f24f8ace0507162da73b56e79a2bd38ef57bc667190693ffa3ca3216d5a6b"
+    }
+  },
+  "stage": "ecdlp_hardware_sensitivity",
+  "status_counts": {
+    "INFEASIBLE": 558,
+    "NOT_EVALUATED": 324,
+    "OK": 738
+  }
+}

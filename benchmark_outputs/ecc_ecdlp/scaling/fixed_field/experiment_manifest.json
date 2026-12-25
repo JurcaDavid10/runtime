@@ -1,0 +1,266 @@
+{
+  "architectures": [
+    "baseline",
+    "optimized_rccx"
+  ],
+  "curve_order": 19,
+  "datasets": {
+    "architecture_comparisons": {
+      "records": 30,
+      "status_counts": {
+        "NOT_EVALUATED": 6,
+        "OK": 24
+      }
+    },
+    "scaling_observations": {
+      "records": 60,
+      "status_counts": {
+        "READY": 48,
+        "UNAVAILABLE": 12
+      }
+    },
+    "scaling_transitions": {
+      "records": 48,
+      "status_counts": {
+        "NOT_EVALUATED": 12,
+        "OK": 36
+      }
+    }
+  },
+  "epsilons": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "extrapolation_performed": false,
+  "field_modulus": 17,
+  "limitations": [
+    "Fixed toy elliptic curve over F_17.",
+    "Only matched scalar widths 1 through 5.",
+    "Validated component compositions, not full circuits.",
+    "Unavailable configurations are not treated as zero.",
+    "Observed scaling does not establish field-size scaling.",
+    "T-depth bounds are not execution schedules."
+  ],
+  "mcx_policies": [
+    "ccx_chain",
+    "rccx_chain"
+  ],
+  "model": "observed_scalar_scaling_v1",
+  "observed_group_properties": [
+    {
+      "architecture": "baseline",
+      "epsilon_per_rotation": 0.0001,
+      "evaluated_consecutive_increments": 1,
+      "mcx_policy": "ccx_chain",
+      "observed_oracle_t_per_width": 3682770,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 2,
+      "validated_widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "architecture": "baseline",
+      "epsilon_per_rotation": 0.001,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "ccx_chain",
+      "observed_oracle_t_per_width": 3682770,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "architecture": "baseline",
+      "epsilon_per_rotation": 0.01,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "ccx_chain",
+      "observed_oracle_t_per_width": 3682770,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "architecture": "baseline",
+      "epsilon_per_rotation": 0.0001,
+      "evaluated_consecutive_increments": 1,
+      "mcx_policy": "rccx_chain",
+      "observed_oracle_t_per_width": 2434386,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 2,
+      "validated_widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "architecture": "baseline",
+      "epsilon_per_rotation": 0.001,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "rccx_chain",
+      "observed_oracle_t_per_width": 2434386,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "architecture": "baseline",
+      "epsilon_per_rotation": 0.01,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "rccx_chain",
+      "observed_oracle_t_per_width": 2434386,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "architecture": "optimized_rccx",
+      "epsilon_per_rotation": 0.0001,
+      "evaluated_consecutive_increments": 1,
+      "mcx_policy": "ccx_chain",
+      "observed_oracle_t_per_width": 2880978,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 2,
+      "validated_widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "architecture": "optimized_rccx",
+      "epsilon_per_rotation": 0.001,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "ccx_chain",
+      "observed_oracle_t_per_width": 2880978,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "architecture": "optimized_rccx",
+      "epsilon_per_rotation": 0.01,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "ccx_chain",
+      "observed_oracle_t_per_width": 2880978,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "architecture": "optimized_rccx",
+      "epsilon_per_rotation": 0.0001,
+      "evaluated_consecutive_increments": 1,
+      "mcx_policy": "rccx_chain",
+      "observed_oracle_t_per_width": 2434386,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 2,
+      "validated_widths": [
+        1,
+        2
+      ]
+    },
+    {
+      "architecture": "optimized_rccx",
+      "epsilon_per_rotation": 0.001,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "rccx_chain",
+      "observed_oracle_t_per_width": 2434386,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "architecture": "optimized_rccx",
+      "epsilon_per_rotation": 0.01,
+      "evaluated_consecutive_increments": 4,
+      "mcx_policy": "rccx_chain",
+      "observed_oracle_t_per_width": 2434386,
+      "observed_uniform_qubit_increment": 2,
+      "oracle_t_count_proportional_on_observed_widths": true,
+      "validated_points": 5,
+      "validated_widths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "output_sha256": {
+    "architecture_comparisons.csv": "98d3c5a902e70b5814ec7fd9348e81e21bdb15487c2a8180335e518517628ff2",
+    "architecture_comparisons.json": "e1e06bfcdfff22d975b6d2af6cac9860eb574e3c7b2ffd3b4cc278da001cc678",
+    "scaling_observations.csv": "3d25f4408d3d743516caa59b4bcd99f191f4bc5173a1e78bca97b112cf6b1210",
+    "scaling_observations.json": "fef58da95ffa1589508605c884dad97d6c507a75e664a77fa2db4938bfd08334",
+    "scaling_transitions.csv": "948c18829d18e0d29d3d02716d1c5bb94d0f1104b995d1efc9148eda47f743c3",
+    "scaling_transitions.json": "2b667386111c9ed3820c080c25b48e52d46b0d4be07b53d836f0a2707e992af1"
+  },
+  "schema_version": 1,
+  "source_sha256": {
+    "experiment_manifest.json": "0a7bbc17c1cbc21d1f124cd9bbd8075812adca032e7bf21a80668e96c71fe64e",
+    "logical_resources.csv": "6b78f8f165fd13d082e3e516e6eb94ae87d235179bbd79b5428ff398c1d65a45",
+    "logical_resources.json": "de51dd21b4416393f054dede856af5dc84188d42c685d0a159cb627d40a53ec5"
+  },
+  "stage": "ecdlp_fixed_field_scalar_scaling",
+  "widths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "base_cases": [
+    "mixed_order",
+    "order_two_infinity",
+    "same_subgroup"
+  ],
+  "best_composition_comparison": {
+    "active_stages": 2,
+    "architecture": "clean_rccx",
+    "base_case": "same_subgroup",
+    "base_g": [
+      0,
+      77
+    ],
+    "base_g_order": 269,
+    "base_q": [
+      100,
+      152
+    ],
+    "base_q_order": 269,
+    "candidate_copy_expanded_depth_upper_bound": 21362554,
+    "candidate_copy_qubits": 254,
+    "candidate_copy_source_operations": 23170202,
+    "controlled_copy_expanded_depth_upper_bound": 10681882,
+    "controlled_copy_qubits": 235,
+    "controlled_copy_source_operations": 11586482,
+    "curve_a": 2,
+    "curve_b": 18,
+    "ell_bits": 1,
+    "field_bits": 9,
+    "full_ell_width": 9,
+    "full_k_width": 9,
+    "inversion_schedule": "factorized",
+    "k_bits": 1,
+    "known_multiplier": 2,
+    "modulus": 257,
+    "qubits_saved": 19,
+    "source_operation_reduction_percent": 49.994039758479445,
+    "source_operations_saved": 11583720,
+    "stage_policy": "dense",
+    "total_scalar_bits": 2
+  },
+  "best_identity_stage_comparison": {
+    "architecture": "exact_mcx",
+    "base_case": "order_two_infinity",
+    "base_g": [
+      0,
+      0
+    ],
+    "base_g_order": 2,
+    "base_q": null,
+    "base_q_order": 1,
+    "composition": "controlled_copy",
+    "curve_a": 1,
+    "curve_b": 0,
+    "dense_active_stages": 16,
+    "dense_expanded_depth_upper_bound": 181902,
+    "dense_source_operations": 315502,
+    "ell_bits": 8,
+    "field_bits": 3,
+    "full_ell_width": 1,
+    "full_k_width": 1,
+    "inversion_schedule": "factorized",
+    "k_bits": 8,
+    "known_multiplier": null,
+    "modulus": 7,
+    "num_qubits": 78,
+    "skip_identity_active_stages": 1,
+    "skip_identity_expanded_depth_upper_bound": 11367,
+    "skip_identity_source_operations": 19717,
+    "source_operation_reduction_percent": 93.75059429100291,
+    "source_operations_saved": 295785,
+    "stages_saved": 15,
+    "total_scalar_bits": 16
+  },
+  "best_workspace_comparison": {
+    "architecture": "clean_rccx",
+    "base_case": "same_subgroup",
+    "base_g": [
+      3,
+      103
+    ],
+    "base_g_order": 239,
+    "base_q": [
+      73,
+      221
+    ],
+    "base_q_order": 239,
+    "comparison_scope": "same_accumulator_separate_temporary_workspace",
+    "composition": "candidate_copy",
+    "curve_a": 2,
+    "curve_b": 34,
+    "ell_bits": 1,
+    "field_bits": 8,
+    "full_ell_width": 8,
+    "full_k_width": 8,
+    "inversion_schedule": "factorized",
+    "k_bits": 1,
+    "known_multiplier": 2,
+    "modulus": 251,
+    "qubit_reduction_percent": 47.90286975717439,
+    "qubits_saved": 217,
+    "separate_workspace_num_qubits": 453,
+    "separate_workspace_source_operations": 12308454,
+    "shared_accumulator_qubits": 17,
+    "shared_workspace_num_qubits": 236,
+    "shared_workspace_source_operations": 12308454,
+    "stage_policy": "dense",
+    "total_scalar_bits": 2
+  },
+  "comparison_count": 1792,
+  "comparison_counts": {
+    "double_scalar_composition_comparisons": 448,
+    "stage_policy_comparisons": 448,
+    "workspace_comparisons": 896
+  },
+  "configuration_count": 896,
+  "curve_count": 10,
+  "field_moduli": [
+    5,
+    7,
+    11,
+    17,
+    31,
+    61,
+    127,
+    251,
+    257
+  ],
+  "fixed_width_configuration_count": 40,
+  "full_width_configuration_count": 40,
+  "largest_field_full_width_resources": [
+    {
+      "active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "active_stages": 18,
+      "architecture": "clean_rccx",
+      "arithmetic_width": 252,
+      "base_case": "same_subgroup",
+      "base_g": [
+        0,
+        77
+      ],
+      "base_g_order": 269,
+      "base_q": [
+        100,
+        152
+      ],
+      "base_q_order": 269,
+      "composition": "candidate_copy",
+      "constant_load_x_count": 278,
+      "curve_a": 2,
+      "curve_b": 18,
+      "depth_bound_method": "conservative_serial_composition",
+      "ell_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ell_active_stages": 9,
+      "ell_bits": 9,
+      "ell_constant_load_x_count": 144,
+      "ell_offset": 261,
+      "ell_source_operations": 104265963,
+      "encoded_g_addends": [
+        39424,
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718
+      ],
+      "encoded_q_addends": [
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718,
+        115773
+      ],
+      "expanded_source_depth_upper_bound": 192263084,
+      "expanded_source_operations": 208531916,
+      "field_bits": 9,
+      "full_ell_width": 9,
+      "full_k_width": 9,
+      "group_order": 269,
+      "hierarchical_depth": null,
+      "hierarchical_depth_upper_bound": 296,
+      "hierarchical_size": 296,
+      "identity_stages": 0,
+      "inversion_schedule": "factorized",
+      "k_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "k_active_stages": 9,
+      "k_bits": 9,
+      "k_constant_load_x_count": 134,
+      "k_offset": 252,
+      "k_source_operations": 104265953,
+      "known_multiplier": 2,
+      "modulus": 257,
+      "num_qubits": 270,
+      "operation": "double_scalar_multiplication",
+      "operation_counts": {
+        "ccx": 24124014,
+        "cx": 3490200,
+        "mcx": 720,
+        "rccx": 83147868,
+        "rccx_dg": 83147868,
+        "x": 14621246
+      },
+      "point_bits": 19,
+      "resource_scope": "verified_hierarchical_composition",
+      "separate_workspace_num_qubits": 503,
+      "shared_arithmetic_workspace": true,
+      "skipped_identity_stages": 0,
+      "stage_policy": "skip_identity",
+      "total_scalar_bits": 18,
+      "workspace_qubit_reduction_percent": 46.3220675944334,
+      "workspace_qubits_saved": 233
+    },
+    {
+      "active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "active_stages": 18,
+      "architecture": "clean_rccx",
+      "arithmetic_width": 233,
+      "base_case": "same_subgroup",
+      "base_g": [
+        0,
+        77
+      ],
+      "base_g_order": 269,
+      "base_q": [
+        100,
+        152
+      ],
+      "base_q_order": 269,
+      "composition": "controlled_copy",
+      "constant_load_x_count": 278,
+      "curve_a": 2,
+      "curve_b": 18,
+      "depth_bound_method": "conservative_serial_composition",
+      "ell_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ell_active_stages": 9,
+      "ell_bits": 9,
+      "ell_constant_load_x_count": 144,
+      "ell_offset": 242,
+      "ell_source_operations": 52139223,
+      "encoded_g_addends": [
+        39424,
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718
+      ],
+      "encoded_q_addends": [
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718,
+        115773
+      ],
+      "expanded_source_depth_upper_bound": 96137036,
+      "expanded_source_operations": 104278436,
+      "field_bits": 9,
+      "full_ell_width": 9,
+      "full_k_width": 9,
+      "group_order": 269,
+      "hierarchical_depth": null,
+      "hierarchical_depth_upper_bound": 296,
+      "hierarchical_size": 296,
+      "identity_stages": 0,
+      "inversion_schedule": "factorized",
+      "k_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "k_active_stages": 9,
+      "k_bits": 9,
+      "k_constant_load_x_count": 134,
+      "k_offset": 233,
+      "k_source_operations": 52139213,
+      "known_multiplier": 2,
+      "modulus": 257,
+      "num_qubits": 251,
+      "operation": "double_scalar_multiplication",
+      "operation_counts": {
+        "ccx": 12062574,
+        "cx": 1747584,
+        "mcx": 1368,
+        "rccx": 41574996,
+        "rccx_dg": 41574996,
+        "x": 7316918
+      },
+      "point_bits": 19,
+      "resource_scope": "verified_hierarchical_composition",
+      "separate_workspace_num_qubits": 465,
+      "shared_arithmetic_workspace": true,
+      "skipped_identity_stages": 0,
+      "stage_policy": "skip_identity",
+      "total_scalar_bits": 18,
+      "workspace_qubit_reduction_percent": 46.02150537634409,
+      "workspace_qubits_saved": 214
+    },
+    {
+      "active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "active_stages": 18,
+      "architecture": "exact_mcx",
+      "arithmetic_width": 240,
+      "base_case": "same_subgroup",
+      "base_g": [
+        0,
+        77
+      ],
+      "base_g_order": 269,
+      "base_q": [
+        100,
+        152
+      ],
+      "base_q_order": 269,
+      "composition": "candidate_copy",
+      "constant_load_x_count": 278,
+      "curve_a": 2,
+      "curve_b": 18,
+      "depth_bound_method": "conservative_serial_composition",
+      "ell_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ell_active_stages": 9,
+      "ell_bits": 9,
+      "ell_constant_load_x_count": 144,
+      "ell_offset": 249,
+      "ell_source_operations": 21118095,
+      "encoded_g_addends": [
+        39424,
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718
+      ],
+      "encoded_q_addends": [
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718,
+        115773
+      ],
+      "expanded_source_depth_upper_bound": 31344920,
+      "expanded_source_operations": 42236180,
+      "field_bits": 9,
+      "full_ell_width": 9,
+      "full_k_width": 9,
+      "group_order": 269,
+      "hierarchical_depth": null,
+      "hierarchical_depth_upper_bound": 296,
+      "hierarchical_size": 296,
+      "identity_stages": 0,
+      "inversion_schedule": "factorized",
+      "k_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "k_active_stages": 9,
+      "k_bits": 9,
+      "k_constant_load_x_count": 134,
+      "k_offset": 240,
+      "k_source_operations": 21118085,
+      "known_multiplier": 2,
+      "modulus": 257,
+      "num_qubits": 258,
+      "operation": "double_scalar_multiplication",
+      "operation_counts": {
+        "ccx": 3430062,
+        "cx": 3490200,
+        "mcx": 20694672,
+        "x": 14621246
+      },
+      "point_bits": 19,
+      "resource_scope": "verified_hierarchical_composition",
+      "separate_workspace_num_qubits": 479,
+      "shared_arithmetic_workspace": true,
+      "skipped_identity_stages": 0,
+      "stage_policy": "skip_identity",
+      "total_scalar_bits": 18,
+      "workspace_qubit_reduction_percent": 46.13778705636743,
+      "workspace_qubits_saved": 221
+    },
+    {
+      "active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "active_stages": 18,
+      "architecture": "exact_mcx",
+      "arithmetic_width": 221,
+      "base_case": "same_subgroup",
+      "base_g": [
+        0,
+        77
+      ],
+      "base_g_order": 269,
+      "base_q": [
+        100,
+        152
+      ],
+      "base_q_order": 269,
+      "composition": "controlled_copy",
+      "constant_load_x_count": 278,
+      "curve_a": 2,
+      "curve_b": 18,
+      "depth_bound_method": "conservative_serial_composition",
+      "ell_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "ell_active_stages": 9,
+      "ell_bits": 9,
+      "ell_constant_load_x_count": 144,
+      "ell_offset": 230,
+      "ell_source_operations": 10564227,
+      "encoded_g_addends": [
+        39424,
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718
+      ],
+      "encoded_q_addends": [
+        77924,
+        50390,
+        63020,
+        88687,
+        38056,
+        50380,
+        60009,
+        7718,
+        115773
+      ],
+      "expanded_source_depth_upper_bound": 15675992,
+      "expanded_source_operations": 21128444,
+      "field_bits": 9,
+      "full_ell_width": 9,
+      "full_k_width": 9,
+      "group_order": 269,
+      "hierarchical_depth": null,
+      "hierarchical_depth_upper_bound": 296,
+      "hierarchical_size": 296,
+      "identity_stages": 0,
+      "inversion_schedule": "factorized",
+      "k_active_stage_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "k_active_stages": 9,
+      "k_bits": 9,
+      "k_constant_load_x_count": 134,
+      "k_offset": 221,
+      "k_source_operations": 10564217,
+      "known_multiplier": 2,
+      "modulus": 257,
+      "num_qubits": 239,
+      "operation": "double_scalar_multiplication",
+      "operation_counts": {
+        "ccx": 1715382,
+        "cx": 1747584,
+        "mcx": 10348560,
+        "x": 7316918
+      },
+      "point_bits": 19,
+      "resource_scope": "verified_hierarchical_composition",
+      "separate_workspace_num_qubits": 441,
+      "shared_arithmetic_workspace": true,
+      "skipped_identity_stages": 0,
+      "stage_policy": "skip_identity",
+      "total_scalar_bits": 18,
+      "workspace_qubit_reduction_percent": 45.80498866213152,
+      "workspace_qubits_saved": 202
+    }
+  ],
+  "largest_field_modulus": 257,
+  "maximum_composition_reduction_percent": 49.994039758479445,
+  "maximum_identity_stage_reduction_percent": 93.75059429100291,
+  "maximum_qubits": 272,
+  "maximum_source_operations": 231702130,
+  "maximum_workspace_qubits_saved": 233,
+  "maximum_workspace_reduction_percent": 47.90286975717439,
+  "minimum_qubits": 61,
+  "minimum_workspace_qubits_saved": 52,
+  "scalar_width_pairs": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      10,
+      10
+    ]
+  ]
+}

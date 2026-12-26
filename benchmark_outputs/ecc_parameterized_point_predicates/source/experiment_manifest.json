@@ -1,0 +1,31 @@
+{
+  "configuration_count": 30,
+  "experiment": "ecc_parameterized_point_predicates",
+  "limitations": [
+    "Source circuit counts only",
+    "No Clifford-T decomposition",
+    "No hardware transpilation or routing",
+    "No physical fault-tolerant overhead",
+    "Toy prime-field curves only"
+  ],
+  "output_sha256": {
+    "source_resources.csv": "c167f484690151dac971b80432a137cf0bfc9cc5fa731411382ab55ffbe88a31",
+    "source_resources.json": "f77b8f207d3a549fa8873111978f600a7f9f4d260a5b0ee0463edc7f964f4b0d"
+  },
+  "python_version": "3.10.22",
+  "qiskit_version": "2.1.2",
+  "resource_scope": "direct_source_count",
+  "schema_version": 1,
+  "source_sha256": {
+    "benchmark_ecc_parameterized_point_predicates.py": "8a94b5948153368f85a2b1ccf0c01e05356edfafa701c430ebb753c9fb5edbdf",
+    "ecc_parameterized_case_selection.py": "7912c0e9163b41d55dfb4b95153941daad75a4faaae9133c0426e62c99fc3b46",
+    "ecc_parameterized_curve_selection.py": "03107d0a1c6336fac6496c4707d865de27a85001d9434ac90deb164f128fbdd4",
+    "ecc_parameterized_point_encoding.py": "710539013f7758649442f5c9ab5df9a5e91e85b22262efe0bea08156587f052a",
+    "ecc_parameterized_point_validity.py": "df498fa4a7d409e9354faf9136ba08fce31fd5c687b45f629cb384a1d3672be3",
+    "ecc_parameterized_reference.py": "c659c36c5393af920fcb817070706b326dd2be0fc28d207e1aa8f11117fbd690",
+    "ecc_point_encoding.py": "74d6ef1ca21e2ae835c245af9ca04d55134e190274ef882a5c9d99b9ff32f3bb",
+    "ecc_reference.py": "c6744753b7e9634b82a012f108e4ada36fe47861ceffec73abc85648304ceb69",
+    "parameterized_modular_arithmetic.py": "c52a00ddea0760b4db0f67771364a5cef09d1acc862be76eba18759751361c08",
+    "parameterized_modular_products.py": "6f82c5d40ecfda9d335e29532baca5d844b7910d900c794ae01e4a8efdb5b4ba"
+  }
+}

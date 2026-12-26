@@ -1,0 +1,12 @@
+{
+  "guard": {
+    "elapsed_seconds": 62.03273637500024,
+    "minimum_available_bytes": 6527238144,
+    "peak_rss_bytes": 6462898176,
+    "reason": "Worker RSS exceeded memory limit: 6.019 GiB > 6.000 GiB.",
+    "return_code": -9,
+    "status": "aborted_memory_guard"
+  },
+  "reason": "Worker RSS exceeded memory limit: 6.019 GiB > 6.000 GiB.",
+  "status": "aborted_memory_guard"
+}

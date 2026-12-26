@@ -1,0 +1,42 @@
+{
+  "guard": {
+    "elapsed_seconds": 64.53997166699992,
+    "minimum_available_bytes": 7034650624,
+    "peak_rss_bytes": 5995085824,
+    "reason": null,
+    "return_code": 0,
+    "status": "completed"
+  },
+  "reason": null,
+  "row": {
+    "architecture": "clean_rccx",
+    "candidate_qubits": 0,
+    "composition": "coordinate_kernel",
+    "curve_a": 2,
+    "curve_b": 34,
+    "data_qubits": 48,
+    "depth_bound_method": "weighted_hierarchical_schedule",
+    "expanded_source_depth_upper_bound": 662593,
+    "expanded_source_operations": 761260,
+    "field_bits": 8,
+    "group_order": 239,
+    "hierarchical_depth": 41749,
+    "hierarchical_depth_upper_bound": 41749,
+    "hierarchical_size": 48982,
+    "inversion_schedule": "factorized",
+    "modulus": 251,
+    "num_qubits": 191,
+    "operation": "general_addition",
+    "operation_counts": {
+      "ccx": 72580,
+      "cx": 6480,
+      "rccx": 294214,
+      "rccx_dg": 294214,
+      "x": 93772
+    },
+    "resource_scope": "direct_hierarchical_measurement",
+    "workspace_qubits": 143
+  },
+  "row_sha256": "cf8500515f01e84354231d19fd2bec714007acac72547bdb25475dbff63fdf28",
+  "status": "completed"
+}

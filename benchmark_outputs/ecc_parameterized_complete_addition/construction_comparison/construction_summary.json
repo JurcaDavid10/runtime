@@ -1,0 +1,21 @@
+{
+  "compact_completed_workers": 20,
+  "compact_max_observed_peak_rss_bytes": 2712895488,
+  "compact_total_worker_seconds": 56.59795696000947,
+  "composition_comparison_count": 20,
+  "original_worker_status_counts": {
+    "aborted_memory_guard": 1,
+    "completed": 17,
+    "not_started": 2
+  },
+  "qubits_saved_range": [
+    7,
+    19
+  ],
+  "resource_configuration_count": 60,
+  "source_operation_reduction_percent_range": [
+    49.42258,
+    49.996193
+  ],
+  "verified_identical_resource_records": 17
+}

@@ -1,0 +1,43 @@
+{
+  "configuration_count": 40,
+  "experiment": "ecc_parameterized_point_doubling",
+  "limitations": [
+    "Expanded source operations counted compositionally",
+    "Expanded source depth is an upper bound",
+    "No Clifford-T decomposition",
+    "No hardware transpilation or routing",
+    "No physical fault-tolerant overhead",
+    "Toy prime-field curves only"
+  ],
+  "output_sha256": {
+    "source_resources.csv": "948fa17a3fbccc918179bd63661e48202dbaed16d5176e6d57421f59a40d7624",
+    "source_resources.json": "14dc1b3cfbec1e1bb6489e9df81ad5cf7f08fd034f08f91fd843b3d8440b249f"
+  },
+  "python_version": "3.10.22",
+  "qiskit_version": "2.1.2",
+  "resource_scope": "hierarchical_source_composition",
+  "schema_version": 1,
+  "source_leaf_gates": [
+    "ccx",
+    "cx",
+    "mcx",
+    "rccx",
+    "rccx_dg",
+    "x"
+  ],
+  "source_sha256": {
+    "benchmark_ecc_parameterized_point_doubling.py": "cf4d8b56d6a385810b17112f04ad71ca38c1e72fc6860179978834b711a0fba9",
+    "benchmark_ecc_parameterized_point_predicates.py": "8a94b5948153368f85a2b1ccf0c01e05356edfafa701c430ebb753c9fb5edbdf",
+    "ecc_parameterized_case_selection.py": "7912c0e9163b41d55dfb4b95153941daad75a4faaae9133c0426e62c99fc3b46",
+    "ecc_parameterized_curve_selection.py": "03107d0a1c6336fac6496c4707d865de27a85001d9434ac90deb164f128fbdd4",
+    "ecc_parameterized_point_doubling.py": "01bdc211b5907a5682d12adccbe8787b0980b54b279edc1fa970c81cf8bc91e7",
+    "ecc_parameterized_point_encoding.py": "710539013f7758649442f5c9ab5df9a5e91e85b22262efe0bea08156587f052a",
+    "ecc_parameterized_point_validity.py": "df498fa4a7d409e9354faf9136ba08fce31fd5c687b45f629cb384a1d3672be3",
+    "ecc_parameterized_reference.py": "c659c36c5393af920fcb817070706b326dd2be0fc28d207e1aa8f11117fbd690",
+    "ecc_point_encoding.py": "74d6ef1ca21e2ae835c245af9ca04d55134e190274ef882a5c9d99b9ff32f3bb",
+    "ecc_reference.py": "c6744753b7e9634b82a012f108e4ada36fe47861ceffec73abc85648304ceb69",
+    "parameterized_modular_arithmetic.py": "c52a00ddea0760b4db0f67771364a5cef09d1acc862be76eba18759751361c08",
+    "parameterized_modular_inversion.py": "90f95a5061769c0621fa4ab51168f8d20efc2bf63ef390d8ad4b06c9a3ea17e5",
+    "parameterized_modular_products.py": "6f82c5d40ecfda9d335e29532baca5d844b7910d900c794ae01e4a8efdb5b4ba"
+  }
+}

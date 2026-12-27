@@ -1,0 +1,99 @@
+{
+  "qarw": {
+    "architectures": [
+      "clean_rccx",
+      "exact_mcx"
+    ],
+    "compositions": [
+      "candidate_copy",
+      "controlled_copy"
+    ],
+    "configuration_count": 4128,
+    "evidence_origin": "qarw_generated",
+    "field_bits": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "field_type": "prime",
+    "finite_conservative_bound_count": 3568,
+    "full_width_configuration_count": 432,
+    "mcx_policies": [
+      "ccx_chain",
+      "rccx_chain"
+    ],
+    "moduli": [
+      5,
+      7,
+      11,
+      17,
+      31,
+      61,
+      127,
+      251,
+      257
+    ],
+    "probability_scope_counts": {
+      "ideal_oracle_with_synthesis_only_bounds": 4128
+    },
+    "production_scale_extrapolation": false,
+    "resource_ranges": {
+      "clifford_count": {
+        "maximum": 1715157357,
+        "minimum": 366797
+      },
+      "logical_qubits": {
+        "maximum": 279,
+        "minimum": 67
+      },
+      "t_count": {
+        "maximum": 1483980246,
+        "minimum": 282818
+      },
+      "t_depth_lower_bound": {
+        "maximum": 5455810,
+        "minimum": 4041
+      },
+      "t_depth_upper_bound": {
+        "maximum": 846761114,
+        "minimum": 174616
+      }
+    },
+    "resource_scope_counts": {
+      "end_to_end_unsimplified_logical_clifford_t": 4128
+    },
+    "resource_status_counts": {
+      "estimated": 4128
+    },
+    "rotation_precisions": [
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "stage_policies": [
+      "dense",
+      "skip_identity"
+    ]
+  },
+  "summary": {
+    "cross_source_rankings_calculated": 0,
+    "known_domain_overlap_observation_count": 0,
+    "literature_observation_count": 132,
+    "literature_profile_count": 51,
+    "literature_source_count": 7,
+    "numerical_comparisons_calculated": 0,
+    "production_scale_predictions_calculated": 0,
+    "qarw_configuration_count": 4128,
+    "qarw_full_width_configuration_count": 432,
+    "shared_metric_label_observation_count": 60,
+    "source_comparison_status_counts": {
+      "contextual_only": 7
+    },
+    "t_depth_related_observation_count": 9,
+    "unknown_field_width_observation_count": 8
+  }
+}

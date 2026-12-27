@@ -1,0 +1,91 @@
+{
+  "analysis_kind": "qarw_ecdlp_literature_methodological_comparison",
+  "coverage": {
+    "cross_source_rankings_calculated": 0,
+    "known_domain_overlap_observation_count": 0,
+    "literature_observation_count": 132,
+    "literature_profile_count": 51,
+    "literature_source_count": 7,
+    "numerical_comparisons_calculated": 0,
+    "production_scale_predictions_calculated": 0,
+    "qarw_configuration_count": 4128,
+    "qarw_full_width_configuration_count": 432,
+    "shared_metric_label_observation_count": 60,
+    "source_comparison_status_counts": {
+      "contextual_only": 7
+    },
+    "t_depth_related_observation_count": 9,
+    "unknown_field_width_observation_count": 8
+  },
+  "implementation_sha256": {
+    "compare_qarw_ecdlp_literature.py": "4e74c42c7ed2f0a6d68ce239acd3b22b267e9cc24a830df9256a24daf586c1a3"
+  },
+  "input_provenance": {
+    "literature_comparability_snapshot_sha256": "ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834",
+    "literature_consolidation_snapshot_sha256": "87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521",
+    "literature_registry_sha256": "2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f",
+    "literature_tradeoff_manifest_sha256": "a3a065f2a6461dd21bc640679b9416eb97faf24cc551c83eb17cddc0635f679d",
+    "literature_tradeoff_snapshot_sha256": "4cbd73d7f445be234858c541210e4b43ca2a1b8ae4b2f041a9828ce1e9376af7",
+    "qarw_manifests": {
+      "comparison_reports": {
+        "manifest_path": "report_manifest.json",
+        "manifest_sha256": "e665e7aa7fcc141826c8333889bc64ec68892737edba8a391ea40c2daf981a52",
+        "verified_output_sha256": {
+          "adjacent_field_scaling.csv": "8f5d9bf21c3e692c932de28370d8b3f7fb584f41f257fd43388e17ab6e32ed8a",
+          "adjacent_field_scaling.json": "13ab49fa95e44c6cd8c539bd60f897f724ec7038b19702f4a289c91871939a89",
+          "comparison_summary.csv": "f4aeccadfa06a30a4bf3f8ee6ab3aa4bd6e43b5c0bfcc9220c17abdf92a43955",
+          "comparison_summary.json": "7b309d2addde5cb7ef4f7e1b84e035ec1d739d8498023d9fa7ea8d773a2abe20",
+          "fourier_t_share.png": "a69ca415972d88fd591e1af4a6712b9beb9a0dc1d91a9600f9998d1cc03b0363",
+          "full_width_depth_bounds.png": "3d2c64ac79c196c4493a49b209fd0cdac574d06826aa85650eb3a78e5bcba776",
+          "full_width_logical_scaling.png": "adf90a70a96b3312815758d4eefdd51cc50ccfcc122269ca170c45b7a22634ca",
+          "full_width_scaling.csv": "3a7b00310f69a07e85407e09bcca5c02e1302476843b8d63383a6a4004461c7f",
+          "full_width_scaling.json": "8edd793c132e3e6c5bf606299696a5c004d642439f9037e23cbacd2cfe01d62c",
+          "matched_comparisons.csv": "2bfcd890e4dfa74044eef1a4f4d4445e7c8e7261a15bffb36da1157f0627d6d0",
+          "matched_comparisons.json": "caa2cc70258f50fdb0458dacc78f73ebd22d5706c559ca8b4494d7277f5ede34",
+          "matched_optimization_reductions.png": "6d51f296bee38f0e1d9f26002232b14a699a6477029ba15bd9d033d98d498546",
+          "parameterized_ecdlp_logical_report.md": "526ac467c4247f333446bb2a4fe8810e1eb24f74c3b52b1cc06fe1444755edaa",
+          "pareto_coverage.png": "24a11a542eec7f250c6556cf30f8fc939ea6dd8a0d4782fbf1e9c90f539a87bf",
+          "pareto_frontiers.csv": "14771f06e92b7573026f5b4f946e62fe141e6165a101b43f0eb7a62ab4cb9b53",
+          "pareto_frontiers.json": "cf335ff3b8fd698dff91a8944b9219393e95b9417e4cfcfb66971c747b63b22d",
+          "pareto_full_width_p257.png": "be7764131efa94a74ef93021b9a30b4af26161053d5f6772ebee08ca8ec5eaa2",
+          "pareto_group_summary.csv": "4a7f03bced3b716588409b2dfe0176ed90141c37aede17677e45b2f5c767f795",
+          "pareto_group_summary.json": "3ae8ba008d334d7f6bb8f937aac9ee2d927e34fc8b8553ca75a5a542e7d6e13a",
+          "precision_choices.csv": "2053abe02ffc8d924fd3d0239487f1a48dcb638e85904a75e95014be6f0f9876",
+          "precision_choices.json": "8aa4daef8eb9ec5ef82612f08102105b7790965a3fff32567764a53342ab4a9f",
+          "precision_recovery_tradeoff.png": "3827892964f0b62952a218dea7653d78f76c594e4c71eeb457af4b860fe4dc44",
+          "precision_selection_99.png": "94bef151f3896f43a84bdeee4fc5cb6afe1680cf279e222d2f702918b6cdd21e",
+          "precision_tradeoffs.csv": "5cd9356d52491b8c7a60d83cda2c524338b68f5ecfb5341ab73fadc65852141a",
+          "precision_tradeoffs.json": "6e82cb227fa8401ff6e611fdc181ccb4fcb53ad0babe1cb0bc39014168b60bbb",
+          "same_width_comparisons.csv": "97b2ee03ea47efec3384eb2a4bb08048dc603b0cba41d3069b43ce3e24b08f61",
+          "same_width_comparisons.json": "2b11375838ed343ff5fdee81d3ff8a0b5a047fe28f5896a73d3ceafb548972a1",
+          "same_width_modulus_ratios.png": "2fdb9acc96d10a7e2a3a7f3b8a89c6db30173ba2c52e5dbfcfe2f4e4b36ddb36",
+          "summary_metrics.json": "4c38a5607681421bfae2c9205f2944ac402ae5d3076c34cc351171a772a27139"
+        }
+      },
+      "end_to_end_resources": {
+        "manifest_path": "experiment_manifest.json",
+        "manifest_sha256": "21aba811db523fbbb642b33681ff1f3af243a10710642a757412dde986e83462",
+        "verified_output_sha256": {
+          "logical_resources.csv": "8797b6d30b78f19a726b9ab6e237b51d34f750e26a60f2ae4ecefbe7b2822bb7",
+          "logical_resources.json": "d41d5831499509c43d5271e5a8b6b727c554773cb809e59962037fba8a0fbbcc",
+          "qft_width_resources.csv": "838f1748437ade32888c57af10322f755b3ad1788b875b59d7ab52b088adae9e",
+          "qft_width_resources.json": "88aac845aba46cb9376da5bd51252c4d8940417b7ebf769ea047c4f1ffddf9ba"
+        }
+      }
+    }
+  },
+  "output_bytes": {
+    "comparison_summary.json": 2156,
+    "methodology_comparison.csv": 2368,
+    "methodology_comparison.json": 29506,
+    "qarw_literature_comparison_report.md": 6041
+  },
+  "output_sha256": {
+    "comparison_summary.json": "cbf3b1424ae1521f9b83ce356510058bc6dd43f326c950ad7a3063626a101450",
+    "methodology_comparison.csv": "3ef44ebf447437ad4d059933ed8e31ff1ce1cfbfe5a97441ac5404b125232846",
+    "methodology_comparison.json": "dd974da43713983bbaa34797158b7c394e407ef1e46f494ca1621769bd38e50f",
+    "qarw_literature_comparison_report.md": "06a41d395e710904ede08c939b92a3b20c03b178409cadd8d0ffb2b813859e88"
+  },
+  "schema_version": 1,
+  "snapshot_sha256": "8575cdc8a37752a57a391c1ae75805c7f1e8fb3d5eee8bdab02fdc62519db94d"
+}

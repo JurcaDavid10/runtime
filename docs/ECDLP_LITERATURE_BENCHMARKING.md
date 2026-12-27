@@ -2124,3 +2124,217 @@ for subsequent scientific comparison between QARW-generated
 logical resource estimates and published ECDLP literature.
 
 All parent research artifacts remain unchanged.
+
+## 26. QARW versus published ECDLP literature
+
+Milestone 8.7.4C.4 introduces a reproducible methodological
+comparison between QARW-generated logical resource estimates
+and the structured published ECDLP literature dataset.
+
+### 26.1 Implementation and evidence separation
+
+The comparison is implemented in:
+
+- compare_qarw_ecdlp_literature.py
+- tests/test_ecc_ecdlp_literature_qarw_comparison.py
+
+The initial QARW logical artifact audit located 60 tracked
+artifacts and seven manifests and verified 53 declared
+output hashes.
+
+The comparison independently verifies the relevant QARW
+end-to-end logical resource and consolidated report outputs.
+
+It also verifies the literature consolidation,
+pairwise comparability and logical trade-off snapshots
+before constructing source-level comparison records.
+
+QARW-generated evidence and published literature observations
+remain separate throughout the analysis.
+
+### 26.2 Evidence coverage
+
+| Measurement | Count |
+|---|---:|
+| QARW logical configurations | 4128 |
+| QARW full-width configurations | 432 |
+| QARW prime fields | 9 |
+| Published logical literature sources | 7 |
+| Published logical resource profiles | 51 |
+| Published logical observations | 132 |
+
+QARW evaluates toy prime-field elliptic curves with field
+widths between three and nine bits.
+
+The published logical observations describe larger field
+widths between 110 and 571 bits where widths are specified.
+Eight literature observations have unknown field widths.
+
+Configuration counts and published observation counts
+represent different units of evidence and are not directly
+comparable measures of study quality.
+
+### 26.3 QARW-generated logical resource ranges
+
+| Metric | Minimum | Maximum |
+|---|---:|---:|
+| Logical qubits | 67 | 279 |
+| T-count | 282818 | 1483980246 |
+| Clifford count | 366797 | 1715157357 |
+| T-depth lower bound | 4041 | 5455810 |
+| T-depth upper bound | 174616 | 846761114 |
+
+These values describe the independently implemented QARW
+reference workloads.
+
+They are unsimplified logical resource estimates and bounds,
+not physical hardware measurements or production-scale
+ECDLP resource predictions.
+
+### 26.4 Methodological comparison
+
+| Dimension | QARW | Published literature |
+|---|---|---|
+| Workload | Toy prime-field curves | Source-specific prime and binary fields |
+| Evidence | Implemented and calibrated resource models | Published analytical and computational estimates |
+| Arithmetic | Explicit reversible arithmetic implementations | Source-specific arithmetic architectures |
+| Metric accounting | Clifford+T counts and depth bounds | Source-specific gate bases and resource definitions |
+| Optimization | Matched controlled policy comparisons | Reported architecture variants and optimization objectives |
+| Recovery | Conditional probability and confidence bounds | Source-specific execution and recovery assumptions |
+| Traceability | Dataset hashes, tests and experiment artifacts | Pinned editions and source-linked observations |
+
+Shared resource metric labels are distinguished from
+established numerical metric equivalence.
+
+The QARW T-depth lower and upper bounds are not treated as
+equivalent to published estimated T-depth values.
+
+Component-level, single-execution, batch and amortized
+resource accounting remain separate.
+
+### 26.5 Comparison coverage and restrictions
+
+| Measurement | Count |
+|---|---:|
+| Literature observations sharing QARW metric labels | 60 |
+| Literature observations with related T-depth semantics | 9 |
+| Literature observations with unknown field width | 8 |
+| Literature observations with known shared field domains | 0 |
+| Contextual literature source comparisons | 7 |
+| Numerical comparisons calculated | 0 |
+| Cross-source rankings calculated | 0 |
+| Production-scale predictions calculated | 0 |
+
+The shared metric labels are logical qubits, T-count
+and Clifford count.
+
+The absence of known shared field domains reflects this
+specific dataset and does not establish that the wider
+research literature contains no relevant reference
+workloads.
+
+Neither identical metric names nor shared field widths
+alone establish equivalent execution contracts.
+
+Synthetic shared-domain tests demonstrate that matching
+field type and field width do not automatically authorize
+numerical comparison.
+
+### 26.6 Scientific contribution and limitations
+
+QARW provides an independently implemented and traceable
+experimental framework for studying reversible arithmetic,
+logical resource accounting, circuit optimization
+and conditional recovery costs on reference ECDLP workloads.
+
+The published literature supplies broader scientific
+context for alternative circuit architectures and
+cryptographic-scale resource-estimation approaches.
+
+This comparison establishes methodological relevance
+without claiming that QARW reproduces the resource costs
+of published cryptographic-scale circuits.
+
+No fitted extrapolation from QARW's toy-field experiments
+to production elliptic curves is performed.
+
+The current results do not establish production cryptographic
+attack costs, practical hardware feasibility or security
+thresholds for deployed cryptocurrencies.
+
+### 26.7 Full-width coverage correction
+
+During initial comparison generation, an incorrect Boolean
+interpretation of the full_scalar_width field was detected
+by the full-width coverage consistency check.
+
+The field contains the required integer scalar register
+width rather than a Boolean full-width indicator.
+
+The corrected selection requires both scalar register
+widths to equal the recorded full scalar width.
+
+All 432 derived full-width configuration identifiers
+were verified to match the previous full-width scaling
+dataset exactly.
+
+A dedicated regression test preserves this distinction.
+
+The correction modifies only the new comparison engine.
+All previously established QARW and literature research
+artifacts remain unchanged.
+
+### 26.8 Reproducible artifacts
+
+The comparison generates:
+
+benchmark_outputs/ecc_ecdlp_literature/qarw_comparison/
+
+- methodology_comparison.json
+- methodology_comparison.csv
+- comparison_summary.json
+- qarw_literature_comparison_report.md
+- comparison_manifest.json
+
+The manifest records verified QARW input manifests and
+output digests, literature parent snapshot identifiers,
+the comparison implementation digest and output hashes.
+
+Generate the comparison with:
+
+    python compare_qarw_ecdlp_literature.py
+
+Verify the snapshot without rewriting artifacts:
+
+    python compare_qarw_ecdlp_literature.py --verify-only
+
+### 26.9 Validation
+
+| Validation measurement | Result |
+|---|---:|
+| Dedicated QARW literature comparison tests passed | 17 |
+| Complete literature regression tests passed | 269 |
+| Additional subtests passed | 18 |
+| Verified full-width QARW configuration identifiers | 432 |
+| Generated comparison files | 5 |
+| Files rewritten during repeat generation | 0 |
+| Files rewritten during read-only verification | 0 |
+
+Tests cover full-width selection, resource ranges, malformed
+resource records, source and observation coverage, metric
+semantics, field-domain accounting, deterministic exports,
+manifest integrity and tampered artifact rejection.
+
+All seven source-level comparisons remain contextual-only.
+
+Verified comparison snapshot SHA-256:
+
+8575cdc8a37752a57a391c1ae75805c7f1e8fb3d5eee8bdab02fdc62519db94d
+
+This snapshot completes the logical literature comparison
+phase and provides the methodological input checkpoint for
+the subsequent physical resource and hardware comparison
+phase.
+
+No physical literature comparison artifacts are generated
+as part of this milestone.

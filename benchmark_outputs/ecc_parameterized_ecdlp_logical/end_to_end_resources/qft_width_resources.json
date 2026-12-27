@@ -1,0 +1,1901 @@
+[
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 0,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 1,
+    "gate_counts": {
+      "h": 1
+    },
+    "inverse_qft_clifford_count": 1,
+    "inverse_qft_t_count": 0,
+    "inverse_qft_t_depth": 0,
+    "job_id": "iqft_w1_eps_1e-02",
+    "logical_qubits": 1,
+    "magic_states": 0,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 0,
+    "rotation_count": 0,
+    "rotation_error_bound": 0.0,
+    "rotation_multiplicities": {},
+    "rotation_t_count": 0,
+    "selected_candidates": [],
+    "source_operation_counts": {
+      "h": 1
+    },
+    "status": "complete",
+    "swap_count": 0,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 1
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 0,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 1,
+    "gate_counts": {
+      "h": 1
+    },
+    "inverse_qft_clifford_count": 1,
+    "inverse_qft_t_count": 0,
+    "inverse_qft_t_depth": 0,
+    "job_id": "iqft_w1_eps_1e-03",
+    "logical_qubits": 1,
+    "magic_states": 0,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 0,
+    "rotation_count": 0,
+    "rotation_error_bound": 0.0,
+    "rotation_multiplicities": {},
+    "rotation_t_count": 0,
+    "selected_candidates": [],
+    "source_operation_counts": {
+      "h": 1
+    },
+    "status": "complete",
+    "swap_count": 0,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 1
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 0,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 1,
+    "gate_counts": {
+      "h": 1
+    },
+    "inverse_qft_clifford_count": 1,
+    "inverse_qft_t_count": 0,
+    "inverse_qft_t_depth": 0,
+    "job_id": "iqft_w1_eps_1e-04",
+    "logical_qubits": 1,
+    "magic_states": 0,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 0,
+    "rotation_count": 0,
+    "rotation_error_bound": 0.0,
+    "rotation_multiplicities": {},
+    "rotation_t_count": 0,
+    "selected_candidates": [],
+    "source_operation_counts": {
+      "h": 1
+    },
+    "status": "complete",
+    "swap_count": 0,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 1
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 1,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 7,
+    "gate_counts": {
+      "cx": 5,
+      "h": 2,
+      "t": 1,
+      "tdg": 2
+    },
+    "inverse_qft_clifford_count": 7,
+    "inverse_qft_t_count": 3,
+    "inverse_qft_t_depth": 3,
+    "job_id": "iqft_w2_eps_1e-02",
+    "logical_qubits": 2,
+    "magic_states": 3,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 0,
+    "rotation_count": 3,
+    "rotation_error_bound": 3.3306690738754696e-16,
+    "rotation_multiplicities": {
+      "4": 3
+    },
+    "rotation_t_count": 3,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 1,
+      "h": 2,
+      "swap": 1
+    },
+    "status": "complete",
+    "swap_count": 1,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 2
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 1,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 7,
+    "gate_counts": {
+      "cx": 5,
+      "h": 2,
+      "t": 1,
+      "tdg": 2
+    },
+    "inverse_qft_clifford_count": 7,
+    "inverse_qft_t_count": 3,
+    "inverse_qft_t_depth": 3,
+    "job_id": "iqft_w2_eps_1e-03",
+    "logical_qubits": 2,
+    "magic_states": 3,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 0,
+    "rotation_count": 3,
+    "rotation_error_bound": 3.3306690738754696e-16,
+    "rotation_multiplicities": {
+      "4": 3
+    },
+    "rotation_t_count": 3,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 1,
+      "h": 2,
+      "swap": 1
+    },
+    "status": "complete",
+    "swap_count": 1,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 2
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 1,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 7,
+    "gate_counts": {
+      "cx": 5,
+      "h": 2,
+      "t": 1,
+      "tdg": 2
+    },
+    "inverse_qft_clifford_count": 7,
+    "inverse_qft_t_count": 3,
+    "inverse_qft_t_depth": 3,
+    "job_id": "iqft_w2_eps_1e-04",
+    "logical_qubits": 2,
+    "magic_states": 3,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 0,
+    "rotation_count": 3,
+    "rotation_error_bound": 3.3306690738754696e-16,
+    "rotation_multiplicities": {
+      "4": 3
+    },
+    "rotation_t_count": 3,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 1,
+      "h": 2,
+      "swap": 1
+    },
+    "status": "complete",
+    "swap_count": 1,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 2
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 3,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 12,
+    "gate_counts": {
+      "cx": 9,
+      "h": 1191,
+      "t": 719,
+      "tdg": 721
+    },
+    "inverse_qft_clifford_count": 1200,
+    "inverse_qft_t_count": 1440,
+    "inverse_qft_t_depth": 1438,
+    "job_id": "iqft_w3_eps_1e-02",
+    "logical_qubits": 3,
+    "magic_states": 1440,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 1188,
+    "rotation_count": 9,
+    "rotation_error_bound": 0.007561226853682639,
+    "rotation_multiplicities": {
+      "4": 6,
+      "8": 3
+    },
+    "rotation_t_count": 1440,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 3,
+      "h": 3,
+      "swap": 1
+    },
+    "status": "complete",
+    "swap_count": 1,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 3
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 3,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 12,
+    "gate_counts": {
+      "cx": 9,
+      "h": 6621,
+      "t": 4004,
+      "tdg": 4006
+    },
+    "inverse_qft_clifford_count": 6630,
+    "inverse_qft_t_count": 8010,
+    "inverse_qft_t_depth": 8008,
+    "job_id": "iqft_w3_eps_1e-03",
+    "logical_qubits": 3,
+    "magic_states": 8010,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 6618,
+    "rotation_count": 9,
+    "rotation_error_bound": 0.002379407396721111,
+    "rotation_multiplicities": {
+      "4": 6,
+      "8": 3
+    },
+    "rotation_t_count": 8010,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 3,
+      "h": 3,
+      "swap": 1
+    },
+    "status": "complete",
+    "swap_count": 1,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 3
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 3,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 12,
+    "gate_counts": {
+      "cx": 9,
+      "h": 32163,
+      "t": 19592,
+      "tdg": 19594
+    },
+    "inverse_qft_clifford_count": 32172,
+    "inverse_qft_t_count": 39186,
+    "inverse_qft_t_depth": 39184,
+    "job_id": "iqft_w3_eps_1e-04",
+    "logical_qubits": 3,
+    "magic_states": 39186,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 32160,
+    "rotation_count": 9,
+    "rotation_error_bound": 6.083011230534226e-05,
+    "rotation_multiplicities": {
+      "4": 6,
+      "8": 3
+    },
+    "rotation_t_count": 39186,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 3,
+      "h": 3,
+      "swap": 1
+    },
+    "status": "complete",
+    "swap_count": 1,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 3
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 6,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 22,
+    "gate_counts": {
+      "cx": 18,
+      "h": 3532,
+      "t": 2145,
+      "tdg": 2148
+    },
+    "inverse_qft_clifford_count": 3550,
+    "inverse_qft_t_count": 4293,
+    "inverse_qft_t_depth": 3332,
+    "job_id": "iqft_w4_eps_1e-02",
+    "logical_qubits": 4,
+    "magic_states": 4293,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 3528,
+    "rotation_count": 18,
+    "rotation_error_bound": 0.035987937880425716,
+    "rotation_multiplicities": {
+      "16": 3,
+      "4": 9,
+      "8": 6
+    },
+    "rotation_t_count": 4293,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_3",
+        "denominator": 16,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 6,
+      "h": 4,
+      "swap": 2
+    },
+    "status": "complete",
+    "swap_count": 2,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 4
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 6,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 22,
+    "gate_counts": {
+      "cx": 18,
+      "h": 19996,
+      "t": 12099,
+      "tdg": 12102
+    },
+    "inverse_qft_clifford_count": 20014,
+    "inverse_qft_t_count": 24201,
+    "inverse_qft_t_depth": 18860,
+    "job_id": "iqft_w4_eps_1e-03",
+    "logical_qubits": 4,
+    "magic_states": 24201,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 19992,
+    "rotation_count": 18,
+    "rotation_error_bound": 0.007609086452338281,
+    "rotation_multiplicities": {
+      "16": 3,
+      "4": 9,
+      "8": 6
+    },
+    "rotation_t_count": 24201,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_4",
+        "denominator": 16,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 6,
+      "h": 4,
+      "swap": 2
+    },
+    "status": "complete",
+    "swap_count": 2,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 4
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 6,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 22,
+    "gate_counts": {
+      "cx": 18,
+      "h": 97990,
+      "t": 59808,
+      "tdg": 59811
+    },
+    "inverse_qft_clifford_count": 98008,
+    "inverse_qft_t_count": 119619,
+    "inverse_qft_t_depth": 93494,
+    "job_id": "iqft_w4_eps_1e-04",
+    "logical_qubits": 4,
+    "magic_states": 119619,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 97986,
+    "rotation_count": 18,
+    "rotation_error_bound": 0.00020026492557624772,
+    "rotation_multiplicities": {
+      "16": 3,
+      "4": 9,
+      "8": 6
+    },
+    "rotation_t_count": 119619,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_5",
+        "denominator": 16,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 6,
+      "h": 4,
+      "swap": 2
+    },
+    "status": "complete",
+    "swap_count": 2,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 4
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 10,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 31,
+    "gate_counts": {
+      "cx": 26,
+      "h": 7265,
+      "t": 4405,
+      "tdg": 4409
+    },
+    "inverse_qft_clifford_count": 7291,
+    "inverse_qft_t_count": 8814,
+    "inverse_qft_t_depth": 5472,
+    "job_id": "iqft_w5_eps_1e-02",
+    "logical_qubits": 5,
+    "magic_states": 8814,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 7260,
+    "rotation_count": 30,
+    "rotation_error_bound": 0.07081110591265784,
+    "rotation_multiplicities": {
+      "16": 6,
+      "32": 3,
+      "4": 12,
+      "8": 9
+    },
+    "rotation_t_count": 8814,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_3",
+        "denominator": 16,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_3",
+        "denominator": 32,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 10,
+      "h": 5,
+      "swap": 2
+    },
+    "status": "complete",
+    "swap_count": 2,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 5
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 10,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 31,
+    "gate_counts": {
+      "cx": 26,
+      "h": 39839,
+      "t": 24214,
+      "tdg": 24218
+    },
+    "inverse_qft_clifford_count": 39865,
+    "inverse_qft_t_count": 48432,
+    "inverse_qft_t_depth": 29712,
+    "job_id": "iqft_w5_eps_1e-03",
+    "logical_qubits": 5,
+    "magic_states": 48432,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 39834,
+    "rotation_count": 30,
+    "rotation_error_bound": 0.014213144779331456,
+    "rotation_multiplicities": {
+      "16": 6,
+      "32": 3,
+      "4": 12,
+      "8": 9
+    },
+    "rotation_t_count": 48432,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_4",
+        "denominator": 16,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_4",
+        "denominator": 32,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 10,
+      "h": 5,
+      "swap": 2
+    },
+    "status": "complete",
+    "swap_count": 2,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 5
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 10,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 31,
+    "gate_counts": {
+      "cx": 26,
+      "h": 195695,
+      "t": 119638,
+      "tdg": 119642
+    },
+    "inverse_qft_clifford_count": 195721,
+    "inverse_qft_t_count": 239280,
+    "inverse_qft_t_depth": 147804,
+    "job_id": "iqft_w5_eps_1e-04",
+    "logical_qubits": 5,
+    "magic_states": 239280,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 195690,
+    "rotation_count": 30,
+    "rotation_error_bound": 0.00036183439185335695,
+    "rotation_multiplicities": {
+      "16": 6,
+      "32": 3,
+      "4": 12,
+      "8": 9
+    },
+    "rotation_t_count": 239280,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_5",
+        "denominator": 16,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_5",
+        "denominator": 32,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 10,
+      "h": 5,
+      "swap": 2
+    },
+    "status": "complete",
+    "swap_count": 2,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 5
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 15,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 45,
+    "gate_counts": {
+      "cx": 39,
+      "h": 12072,
+      "t": 7337,
+      "tdg": 7342
+    },
+    "inverse_qft_clifford_count": 12111,
+    "inverse_qft_t_count": 14679,
+    "inverse_qft_t_depth": 7612,
+    "job_id": "iqft_w6_eps_1e-02",
+    "logical_qubits": 6,
+    "magic_states": 14679,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 12066,
+    "rotation_count": 45,
+    "rotation_error_bound": 0.1265062701715334,
+    "rotation_multiplicities": {
+      "16": 9,
+      "32": 6,
+      "4": 15,
+      "64": 3,
+      "8": 12
+    },
+    "rotation_t_count": 14679,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_3",
+        "denominator": 16,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_3",
+        "denominator": 32,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_3",
+        "denominator": 64,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 15,
+      "h": 6,
+      "swap": 3
+    },
+    "status": "complete",
+    "swap_count": 3,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 6
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 15,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 45,
+    "gate_counts": {
+      "cx": 39,
+      "h": 65796,
+      "t": 40043,
+      "tdg": 40048
+    },
+    "inverse_qft_clifford_count": 65835,
+    "inverse_qft_t_count": 80091,
+    "inverse_qft_t_depth": 40564,
+    "job_id": "iqft_w6_eps_1e-03",
+    "logical_qubits": 6,
+    "magic_states": 80091,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 65790,
+    "rotation_count": 45,
+    "rotation_error_bound": 0.022807581565807793,
+    "rotation_multiplicities": {
+      "16": 9,
+      "32": 6,
+      "4": 15,
+      "64": 3,
+      "8": 12
+    },
+    "rotation_t_count": 80091,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_4",
+        "denominator": 16,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_4",
+        "denominator": 32,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_4",
+        "denominator": 64,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 15,
+      "h": 6,
+      "swap": 3
+    },
+    "status": "complete",
+    "swap_count": 3,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 6
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 15,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 45,
+    "gate_counts": {
+      "cx": 39,
+      "h": 326082,
+      "t": 199730,
+      "tdg": 199735
+    },
+    "inverse_qft_clifford_count": 326121,
+    "inverse_qft_t_count": 399465,
+    "inverse_qft_t_depth": 202114,
+    "job_id": "iqft_w6_eps_1e-04",
+    "logical_qubits": 6,
+    "magic_states": 399465,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 326076,
+    "rotation_count": 45,
+    "rotation_error_bound": 0.0005679515276237725,
+    "rotation_multiplicities": {
+      "16": 9,
+      "32": 6,
+      "4": 15,
+      "64": 3,
+      "8": 12
+    },
+    "rotation_t_count": 399465,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_5",
+        "denominator": 16,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_5",
+        "denominator": 32,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_5",
+        "denominator": 64,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 15,
+      "h": 6,
+      "swap": 3
+    },
+    "status": "complete",
+    "swap_count": 3,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 6
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 21,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 58,
+    "gate_counts": {
+      "cx": 51,
+      "h": 18151,
+      "t": 11046,
+      "tdg": 11052
+    },
+    "inverse_qft_clifford_count": 18202,
+    "inverse_qft_t_count": 22098,
+    "inverse_qft_t_depth": 9752,
+    "job_id": "iqft_w7_eps_1e-02",
+    "logical_qubits": 7,
+    "magic_states": 22098,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 18144,
+    "rotation_count": 63,
+    "rotation_error_bound": 0.18993430976553427,
+    "rotation_multiplicities": {
+      "128": 3,
+      "16": 12,
+      "32": 9,
+      "4": 18,
+      "64": 6,
+      "8": 15
+    },
+    "rotation_t_count": 22098,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_3",
+        "denominator": 16,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_3",
+        "denominator": 32,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_3",
+        "denominator": 64,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_3",
+        "denominator": 128,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 21,
+      "h": 7,
+      "swap": 3
+    },
+    "status": "complete",
+    "swap_count": 3,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 7
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 21,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 58,
+    "gate_counts": {
+      "cx": 51,
+      "h": 98053,
+      "t": 59790,
+      "tdg": 59796
+    },
+    "inverse_qft_clifford_count": 98104,
+    "inverse_qft_t_count": 119586,
+    "inverse_qft_t_depth": 51416,
+    "job_id": "iqft_w7_eps_1e-03",
+    "logical_qubits": 7,
+    "magic_states": 119586,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 98046,
+    "rotation_count": 63,
+    "rotation_error_bound": 0.03261028909564938,
+    "rotation_multiplicities": {
+      "128": 3,
+      "16": 12,
+      "32": 9,
+      "4": 18,
+      "64": 6,
+      "8": 15
+    },
+    "rotation_t_count": 119586,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_4",
+        "denominator": 16,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_4",
+        "denominator": 32,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_4",
+        "denominator": 64,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_4",
+        "denominator": 128,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 21,
+      "h": 7,
+      "swap": 3
+    },
+    "status": "complete",
+    "swap_count": 3,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 7
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 21,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 58,
+    "gate_counts": {
+      "cx": 51,
+      "h": 488815,
+      "t": 299712,
+      "tdg": 299718
+    },
+    "inverse_qft_clifford_count": 488866,
+    "inverse_qft_t_count": 599430,
+    "inverse_qft_t_depth": 256424,
+    "job_id": "iqft_w7_eps_1e-04",
+    "logical_qubits": 7,
+    "magic_states": 599430,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 488808,
+    "rotation_count": 63,
+    "rotation_error_bound": 0.000794317168300365,
+    "rotation_multiplicities": {
+      "128": 3,
+      "16": 12,
+      "32": 9,
+      "4": 18,
+      "64": 6,
+      "8": 15
+    },
+    "rotation_t_count": 599430,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_5",
+        "denominator": 16,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_5",
+        "denominator": 32,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_5",
+        "denominator": 64,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_5",
+        "denominator": 128,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 21,
+      "h": 7,
+      "swap": 3
+    },
+    "status": "complete",
+    "swap_count": 3,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 7
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 28,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 76,
+    "gate_counts": {
+      "cx": 68,
+      "h": 24230,
+      "t": 14755,
+      "tdg": 14762
+    },
+    "inverse_qft_clifford_count": 24298,
+    "inverse_qft_t_count": 29517,
+    "inverse_qft_t_depth": 11892,
+    "job_id": "iqft_w8_eps_1e-02",
+    "logical_qubits": 8,
+    "magic_states": 29517,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 24222,
+    "rotation_count": 84,
+    "rotation_error_bound": 0.27177008993733104,
+    "rotation_multiplicities": {
+      "128": 6,
+      "16": 15,
+      "256": 3,
+      "32": 12,
+      "4": 21,
+      "64": 9,
+      "8": 18
+    },
+    "rotation_t_count": 29517,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_3",
+        "denominator": 16,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_3",
+        "denominator": 32,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_3",
+        "denominator": 64,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_3",
+        "denominator": 128,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d256_identity_approximation_none",
+        "denominator": 256,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 28,
+      "h": 8,
+      "swap": 4
+    },
+    "status": "complete",
+    "swap_count": 4,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 8
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 28,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 76,
+    "gate_counts": {
+      "cx": 68,
+      "h": 137222,
+      "t": 83782,
+      "tdg": 83789
+    },
+    "inverse_qft_clifford_count": 137290,
+    "inverse_qft_t_count": 167571,
+    "inverse_qft_t_depth": 62268,
+    "job_id": "iqft_w8_eps_1e-03",
+    "logical_qubits": 8,
+    "magic_states": 167571,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 137214,
+    "rotation_count": 84,
+    "rotation_error_bound": 0.04277971386685885,
+    "rotation_multiplicities": {
+      "128": 6,
+      "16": 15,
+      "256": 3,
+      "32": 12,
+      "4": 21,
+      "64": 9,
+      "8": 18
+    },
+    "rotation_t_count": 167571,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_4",
+        "denominator": 16,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_4",
+        "denominator": 32,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_4",
+        "denominator": 64,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_4",
+        "denominator": 128,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d256_solovay_kitaev_4",
+        "denominator": 256,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 28,
+      "h": 8,
+      "swap": 4
+    },
+    "status": "complete",
+    "swap_count": 4,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 8
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 28,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 76,
+    "gate_counts": {
+      "cx": 68,
+      "h": 684380,
+      "t": 419710,
+      "tdg": 419717
+    },
+    "inverse_qft_clifford_count": 684448,
+    "inverse_qft_t_count": 839427,
+    "inverse_qft_t_depth": 310734,
+    "job_id": "iqft_w8_eps_1e-04",
+    "logical_qubits": 8,
+    "magic_states": 839427,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 684372,
+    "rotation_count": 84,
+    "rotation_error_bound": 0.0010424231399891286,
+    "rotation_multiplicities": {
+      "128": 6,
+      "16": 15,
+      "256": 3,
+      "32": 12,
+      "4": 21,
+      "64": 9,
+      "8": 18
+    },
+    "rotation_t_count": 839427,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_5",
+        "denominator": 16,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_5",
+        "denominator": 32,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_5",
+        "denominator": 64,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_5",
+        "denominator": 128,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d256_solovay_kitaev_5",
+        "denominator": 256,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 28,
+      "h": 8,
+      "swap": 4
+    },
+    "status": "complete",
+    "swap_count": 4,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 8
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 36,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 93,
+    "gate_counts": {
+      "cx": 84,
+      "h": 30309,
+      "t": 18464,
+      "tdg": 18472
+    },
+    "inverse_qft_clifford_count": 30393,
+    "inverse_qft_t_count": 36936,
+    "inverse_qft_t_depth": 14032,
+    "job_id": "iqft_w9_eps_1e-02",
+    "logical_qubits": 9,
+    "magic_states": 36936,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 30300,
+    "rotation_count": 108,
+    "rotation_error_bound": 0.3628097512268364,
+    "rotation_multiplicities": {
+      "128": 9,
+      "16": 18,
+      "256": 6,
+      "32": 15,
+      "4": 24,
+      "512": 3,
+      "64": 12,
+      "8": 21
+    },
+    "rotation_t_count": 36936,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 24
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_3",
+        "denominator": 16,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_3",
+        "denominator": 32,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_3",
+        "denominator": 64,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_3",
+        "denominator": 128,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d256_identity_approximation_none",
+        "denominator": 256,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d512_identity_approximation_none",
+        "denominator": 512,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 36,
+      "h": 9,
+      "swap": 4
+    },
+    "status": "complete",
+    "swap_count": 4,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 9
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 36,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 93,
+    "gate_counts": {
+      "cx": 84,
+      "h": 182907,
+      "t": 111866,
+      "tdg": 111874
+    },
+    "inverse_qft_clifford_count": 182991,
+    "inverse_qft_t_count": 223740,
+    "inverse_qft_t_depth": 73120,
+    "job_id": "iqft_w9_eps_1e-03",
+    "logical_qubits": 9,
+    "magic_states": 223740,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 182898,
+    "rotation_count": 108,
+    "rotation_error_bound": 0.05485082485460271,
+    "rotation_multiplicities": {
+      "128": 9,
+      "16": 18,
+      "256": 6,
+      "32": 15,
+      "4": 24,
+      "512": 3,
+      "64": 12,
+      "8": 21
+    },
+    "rotation_t_count": 223740,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 24
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_4",
+        "denominator": 16,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_4",
+        "denominator": 32,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_4",
+        "denominator": 64,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_4",
+        "denominator": 128,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d256_solovay_kitaev_4",
+        "denominator": 256,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d512_solovay_kitaev_4",
+        "denominator": 512,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 36,
+      "h": 9,
+      "swap": 4
+    },
+    "status": "complete",
+    "swap_count": 4,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 9
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 36,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 93,
+    "gate_counts": {
+      "cx": 84,
+      "h": 912513,
+      "t": 559982,
+      "tdg": 559990
+    },
+    "inverse_qft_clifford_count": 912597,
+    "inverse_qft_t_count": 1119972,
+    "inverse_qft_t_depth": 365044,
+    "job_id": "iqft_w9_eps_1e-04",
+    "logical_qubits": 9,
+    "magic_states": 1119972,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 912504,
+    "rotation_count": 108,
+    "rotation_error_bound": 0.0013300053815691166,
+    "rotation_multiplicities": {
+      "128": 9,
+      "16": 18,
+      "256": 6,
+      "32": 15,
+      "4": 24,
+      "512": 3,
+      "64": 12,
+      "8": 21
+    },
+    "rotation_t_count": 1119972,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 24
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_5",
+        "denominator": 16,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_5",
+        "denominator": 32,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_5",
+        "denominator": 64,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_5",
+        "denominator": 128,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d256_solovay_kitaev_5",
+        "denominator": 256,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d512_solovay_kitaev_5",
+        "denominator": 512,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 36,
+      "h": 9,
+      "swap": 4
+    },
+    "status": "complete",
+    "swap_count": 4,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 9
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 45,
+    "epsilon_per_rotation": 0.01,
+    "fixed_clifford_count": 115,
+    "gate_counts": {
+      "cx": 105,
+      "h": 36388,
+      "t": 22173,
+      "tdg": 22182
+    },
+    "inverse_qft_clifford_count": 36493,
+    "inverse_qft_t_count": 44355,
+    "inverse_qft_t_depth": 16172,
+    "job_id": "iqft_w10_eps_1e-02",
+    "logical_qubits": 10,
+    "magic_states": 44355,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 36378,
+    "rotation_count": 135,
+    "rotation_error_bound": 0.4584513544287979,
+    "rotation_multiplicities": {
+      "1024": 3,
+      "128": 12,
+      "16": 21,
+      "256": 9,
+      "32": 18,
+      "4": 27,
+      "512": 6,
+      "64": 15,
+      "8": 24
+    },
+    "rotation_t_count": 44355,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 27
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_3",
+        "denominator": 8,
+        "multiplicity": 24
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_3",
+        "denominator": 16,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_3",
+        "denominator": 32,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_3",
+        "denominator": 64,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_3",
+        "denominator": 128,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d256_identity_approximation_none",
+        "denominator": 256,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d512_identity_approximation_none",
+        "denominator": 512,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d1024_identity_approximation_none",
+        "denominator": 1024,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 45,
+      "h": 10,
+      "swap": 5
+    },
+    "status": "complete",
+    "swap_count": 5,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 10
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 45,
+    "epsilon_per_rotation": 0.001,
+    "fixed_clifford_count": 115,
+    "gate_counts": {
+      "cx": 105,
+      "h": 234472,
+      "t": 143568,
+      "tdg": 143577
+    },
+    "inverse_qft_clifford_count": 234577,
+    "inverse_qft_t_count": 287145,
+    "inverse_qft_t_depth": 83972,
+    "job_id": "iqft_w10_eps_1e-03",
+    "logical_qubits": 10,
+    "magic_states": 287145,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 234462,
+    "rotation_count": 135,
+    "rotation_error_bound": 0.06790480206530483,
+    "rotation_multiplicities": {
+      "1024": 3,
+      "128": 12,
+      "16": 21,
+      "256": 9,
+      "32": 18,
+      "4": 27,
+      "512": 6,
+      "64": 15,
+      "8": 24
+    },
+    "rotation_t_count": 287145,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 27
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_4",
+        "denominator": 8,
+        "multiplicity": 24
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_4",
+        "denominator": 16,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_4",
+        "denominator": 32,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_4",
+        "denominator": 64,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_4",
+        "denominator": 128,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d256_solovay_kitaev_4",
+        "denominator": 256,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d512_solovay_kitaev_4",
+        "denominator": 512,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d1024_solovay_kitaev_4",
+        "denominator": 1024,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 45,
+      "h": 10,
+      "swap": 5
+    },
+    "status": "complete",
+    "swap_count": 5,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 10
+  },
+  {
+    "additional_qubits": 0,
+    "controlled_phase_count": 45,
+    "epsilon_per_rotation": 0.0001,
+    "fixed_clifford_count": 115,
+    "gate_counts": {
+      "cx": 105,
+      "h": 1170808,
+      "t": 718752,
+      "tdg": 718761
+    },
+    "inverse_qft_clifford_count": 1170913,
+    "inverse_qft_t_count": 1437513,
+    "inverse_qft_t_depth": 419354,
+    "job_id": "iqft_w10_eps_1e-04",
+    "logical_qubits": 10,
+    "magic_states": 1437513,
+    "missing_denominators": [],
+    "resource_scope": "hierarchical_unsimplified_synthesized_inverse_qft",
+    "rotation_clifford_count": 1170798,
+    "rotation_count": 135,
+    "rotation_error_bound": 0.0016616028589611154,
+    "rotation_multiplicities": {
+      "1024": 3,
+      "128": 12,
+      "16": 21,
+      "256": 9,
+      "32": 18,
+      "4": 27,
+      "512": 6,
+      "64": 15,
+      "8": 24
+    },
+    "rotation_t_count": 1437513,
+    "selected_candidates": [
+      {
+        "candidate_id": "d4_exact_t_gate_none",
+        "denominator": 4,
+        "multiplicity": 27
+      },
+      {
+        "candidate_id": "d8_solovay_kitaev_5",
+        "denominator": 8,
+        "multiplicity": 24
+      },
+      {
+        "candidate_id": "d16_solovay_kitaev_5",
+        "denominator": 16,
+        "multiplicity": 21
+      },
+      {
+        "candidate_id": "d32_solovay_kitaev_5",
+        "denominator": 32,
+        "multiplicity": 18
+      },
+      {
+        "candidate_id": "d64_solovay_kitaev_5",
+        "denominator": 64,
+        "multiplicity": 15
+      },
+      {
+        "candidate_id": "d128_solovay_kitaev_5",
+        "denominator": 128,
+        "multiplicity": 12
+      },
+      {
+        "candidate_id": "d256_solovay_kitaev_5",
+        "denominator": 256,
+        "multiplicity": 9
+      },
+      {
+        "candidate_id": "d512_solovay_kitaev_5",
+        "denominator": 512,
+        "multiplicity": 6
+      },
+      {
+        "candidate_id": "d1024_solovay_kitaev_5",
+        "denominator": 1024,
+        "multiplicity": 3
+      }
+    ],
+    "source_operation_counts": {
+      "cp": 45,
+      "h": 10,
+      "swap": 5
+    },
+    "status": "complete",
+    "swap_count": 5,
+    "t_depth_method": "ordered_clifford_t_dependency_accounting",
+    "width": 10
+  }
+]

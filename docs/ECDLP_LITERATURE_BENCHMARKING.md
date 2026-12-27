@@ -1,0 +1,465 @@
+# ECDLP Literature Benchmarking and Resource Comparison
+
+## 1. Purpose
+
+Milestone 8.7.4 extends the QARW cryptographic resource
+profiler with a structured methodology for incorporating
+published quantum resource estimates.
+
+The objectives are to:
+
+- Establish a scientifically traceable literature dataset.
+- Compare resource estimation methodologies.
+- Distinguish logical and physical resource requirements.
+- Identify differences in computational and hardware assumptions.
+- Contextualize QARW's independently generated benchmark results.
+- Prevent unsupported comparisons and extrapolations.
+
+Published estimates remain distinct from QARW-generated
+measurements, compositional estimates and conditional
+physical projections.
+
+## 2. Source selection methodology
+
+Literature is selected according to its relevance to:
+
+- Reversible elliptic curve arithmetic.
+- Quantum elliptic curve discrete logarithm algorithms.
+- Logical quantum resource estimation.
+- Fault-tolerant quantum resource estimation.
+- Hardware architecture and error correction assumptions.
+- Resource trade-offs and recovery requirements.
+
+Preference is given to identifiable primary scientific
+sources with explicit resource estimation methodologies.
+
+Peer-reviewed publications and preprints must be
+distinguished.
+
+The literature review is targeted rather than systematic
+or exhaustive. Inclusion does not constitute independent
+verification of every scientific claim made by a source.
+
+Metadata review date: 2026-12-27.
+
+## 3. Initial registered literature
+
+### 3.1 Roetteler et al. (2017)
+
+Quantum Resource Estimates for Computing Elliptic
+Curve Discrete Logarithms.
+
+Publication: ASIACRYPT 2017.
+
+Publication DOI:
+https://doi.org/10.1007/978-3-319-70697-9_9
+
+Registered version:
+https://arxiv.org/abs/1706.06752v3
+
+Relevance:
+
+- Reversible arithmetic.
+- Prime-field elliptic curve operations.
+- Logical qubit and Toffoli resource estimation.
+- Historical reference methodology.
+
+### 3.2 Haner et al. (2020)
+
+Improved Quantum Circuits for Elliptic Curve
+Discrete Logarithms.
+
+Publication: PQCrypto 2020.
+
+Publication DOI:
+https://doi.org/10.1007/978-3-030-44223-1_23
+
+Registered version:
+https://arxiv.org/abs/2001.09580v1
+
+Relevance:
+
+- Optimized reversible modular arithmetic.
+- Improved elliptic curve circuit constructions.
+- Logical qubit, gate count and depth trade-offs.
+- Resource estimation methodology.
+
+### 3.3 Webber et al. (2022)
+
+The Impact of Hardware Specifications on Reaching
+Quantum Advantage in the Fault Tolerant Regime.
+
+Publication: AVS Quantum Science.
+
+Publication DOI:
+https://doi.org/10.1116/5.0073075
+
+Registered version:
+https://arxiv.org/abs/2108.12371v3
+
+Relevance:
+
+- Conditional physical resource estimation.
+- Hardware error assumptions.
+- Quantum error correction and cycle times.
+- Space-time trade-offs and factory architectures.
+
+## 4. Extended literature coverage
+
+The following sources were identified during the
+coverage review and are candidates for subsequent
+metadata registration and quantitative assessment.
+
+They do not yet constitute validated resource observations.
+
+| Candidate | Source | Proposed role |
+| --- | --- | --- |
+| Litinski (2023) | https://arxiv.org/abs/2306.08585v1 | Active-volume architectures and amortized resource costs |
+| Garn and Kan (2025) | https://arxiv.org/abs/2503.02984v2 | Separate binary-field comparison category |
+| Babbush et al. (2026) | https://arxiv.org/abs/2603.28846v2 | Updated logical and physical resource estimates |
+| Chevignard et al. (2026) | https://doi.org/10.1007/978-3-032-25291-3_13 | Logical resource trade-offs and repeated executions |
+| Schrottenloher (2026) | https://arxiv.org/abs/2606.02235v1 | Updated prime-field logical estimates |
+| Luo et al. (2026) | https://arxiv.org/abs/2607.13816v3 | Space-efficient arithmetic and logical resource estimation |
+| Haner et al. (2026) | https://arxiv.org/abs/2609.05625 | Trapped-ion resource estimation; version verification pending |
+
+The Chevignard et al. EUROCRYPT publication is also
+indexed at:
+
+https://dblp.org/rec/conf/eurocrypt/ChevignardFS26.html
+
+The DOI associated with the Garn and Kan publication is:
+
+https://doi.org/10.1109/TQE.2025.3586541
+
+The July 2026 paper by Luo et al. explicitly identifies
+arXiv:2604.02311 as its superseded earlier preprint.
+The earlier and later papers must not be treated as
+independent contemporary estimates.
+
+The trapped-ion candidate was identified through
+abstract-level search evidence, but its exact source
+version could not be independently accessed during
+this coverage review.
+
+The initial source registry remains unchanged until
+the schema can correctly represent publication status,
+non-arXiv sources, and source version provenance.
+
+## 5. Source registry and integrity
+
+The initial machine-readable registry is stored at:
+
+    research_inputs/ecdlp_literature/sources.json
+
+The registry implementation is:
+
+    ecc_ecdlp_literature_registry.py
+
+Its validation tests are:
+
+    tests/test_ecc_ecdlp_literature_registry.py
+
+The initial registry enforces structured metadata,
+unique source identifiers, DOI consistency where
+applicable to its existing records, version-pinned
+arXiv identifiers, and explicit quantitative review status.
+
+Registry validation establishes structural consistency.
+It does not independently establish the factual
+correctness of a publication or its resource estimates.
+
+Quantitative observations will require explicit
+source-level evidence beyond metadata validation.
+
+## 6. Resource metric catalog
+
+The metric catalog and comparison engine are implemented in:
+
+    ecc_ecdlp_literature_metrics.py
+
+The initial catalog contains nine logical metrics:
+
+- Logical qubits.
+- T-count.
+- Toffoli count.
+- CCZ count.
+- CNOT count.
+- Clifford gate count.
+- T-depth.
+- Toffoli depth.
+- Circuit depth.
+
+The catalog additionally contains three physical metrics:
+
+- Total physical qubits.
+- Runtime in seconds.
+- Physical qubit-seconds.
+
+Logical and physical resource levels are not
+interchangeable.
+
+Gate counts and gate depths are not interchangeable.
+
+A Toffoli count is not automatically equivalent to
+a T-count. Different decomposition conventions and
+ancilla requirements must be considered separately.
+
+## 7. Resource value semantics
+
+Published quantities must retain their original
+scientific interpretation.
+
+The initial supported value categories are:
+
+- Exact value.
+- Estimate.
+- Upper bound.
+- Lower bound.
+- Estimated upper bound.
+- Estimated lower bound.
+- Interval.
+
+An estimated bound must not be reported as a
+measured exact value.
+
+An analytical asymptotic expression must not be
+treated as a finite-size numerical result without
+an explicit and documented evaluation methodology.
+
+Unknown information must remain unknown rather
+than being replaced with an assumed value.
+
+## 8. Resource scope
+
+Resource observations must distinguish:
+
+- Individual arithmetic or algorithmic components.
+- Complete single executions.
+- Expected cumulative recovery costs.
+- Recovery costs at a specified target confidence.
+
+Published repeated-run, amortized and throughput
+metrics require additional explicit scope definitions
+before being admitted to the quantitative dataset.
+
+Examples include:
+
+- Reusing resources across multiple problem instances.
+- Parallel evaluation of multiple independent instances.
+- Average cost per recovered result.
+- Fixed execution budgets.
+- Steady-state throughput versus single-instance latency.
+
+These quantities must not be relabeled as ordinary
+single-execution resource costs.
+
+## 9. Comparison context
+
+Direct-comparison eligibility requires explicit,
+compatible information about the following:
+
+- Metric identifier.
+- Metric definition and accounting convention.
+- Value semantics.
+- Resource scope.
+- Computational workload.
+- Field type.
+- Field bit width.
+- Curve or explicitly defined curve family.
+- Execution contract.
+
+Additional requirements apply where relevant:
+
+- Gate basis for gate counts and circuit depth.
+- Component identity for component-level observations.
+- Physical assumptions for physical resource estimates.
+- Recovery model for cumulative recovery estimates.
+- Target confidence for confidence-qualified recovery.
+
+Source identifiers and implementation architectures
+may differ when the comparison methodology establishes
+that the compared metrics and workload are compatible.
+
+A shared identifier must represent reviewed semantic
+equivalence, not merely a shared label.
+
+## 10. Comparison decisions
+
+The comparison engine returns one of three statuses.
+
+### Comparable
+
+The metric definitions and required context fields
+are present and match.
+
+This establishes eligibility for direct comparison,
+subject to source evidence and normalization validation.
+
+It does not independently establish the scientific
+correctness of the observations.
+
+### Contextual only
+
+The metric identifiers match, but relevant assumptions
+are missing or differ.
+
+Such observations may be discussed together with
+explicit qualifications.
+
+Unqualified performance ratios, superiority claims
+and direct rankings are not permitted.
+
+### Incompatible
+
+The observations describe different resource metrics.
+
+They must remain separate unless a scientifically
+justified derived metric is explicitly introduced.
+
+No implicit resource conversion is permitted.
+
+## 11. Physical resource comparison
+
+Physical observations must document the assumptions
+relevant to the underlying estimation model, including
+where applicable:
+
+- Quantum error correction code.
+- Code distance selection.
+- Physical gate and measurement error assumptions.
+- Error correction cycle duration.
+- Classical reaction time.
+- Connectivity and communication constraints.
+- Magic-state production and injection.
+- Logical failure budget.
+- Scheduling and parallelism.
+- Physical qubit accounting.
+- Runtime accounting.
+- Recovery assumptions.
+
+Different physical models may be relevant for a
+contextual hardware comparison without being equivalent.
+
+A conditional physical estimate is not evidence that
+the corresponding hardware currently exists or that
+the computation has been executed.
+
+## 12. Recovery probability and confidence
+
+The quantitative ingestion methodology must preserve
+the distinction between:
+
+- Logical algorithm success probability.
+- Physical execution success probability.
+- Cumulative recovery probability.
+- Statistical confidence in an estimated probability.
+- A specified target recovery confidence.
+
+Statistical confidence and recovery probability
+must not be treated as interchangeable.
+
+Assumptions about independent executions or
+conditional failure probabilities must be recorded
+before cumulative resource estimates are derived.
+
+## 13. Quantitative source evidence
+
+Every accepted quantitative observation should
+preserve, at minimum:
+
+- Unique observation identifier.
+- Registered source identifier.
+- Exact reviewed source version.
+- Section, table, equation or figure reference.
+- Original reported value.
+- Original reported unit.
+- Normalized value and unit, where justified.
+- Value semantics.
+- Resource scope.
+- Relevant workload and hardware assumptions.
+- Evidence and review status.
+
+Any derived quantity must remain distinguishable
+from a directly reported quantity.
+
+Unit normalization must be explicit, deterministic,
+and reversible where applicable.
+
+Metric conversion between different gate types
+requires an independently justified underlying
+resource model and is not part of ordinary unit
+normalization.
+
+## 14. Relationship to QARW-generated results
+
+QARW's existing parameterized ECDLP benchmarks
+cover experimentally tractable prime-field examples
+with field widths from three to nine bits.
+
+The project includes:
+
+- Source-level arithmetic and circuit measurements.
+- Verified compositional resource estimates.
+- Logical resource estimates.
+- Recovery probability analysis.
+- Conditional fault-tolerant physical projections.
+- Hardware sensitivity and factory trade-off analysis.
+
+Published cryptographic-scale observations are an
+independent evidence category.
+
+They must not be represented as QARW-generated
+256-bit circuit measurements.
+
+Likewise, toy-scale results must not be extrapolated
+to production cryptographic parameters without
+a separately validated scaling methodology.
+
+The purpose of the literature comparison is to
+contextualize the existing research and compare
+methodologies, assumptions, and resource trade-offs.
+
+## 15. Validation checkpoint
+
+The combined initial literature infrastructure
+was validated on 2026-12-27.
+
+Results:
+
+| Validation item | Result |
+| --- | ---: |
+| Registered sources | 3 |
+| Registered logical sources | 2 |
+| Registered physical sources | 1 |
+| Quantitative source reviews pending | 3 |
+| Registered metrics | 12 |
+| Logical metrics | 9 |
+| Physical metrics | 3 |
+| Regression tests passed | 36 |
+| Subtests passed | 9 |
+| Failed tests | 0 |
+
+Recorded source registry SHA-256:
+
+82a5db3c87302500f2b9db2384381d988ac6faba43df66b99a7810591f76ecb4
+
+No existing QARW circuit implementation, resource
+estimator or historical benchmark output was changed
+by this initial literature infrastructure.
+
+## 16. Remaining implementation plan
+
+The subsequent stages will address:
+
+1. Extended publication and source-version support.
+2. Structured quantitative observation ingestion.
+3. Source evidence and normalization validation.
+4. Logical resource methodology comparisons.
+5. Conditional physical resource comparisons.
+6. Comparative scientific reports and visualizations.
+7. Verified, idempotent MLflow integration.
+8. Final regression and scientific consistency checks.
+
+The literature dataset must preserve the methodological
+distinction between independently generated QARW
+results and externally published scientific estimates.

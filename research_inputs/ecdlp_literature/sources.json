@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "registry_kind": "published_literature_metadata",
+  "metadata_reviewed_on": "2026-12-27",
+  "sources": [
+    {
+      "source_id": "roetteler_2017",
+      "title": "Quantum Resource Estimates for Computing Elliptic Curve Discrete Logarithms",
+      "authors": [
+        "Martin Roetteler",
+        "Michael Naehrig",
+        "Krysta M. Svore",
+        "Kristin Lauter"
+      ],
+      "publication_year": 2017,
+      "publication_venue": "ASIACRYPT 2017",
+      "publication_doi": "10.1007/978-3-319-70697-9_9",
+      "arxiv_version": "1706.06752v3",
+      "arxiv_revision_date": "2017-10-31",
+      "source_url": "https://arxiv.org/abs/1706.06752v3",
+      "resource_levels": [
+        "logical"
+      ],
+      "study_scope": "Prime-field ECDLP circuit resource estimation and reversible arithmetic",
+      "quantitative_review_status": "pending"
+    },
+    {
+      "source_id": "haner_2020",
+      "title": "Improved Quantum Circuits for Elliptic Curve Discrete Logarithms",
+      "authors": [
+        "Thomas Häner",
+        "Samuel Jaques",
+        "Michael Naehrig",
+        "Martin Roetteler",
+        "Mathias Soeken"
+      ],
+      "publication_year": 2020,
+      "publication_venue": "PQCrypto 2020",
+      "publication_doi": "10.1007/978-3-030-44223-1_23",
+      "arxiv_version": "2001.09580v1",
+      "arxiv_revision_date": "2020-01-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1",
+      "resource_levels": [
+        "logical"
+      ],
+      "study_scope": "Elliptic curve circuit optimization and logical resource trade-offs",
+      "quantitative_review_status": "pending"
+    },
+    {
+      "source_id": "webber_2022",
+      "title": "The Impact of Hardware Specifications on Reaching Quantum Advantage in the Fault Tolerant Regime",
+      "authors": [
+        "Mark Webber",
+        "Vincent Elfving",
+        "Sebastian Weidt",
+        "Winfried K. Hensinger"
+      ],
+      "publication_year": 2022,
+      "publication_venue": "AVS Quantum Science",
+      "publication_doi": "10.1116/5.0073075",
+      "arxiv_version": "2108.12371v3",
+      "arxiv_revision_date": "2021-11-11",
+      "source_url": "https://arxiv.org/abs/2108.12371v3",
+      "resource_levels": [
+        "physical"
+      ],
+      "study_scope": "Conditional fault-tolerant hardware resource estimation for ECDLP and other workloads",
+      "quantitative_review_status": "pending"
+    }
+  ]
+}

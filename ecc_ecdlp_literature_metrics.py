@@ -51,6 +51,10 @@ METRIC_DEFINITIONS = MappingProxyType({
         "physical", "seconds",
         "Execution time under the stated physical resource model.",
     ),
+    "result_throughput": MetricDefinition(
+        "physical", "results_per_second",
+        "Rate of producing results under the stated execution model.",
+    ),
     "physical_qubit_seconds": MetricDefinition(
         "physical", "qubit_seconds",
         "Physical space-time cost under the stated accounting convention.",
@@ -74,6 +78,10 @@ RESOURCE_SCOPES = frozenset({
     "single_execution",
     "expected_recovery",
     "target_confidence_recovery",
+    "fixed_execution_budget",
+    "batch_execution",
+    "amortized_per_result",
+    "steady_state_throughput",
 })
 
 
@@ -172,6 +180,32 @@ class ComparisonContext:
             raise ValueError("Recovery model requires recovery scope")
 
         definition = METRIC_DEFINITIONS[self.metric_id]
+
+        if (
+            self.metric_id == "result_throughput"
+            and self.scope not in (None, "steady_state_throughput")
+        ):
+            raise ValueError(
+                "Throughput metric requires throughput scope"
+            )
+
+        if (
+            self.scope == "steady_state_throughput"
+            and self.metric_id != "result_throughput"
+        ):
+            raise ValueError(
+                "Throughput scope requires throughput metric"
+            )
+
+        if (
+            self.scope == "amortized_per_result"
+            and definition.canonical_unit not in {
+                "gates", "seconds", "qubit_seconds"
+            }
+        ):
+            raise ValueError(
+                "Metric does not support amortized per-result scope"
+            )
 
         if (
             self.physical_assumption_id is not None

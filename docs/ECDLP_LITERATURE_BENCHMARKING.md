@@ -564,3 +564,178 @@ its explicitly reported observation semantics.
 
 Binary-field observations will remain distinct from
 prime-field comparisons.
+
+## 18. Quantitative resource observation infrastructure
+
+The structured observation implementation is located at:
+
+    ecc_ecdlp_literature_observations.py
+
+The initial observation dataset is stored at:
+
+    research_inputs/ecdlp_literature/observations.json
+
+Each observation preserves:
+
+- Unique observation identity.
+- Registered scientific source identity.
+- Selected source edition.
+- Source-specific scenario identity.
+- Comparison context.
+- Original reported numerical expression.
+- Original resource unit label.
+- Explicit numerical representation.
+- Bound or interval semantics.
+- Source evidence location.
+- Evidence review status.
+- Computational and hardware assumptions.
+- Additional scientific qualifications.
+
+The observation dataset is linked to the exact
+version-two source registry through its SHA-256
+fingerprint.
+
+Duplicate observation identifiers and duplicate
+resource observations within the same source
+scenario are rejected.
+
+### 18.1 Extended resource metrics
+
+The initial metric catalog was extended with the
+result throughput metric.
+
+The current catalog contains:
+
+- Nine logical resource metrics.
+- Four physical resource metrics.
+- Thirteen registered resource metrics in total.
+
+Result throughput has the canonical unit of results
+per second and is distinct from execution latency.
+
+### 18.2 Extended execution scopes
+
+The comparison context supports:
+
+- Component-level resource requirements.
+- Single-execution resource requirements.
+- Expected cumulative recovery costs.
+- Target-confidence recovery costs.
+- Fixed execution budgets.
+- Batch execution costs.
+- Amortized per-result costs.
+- Steady-state result throughput.
+
+Additional comparison requirements apply to fixed
+execution budgets, batch configurations, amortized
+resource costs and throughput observations.
+
+Missing or incompatible scope-specific assumptions
+prevent unqualified direct comparisons.
+
+### 18.3 Exact unit normalization
+
+The normalization implementation is located at:
+
+    ecc_ecdlp_literature_normalization.py
+
+Reported numerical quantities are parsed using
+decimal representations and normalized using exact
+rational arithmetic.
+
+Normalized values preserve their numerator and
+denominator without floating-point rounding.
+
+The normalization catalog supports seventeen unit
+mappings across six canonical unit families:
+
+- Qubits.
+- Gates.
+- Circuit layers.
+- Seconds.
+- Physical qubit-seconds.
+- Results per second.
+
+Unit normalization does not change the underlying
+metric identity, value semantics or resource scope.
+
+The implementation does not implicitly convert
+Toffoli counts into T-counts, logical qubits into
+physical qubits, or execution latency into throughput.
+
+Normalization inputs are restricted to at most
+1000 decimal digits and a decimal exponent magnitude
+of at most 1000.
+
+### 18.4 Observation comparison eligibility
+
+Direct observation comparison requires:
+
+- Compatible resource metric definitions.
+- Compatible computational context.
+- Compatible resource scope.
+- Compatible bound semantics.
+- Declared source-reviewed evidence.
+- Successful exact unit normalization.
+- Compatible scope-specific assumptions.
+
+The observation-level comparison implementation
+extends the initial context-only comparison engine.
+
+Unknown or incompatible assumptions result in a
+contextual-only decision.
+
+Different resource metrics remain incompatible.
+
+A comparable decision establishes eligibility for
+matched resource analysis rather than independent
+proof of scientific correctness.
+
+### 18.5 Evidence limitations
+
+The observation validator checks the structural
+consistency of source references, selected editions,
+evidence locations, review status and optional
+source-document fingerprints.
+
+A declared review status or document fingerprint
+does not by itself prove that the corresponding
+scientific evidence has been independently verified.
+
+Actual source review and quantitative extraction
+are performed in the subsequent implementation stage.
+
+### 18.6 Validation checkpoint
+
+The quantitative observation and normalization
+infrastructure was validated on 2026-12-27.
+
+| Validation item | Result |
+| --- | ---: |
+| Registered sources | 9 |
+| Registered logical metrics | 9 |
+| Registered physical metrics | 4 |
+| Total registered metrics | 13 |
+| Canonical unit families | 6 |
+| Supported unit mappings | 17 |
+| Extended scope contracts | 4 |
+| Regression tests passed | 114 |
+| Subtests passed | 18 |
+| Failed tests | 0 |
+| Published observations admitted | 0 |
+
+Extended source registry SHA-256:
+
+2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f
+
+Initial empty observation dataset SHA-256:
+
+a15ce1db4bca883d745950f88c836ab4db1ca111b62b192446ca1d22fe8b40a8
+
+The empty observation dataset is intentional.
+No synthetic validation fixture constitutes
+a published scientific resource observation.
+
+The validation checkpoint establishes the
+infrastructure for subsequent literature-based
+resource extraction and scientific comparison.

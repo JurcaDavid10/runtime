@@ -47,7 +47,7 @@ def physical_context(**changes):
 class TestLiteratureMetrics(unittest.TestCase):
 
     def test_metric_catalog(self):
-        self.assertEqual(len(METRIC_DEFINITIONS), 12)
+        self.assertEqual(len(METRIC_DEFINITIONS), 13)
 
         self.assertEqual(
             sum(

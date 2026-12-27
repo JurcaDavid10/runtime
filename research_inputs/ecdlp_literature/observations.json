@@ -10253,6 +10253,1027 @@
         "No end-to-end recovery-confidence certificate is established by this observation.",
         "Not an experimentally measured execution time."
       ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_qubits_point_addition_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_qubits_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1192",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1192"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_qubits",
+        "resource_stage": "point_addition",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_qubits_point_addition_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_qubits_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^21.19",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "2.39e+6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_qubits",
+        "resource_stage": "point_addition",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_qubits_full_ecdlp_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_qubits_full_ecdlp",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1208",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1208"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_qubits",
+        "resource_stage": "full_ecdlp",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_qubits_full_ecdlp_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_qubits_full_ecdlp",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^26.11",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "7.24e+7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_qubits",
+        "resource_stage": "full_ecdlp",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_gates_point_addition_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_gates_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1446",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1446"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_gates",
+        "resource_stage": "point_addition",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_gates_point_addition_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_gates_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^20.83",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.86e+6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_gates",
+        "resource_stage": "point_addition",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_gates_full_ecdlp_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_gates_full_ecdlp",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1462",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1462"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_gates",
+        "resource_stage": "full_ecdlp",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_secp256k1_low_gates_full_ecdlp_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "secp256k1_low_gates_full_ecdlp",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^25.78",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "5.76e+7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "secp256k1_low_gates",
+        "resource_stage": "full_ecdlp",
+        "field_family": "secp256k1",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_qubits_point_addition_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_qubits_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1192",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1192"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_qubits",
+        "resource_stage": "point_addition",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_qubits_point_addition_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_qubits_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^21.78",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "3.60e+6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_qubits",
+        "resource_stage": "point_addition",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_qubits_full_ecdlp_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_qubits_full_ecdlp",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1208",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1208"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_qubits",
+        "resource_stage": "full_ecdlp",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_qubits_full_ecdlp_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_qubits_full_ecdlp",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^26.66",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.06e+8"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_qubits",
+        "resource_stage": "full_ecdlp",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_gates_point_addition_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_gates_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1446",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1446"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_gates",
+        "resource_stage": "point_addition",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_gates_point_addition_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_gates_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": "point_addition_core",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^21.42",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "2.81e+6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 1, p. 3, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_gates",
+        "resource_stage": "point_addition",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "false",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 1 excludes additional windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_gates_full_ecdlp_logical_qubits",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_gates_full_ecdlp",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "schrottenloher_2026_logical_width",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1462",
+        "source_unit_label": "qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1462"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_gates",
+        "resource_stage": "full_ecdlp",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "schrottenloher_2026_generic_prime_low_gates_full_ecdlp_toffoli_count",
+      "source_id": "schrottenloher_2026",
+      "edition_identifier": "2606.02235v1",
+      "scenario_id": "generic_prime_low_gates_full_ecdlp",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": null,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "schrottenloher_2026_ccx_ccz_and",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^26.33",
+        "source_unit_label": "Toffolis (CCX, CCZ and AND)",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "8.44e+7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2606.02235v1",
+        "locator": "Table 2, p. 4, original author rows.",
+        "document_url": "https://arxiv.org/pdf/2606.02235",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "generic_prime_low_gates",
+        "resource_stage": "full_ecdlp",
+        "field_family": "generic_prime_field",
+        "reported_toffoli_definition": "ccx_ccz_and_combined",
+        "independent_qarw_verification": "false",
+        "window_overhead_included": "true",
+        "execution_count": "1",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Author-reported logical resource estimate.",
+        "The reported Toffoli metric combines CCX, CCZ and AND operations.",
+        "Not independently reproduced by QARW.",
+        "No physical resource or certified recovery probability interpretation is asserted.",
+        "Table 2 reports estimated whole-instance resources including windowing overhead.",
+        "The original base-two exponent is preserved. Its decimal representation is approximate.",
+        "Generic prime-field row. No specific curve or explicit field width is assigned to this row."
+      ]
+    },
+    {
+      "observation_id": "luo_2026_secp256k1_space_optimized_logical_qubits",
+      "source_id": "luo_2026",
+      "edition_identifier": "2607.13816v3",
+      "scenario_id": "secp256k1_space_optimized",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "luo_2026_reported_logical_width",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "luo_2026_ccx_cx_x",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "835",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "835"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2607.13816v3",
+        "locator": "Table 2, p. 5, This work row; Sections 6.1, 6.3 and 6.4.",
+        "document_url": "https://arxiv.org/pdf/2607.13816",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "space_optimized",
+        "arithmetic_coordinate_system": "affine",
+        "mid_circuit_measurements": "included",
+        "classical_feed_forward": "included",
+        "fourier_transform": "semiclassical",
+        "component_counting_method": "blockwise_qiskit_compilation",
+        "full_execution_counting_method": "compositional_estimation",
+        "superseded_preprint": "2604.02311",
+        "independent_qarw_verification": "false"
+      },
+      "notes": [
+        "Original author estimates from Table 2.",
+        "The pinned edition supersedes arXiv:2604.02311.",
+        "The source reports blockwise compilation of arithmetic components rather than direct expansion of a complete cryptographic-scale ECDLP circuit.",
+        "Not independently reproduced by QARW.",
+        "No physical execution or certified recovery confidence is established by this observation."
+      ]
+    },
+    {
+      "observation_id": "luo_2026_secp256k1_space_optimized_toffoli_count",
+      "source_id": "luo_2026",
+      "edition_identifier": "2607.13816v3",
+      "scenario_id": "secp256k1_space_optimized",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "luo_2026_reported_full_ecdlp_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "luo_2026_ccx_cx_x",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2^30.88",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.98e+9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2607.13816v3",
+        "locator": "Table 2, p. 5, This work row; Sections 6.1, 6.3 and 6.4.",
+        "document_url": "https://arxiv.org/pdf/2607.13816",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "space_optimized",
+        "arithmetic_coordinate_system": "affine",
+        "mid_circuit_measurements": "included",
+        "classical_feed_forward": "included",
+        "fourier_transform": "semiclassical",
+        "component_counting_method": "blockwise_qiskit_compilation",
+        "full_execution_counting_method": "compositional_estimation",
+        "superseded_preprint": "2604.02311",
+        "independent_qarw_verification": "false",
+        "numeric_representation": "rounded_base_two_exponent",
+        "decimal_conversion_precision": "three_significant_digits"
+      },
+      "notes": [
+        "Original author estimates from Table 2.",
+        "The pinned edition supersedes arXiv:2604.02311.",
+        "The source reports blockwise compilation of arithmetic components rather than direct expansion of a complete cryptographic-scale ECDLP circuit.",
+        "Not independently reproduced by QARW.",
+        "No physical execution or certified recovery confidence is established by this observation.",
+        "The original base-two exponent is preserved. The decimal representation is approximate."
+      ]
     }
   ]
 }

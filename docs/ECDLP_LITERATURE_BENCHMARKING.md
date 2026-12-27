@@ -1212,3 +1212,185 @@ b79ec210e7085cb3f84f0d66d02e749686dc8e612657fdb7abaed3e37ea25fe3
 
 Both extraction procedures demonstrated idempotent ingestion
 with unchanged dataset hashes on repeated execution.
+
+## 22. Contemporary logical resource literature extraction
+
+Milestones 8.7.4B.4.6C and 8.7.4B.4.6D extend the
+quantitative literature dataset with Schrottenloher (2026)
+and Luo et al. (2026).
+
+### 22.1 Schrottenloher (2026)
+
+Source identifier: `schrottenloher_2026`.
+
+Pinned edition: arXiv:2606.02235v1.
+
+Primary source:
+
+https://arxiv.org/abs/2606.02235v1
+
+The extraction covers the original author configurations
+reported in Tables 1 and 2, distinguishing component resource
+estimates from complete ECDLP execution estimates.
+
+| Observation category | Count |
+|---|---:|
+| Point-addition logical width | 4 |
+| Point-addition reported Toffoli metric | 4 |
+| Full ECDLP logical width | 4 |
+| Full ECDLP reported Toffoli metric | 4 |
+| Total logical observations | 16 |
+| Total physical observations | 0 |
+
+Both space-optimized and gate-optimized configurations
+are preserved.
+
+The specialized secp256k1 configurations are represented
+separately from generic prime-field circuit configurations.
+
+No specific curve identifier or unsupported field width
+is assigned to the generic prime-field observations.
+
+Table 1 excludes additional windowing overhead, whereas
+Table 2 incorporates the associated costs into the
+whole-instance resource estimates.
+
+The source's reported Toffoli metric combines CCX, CCZ,
+and AND operations. A source-specific metric definition
+and gate basis identifier preserve this distinction.
+
+The reported base-two gate-count exponents are retained
+in their original representation. Approximate decimal
+representations use three significant digits.
+
+Comparison rows attributed to other research sources are
+excluded from the extraction to avoid duplicate attribution.
+
+The author's reported testing and resource estimates are
+not treated as independent QARW reproduction or as proof
+of a complete ECDLP recovery probability.
+
+### 22.2 Luo et al. (2026)
+
+Source identifier: `luo_2026`.
+
+Pinned edition: arXiv:2607.13816v3.
+
+Primary source:
+
+https://arxiv.org/abs/2607.13816v3
+
+The September 2026 revision explicitly supersedes
+arXiv:2604.02311.
+
+The extraction includes the original author estimates
+reported in Table 2 for a space-optimized secp256k1
+quantum ECDLP construction.
+
+| Metric | Reported estimate |
+|---|---:|
+| Field width | 256 bits |
+| Logical qubits | 835 |
+| Toffoli gates | 2^30.88 |
+| Approximate decimal Toffoli count | 1.98e9 |
+
+Two logical observations are admitted.
+
+The source uses affine-coordinate arithmetic, mid-circuit
+measurements, classical feed-forward, and semiclassical
+Fourier processing.
+
+Arithmetic resource counts are obtained using blockwise
+Qiskit circuit compilation. Complete ECDLP gate counts
+are compositional estimates.
+
+These estimates are not described as independently
+compiled or executed full-scale circuits within QARW.
+
+The original rounded base-two exponent is preserved
+alongside its approximate decimal representation.
+
+Asymptotic expressions and graphically approximated
+component values are excluded from this extraction.
+
+No circuit-depth, physical resource, or certified recovery
+probability estimates are inferred.
+
+### 22.3 Deferred publisher-edition extraction
+
+Source identifier: `chevignard_2026`.
+
+Pinned publisher DOI:
+
+10.1007/978-3-032-25291-3_13
+
+The quantitative extraction has been temporarily deferred
+because the publisher's primary service was unavailable.
+
+Different numerical estimates were encountered in the
+accessible ePrint version and a reproduced publisher
+abstract.
+
+No quantitative observations are admitted for this source
+until the relevant pinned edition has been verified.
+
+The earlier ePrint version is not silently substituted
+for the registered publisher edition.
+
+This deferred source does not invalidate observations
+already admitted from the other eight research sources.
+
+### 22.4 Consolidated validation checkpoint
+
+| Research source | Observations |
+|---|---:|
+| Roetteler et al. (2017) | 21 |
+| Haner et al. (2020) | 45 |
+| Webber et al. (2022) | 4 |
+| Litinski (2023) | 24 |
+| Garn and Kan (2025) | 76 |
+| Babbush et al. (2026) | 7 |
+| Schrottenloher (2026) | 16 |
+| Luo et al. (2026) | 2 |
+| Total | 195 |
+
+| Validation metric | Result |
+|---|---:|
+| Registered sources | 9 |
+| Sources with reviewed observations | 8 |
+| Deferred sources | 1 |
+| Total observations | 195 |
+| Source-reviewed observations | 195 |
+| Logical observations | 132 |
+| Physical observations | 63 |
+| Prime-field observations | 119 |
+| Binary-field observations | 76 |
+| Previously committed observations preserved | 177 |
+| Newly admitted observations | 18 |
+| Schrottenloher targeted tests passed | 10 |
+| Luo targeted tests passed | 8 |
+| Complete literature regression tests passed | 201 |
+| Additional subtests passed | 18 |
+| Duplicate observations created on repeat ingestion | 0 |
+
+Registry SHA-256:
+
+2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f
+
+Schrottenloher extraction checkpoint SHA-256:
+
+62df4bcc544e379297e43c2e51f3bed6957360226576585c6b0fea4fd927cf45
+
+Consolidated observation dataset SHA-256:
+
+db843ab9cc9f63606626d568208de84d1a56f155b5946a87a3bbcf2df8e06486
+
+Both extraction procedures demonstrated idempotent ingestion.
+
+All eight extraction implementations reproduce their
+corresponding stored observations. Previously committed
+observations are preserved without modification.
+
+The current dataset is suitable for subsequent conservative
+comparison and normalization analysis, subject to the
+source-specific definitions and methodological restrictions.

@@ -463,3 +463,104 @@ The subsequent stages will address:
 The literature dataset must preserve the methodological
 distinction between independently generated QARW
 results and externally published scientific estimates.
+
+## 17. Extended source registry
+
+The version-two source registry is implemented in:
+
+    ecc_ecdlp_literature_registry_v2.py
+
+The extended metadata dataset is stored at:
+
+    research_inputs/ecdlp_literature/sources_v2.json
+
+The original version-one registry is retained unchanged.
+
+Version-two validation requires preservation of the
+legacy source records and the legacy SHA-256 fingerprint.
+
+The extended schema separates formal publication
+metadata from the selected source edition.
+
+Supported editions include:
+
+- Version-pinned arXiv entries.
+- Publisher DOI editions.
+
+A publisher DOI identifies a publication edition but
+does not by itself establish immutable document bytes.
+
+Source-document evidence fingerprints will be addressed
+during quantitative observation ingestion.
+
+### 17.1 Additional registered studies
+
+| Source ID | Selected edition | Publication status |
+| --- | --- | --- |
+| litinski_2023 | 2306.08585v1 | Preprint |
+| garn_kan_2025 | 2503.02984v2 | Published |
+| babbush_2026 | 2603.28846v2 | Published |
+| chevignard_2026 | 10.1007/978-3-032-25291-3_13 | Published |
+| schrottenloher_2026 | 2606.02235v1 | Preprint |
+| luo_2026 | 2607.13816v3 | Preprint |
+
+Publication metadata for Babbush et al. was verified
+against the PRX Quantum publication information:
+
+https://doi.org/10.1103/j3xf-bw18
+
+Publication metadata for Garn and Kan was verified
+against the IEEE publication information:
+
+https://doi.org/10.1109/TQE.2025.3586541
+
+Publication metadata for Chevignard et al. was verified
+against the EUROCRYPT 2026 publisher record:
+
+https://doi.org/10.1007/978-3-032-25291-3_13
+
+The preprint classification indicates that the registered
+source has no verified formal publication metadata in
+the current registry. It is not a permanent assertion
+about the publication's future status.
+
+### 17.2 Source supersession
+
+The selected Luo et al. edition explicitly supersedes
+arXiv:2604.02311.
+
+The superseded identifier is retained as provenance
+metadata but is excluded as an independent contemporary
+resource estimation source.
+
+The registry rejects simultaneous registration of a
+listed superseded arXiv work and its successor.
+
+### 17.3 Deferred candidate
+
+The September 2026 trapped-ion resource estimation
+study by Haner et al., arXiv:2609.05625, remains a
+candidate for further review.
+
+Its pinned primary-source edition was not directly
+accessible during the metadata review.
+
+It has therefore not been included in the current
+validated registry.
+
+### 17.4 Scientific interpretation
+
+This extension establishes bibliographic provenance
+and resource-level coverage.
+
+All quantitative review statuses remain pending.
+
+No published numerical resource estimate has yet
+been admitted to the structured observation dataset.
+
+Published resource claims will be evaluated against
+the selected source edition, its assumptions, and
+its explicitly reported observation semantics.
+
+Binary-field observations will remain distinct from
+prime-field comparisons.

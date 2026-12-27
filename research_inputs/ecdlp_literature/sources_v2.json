@@ -1,0 +1,248 @@
+{
+  "schema_version": 2,
+  "registry_kind": "literature_source_metadata",
+  "metadata_reviewed_on": "2026-12-27",
+  "legacy_registry_sha256": "82a5db3c87302500f2b9db2384381d988ac6faba43df66b99a7810591f76ecb4",
+  "sources": [
+    {
+      "source_id": "roetteler_2017",
+      "title": "Quantum Resource Estimates for Computing Elliptic Curve Discrete Logarithms",
+      "authors": [
+        "Martin Roetteler",
+        "Michael Naehrig",
+        "Krysta M. Svore",
+        "Kristin Lauter"
+      ],
+      "publication_year": 2017,
+      "publication_status": "published",
+      "publication_venue": "ASIACRYPT 2017",
+      "publication_doi": "10.1007/978-3-319-70697-9_9",
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "1706.06752v3",
+        "revision_date": "2017-10-31",
+        "url": "https://arxiv.org/abs/1706.06752v3"
+      },
+      "resource_levels": [
+        "logical"
+      ],
+      "study_scope": "Prime-field ECDLP circuit resource estimation and reversible arithmetic",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "haner_2020",
+      "title": "Improved Quantum Circuits for Elliptic Curve Discrete Logarithms",
+      "authors": [
+        "Thomas Häner",
+        "Samuel Jaques",
+        "Michael Naehrig",
+        "Martin Roetteler",
+        "Mathias Soeken"
+      ],
+      "publication_year": 2020,
+      "publication_status": "published",
+      "publication_venue": "PQCrypto 2020",
+      "publication_doi": "10.1007/978-3-030-44223-1_23",
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "2001.09580v1",
+        "revision_date": "2020-01-27",
+        "url": "https://arxiv.org/abs/2001.09580v1"
+      },
+      "resource_levels": [
+        "logical"
+      ],
+      "study_scope": "Elliptic curve circuit optimization and logical resource trade-offs",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "webber_2022",
+      "title": "The Impact of Hardware Specifications on Reaching Quantum Advantage in the Fault Tolerant Regime",
+      "authors": [
+        "Mark Webber",
+        "Vincent Elfving",
+        "Sebastian Weidt",
+        "Winfried K. Hensinger"
+      ],
+      "publication_year": 2022,
+      "publication_status": "published",
+      "publication_venue": "AVS Quantum Science",
+      "publication_doi": "10.1116/5.0073075",
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "2108.12371v3",
+        "revision_date": "2021-11-11",
+        "url": "https://arxiv.org/abs/2108.12371v3"
+      },
+      "resource_levels": [
+        "physical"
+      ],
+      "study_scope": "Conditional fault-tolerant hardware resource estimation for ECDLP and other workloads",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "litinski_2023",
+      "title": "How to compute a 256-bit elliptic curve private key with only 50 million Toffoli gates",
+      "authors": [
+        "Daniel Litinski"
+      ],
+      "publication_year": 2023,
+      "publication_status": "preprint",
+      "publication_venue": null,
+      "publication_doi": null,
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "2306.08585v1",
+        "revision_date": "2023-06-14",
+        "url": "https://arxiv.org/abs/2306.08585v1"
+      },
+      "resource_levels": [
+        "logical",
+        "physical"
+      ],
+      "study_scope": "ECDLP resource estimation with active-volume architectures and amortized computational costs",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "garn_kan_2025",
+      "title": "Quantum resource estimates for computing binary elliptic curve discrete logarithms",
+      "authors": [
+        "Michael Garn",
+        "Angus Kan"
+      ],
+      "publication_year": 2025,
+      "publication_status": "published",
+      "publication_venue": "IEEE Transactions on Quantum Engineering",
+      "publication_doi": "10.1109/TQE.2025.3586541",
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "2503.02984v2",
+        "revision_date": "2025-08-29",
+        "url": "https://arxiv.org/abs/2503.02984v2"
+      },
+      "resource_levels": [
+        "logical",
+        "physical"
+      ],
+      "study_scope": "Binary-field ECDLP logical and physical resource estimation for alternative fault-tolerant architectures",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "babbush_2026",
+      "title": "Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations",
+      "authors": [
+        "Ryan Babbush",
+        "Adam Zalcman",
+        "Craig Gidney",
+        "Michael Broughton",
+        "Tanuj Khattar",
+        "Hartmut Neven",
+        "Thiago Bergamaschi",
+        "Justin Drake",
+        "Dan Boneh"
+      ],
+      "publication_year": 2026,
+      "publication_status": "published",
+      "publication_venue": "PRX Quantum",
+      "publication_doi": "10.1103/j3xf-bw18",
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "2603.28846v2",
+        "revision_date": "2026-04-15",
+        "url": "https://arxiv.org/abs/2603.28846v2"
+      },
+      "resource_levels": [
+        "logical",
+        "physical"
+      ],
+      "study_scope": "Cryptographic-scale ECDLP resource estimation, responsible-disclosure verification and security mitigation",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "chevignard_2026",
+      "title": "Reducing the Number of Qubits in Quantum Discrete Logarithms on Elliptic Curves",
+      "authors": [
+        "Clémence Chevignard",
+        "Pierre-Alain Fouque",
+        "André Schrottenloher"
+      ],
+      "publication_year": 2026,
+      "publication_status": "published",
+      "publication_venue": "EUROCRYPT 2026",
+      "publication_doi": "10.1007/978-3-032-25291-3_13",
+      "edition": {
+        "kind": "publisher",
+        "identifier": "10.1007/978-3-032-25291-3_13",
+        "revision_date": null,
+        "url": "https://doi.org/10.1007/978-3-032-25291-3_13"
+      },
+      "resource_levels": [
+        "logical"
+      ],
+      "study_scope": "Logical ECDLP resource trade-offs involving qubit requirements, gate counts and repeated executions",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "schrottenloher_2026",
+      "title": "Optimized Point Addition Circuits for Elliptic Curve Discrete Logarithms",
+      "authors": [
+        "André Schrottenloher"
+      ],
+      "publication_year": 2026,
+      "publication_status": "preprint",
+      "publication_venue": null,
+      "publication_doi": null,
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "2606.02235v1",
+        "revision_date": "2026-06-01",
+        "url": "https://arxiv.org/abs/2606.02235v1"
+      },
+      "resource_levels": [
+        "logical"
+      ],
+      "study_scope": "Prime-field point addition circuit optimization and logical ECDLP resource estimation",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": []
+    },
+    {
+      "source_id": "luo_2026",
+      "title": "Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition",
+      "authors": [
+        "Han Luo",
+        "Ziyi Yang",
+        "Jingquan Luo",
+        "Ziruo Wang",
+        "Yuexin Su",
+        "Xiaoming Sun",
+        "Lvzhou Li",
+        "Tongyang Li"
+      ],
+      "publication_year": 2026,
+      "publication_status": "preprint",
+      "publication_venue": null,
+      "publication_doi": null,
+      "edition": {
+        "kind": "arxiv",
+        "identifier": "2607.13816v3",
+        "revision_date": "2026-09-05",
+        "url": "https://arxiv.org/abs/2607.13816v3"
+      },
+      "resource_levels": [
+        "logical"
+      ],
+      "study_scope": "Space-efficient reversible arithmetic and prime-field ECDLP logical resource estimation",
+      "quantitative_review_status": "pending",
+      "superseded_arxiv_ids": [
+        "2604.02311"
+      ]
+    }
+  ]
+}

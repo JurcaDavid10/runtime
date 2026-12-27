@@ -1,0 +1,134 @@
+{
+  "analysis_kind": "ecdlp_literature_pairwise_comparability",
+  "assessed_pairs": 1795,
+  "comparison_policy": "same_metric_context_assessment_only",
+  "excluded_different_metric_pairs": 6851,
+  "input_snapshot_sha256": "87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521",
+  "metric_count": 8,
+  "metric_coverage": {
+    "circuit_depth": {
+      "assessed_pairs": 36,
+      "observation_count": 9,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 36,
+        "incompatible": 0
+      }
+    },
+    "clifford_count": {
+      "assessed_pairs": 36,
+      "observation_count": 9,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 36,
+        "incompatible": 0
+      }
+    },
+    "cnot_count": {
+      "assessed_pairs": 28,
+      "observation_count": 8,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 28,
+        "incompatible": 0
+      }
+    },
+    "logical_qubits": {
+      "assessed_pairs": 861,
+      "observation_count": 42,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 861,
+        "incompatible": 0
+      }
+    },
+    "t_count": {
+      "assessed_pairs": 36,
+      "observation_count": 9,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 36,
+        "incompatible": 0
+      }
+    },
+    "t_depth": {
+      "assessed_pairs": 36,
+      "observation_count": 9,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 36,
+        "incompatible": 0
+      }
+    },
+    "toffoli_count": {
+      "assessed_pairs": 741,
+      "observation_count": 39,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 741,
+        "incompatible": 0
+      }
+    },
+    "toffoli_depth": {
+      "assessed_pairs": 21,
+      "observation_count": 7,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 21,
+        "incompatible": 0
+      }
+    }
+  },
+  "numerical_comparisons_calculated": 0,
+  "observation_count": 132,
+  "possible_unordered_pairs": 8646,
+  "reason_counting_policy": "Each distinct reason is counted once per affected pair.",
+  "reason_counts": {
+    "different:assumptions.batch_execution_policy": 2,
+    "different:assumptions.batch_instance_count": 2,
+    "different:component_id": 128,
+    "different:curve_id": 198,
+    "different:definition_id": 1431,
+    "different:field_bits": 1260,
+    "different:field_type": 740,
+    "different:gate_basis_id": 501,
+    "different:resource_relation": 386,
+    "different:scope": 755,
+    "different:value_kind": 785,
+    "missing:assumptions.amortization_basis": 38,
+    "missing:assumptions.batch_execution_policy": 117,
+    "missing:assumptions.batch_instance_count": 117,
+    "missing:assumptions.result_definition": 38,
+    "missing:component_id": 640,
+    "missing:curve_id": 1510,
+    "missing:execution_contract_id": 1795,
+    "missing:field_bits": 304
+  },
+  "resource_level": "logical",
+  "same_metric_pairs": 1795,
+  "schema_version": 1,
+  "source_count": 7,
+  "source_relationship_counts": {
+    "cross_source": {
+      "assessed_pairs": 1207,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 1207,
+        "incompatible": 0
+      }
+    },
+    "within_source": {
+      "assessed_pairs": 588,
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 588,
+        "incompatible": 0
+      }
+    }
+  },
+  "status_counts": {
+    "comparable": 0,
+    "contextual_only": 1795,
+    "incompatible": 0
+  }
+}

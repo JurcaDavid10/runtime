@@ -1,0 +1,32 @@
+{
+  "analysis_kind": "ecdlp_literature_pairwise_comparability",
+  "coverage": {
+    "assessed_pairs": 1795,
+    "numerical_comparisons_calculated": 0,
+    "observation_count": 132,
+    "status_counts": {
+      "comparable": 0,
+      "contextual_only": 1795,
+      "incompatible": 0
+    }
+  },
+  "implementation_sha256": {
+    "analyze_ecc_ecdlp_literature_comparability.py": "df12a06d15b5d3b150464076cbb9a31cb7f7016ed3114252b205e9d08f2de1ee"
+  },
+  "input_snapshot_sha256": "87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521",
+  "manifest_kind": "ecdlp_literature_comparability_manifest",
+  "output_bytes": {
+    "comparability_summary.json": 3523,
+    "pairwise_assessments.csv": 2268517,
+    "pairwise_assessments.json": 2709440
+  },
+  "output_sha256": {
+    "comparability_summary.json": "26c8d6b1e5c994903f6f5d73570174b6dc90b59d814b17324e99ac5c7ea38b7b",
+    "pairwise_assessments.csv": "929c8e4a98c9eda3aa06cb7e723c49f2cb42fbda39ddf73e50319c00825ac3f5",
+    "pairwise_assessments.json": "42d6e3b128ad6716e3fabaccf0ec3dd625edaf62e7d2e3e26ddbdcfc41942c6d"
+  },
+  "parent_manifest_sha256": "e60f33bc21d841de48963395e43084d64f71b533da70ab86035d461777f8a5eb",
+  "resource_level": "logical",
+  "schema_version": 1,
+  "snapshot_sha256": "ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834"
+}

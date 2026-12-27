@@ -1581,3 +1581,212 @@ analysis.
 
 The source registry and original quantitative observation
 dataset remain unchanged by the consolidation procedure.
+
+## 24. Logical resource comparability analysis
+
+Milestones 8.7.4C.1 and 8.7.4C.2 introduce deterministic
+pairwise assessment of normalized logical ECDLP resource
+observations.
+
+### 24.1 Analysis implementation
+
+The comparison engine is implemented in:
+
+- analyze_ecc_ecdlp_literature_comparability.py
+- tests/test_ecc_ecdlp_literature_comparability.py
+
+The engine consumes the verified consolidated literature
+dataset and uses the existing observation-level semantic
+comparability assessment.
+
+Before analysis, the consolidated input artifacts are
+verified against the current source dataset and
+implementation.
+
+Only unordered pairs representing the same resource metric
+are evaluated. Self-comparisons and different-metric
+comparisons are excluded.
+
+Each pair receives a deterministic identifier derived
+from its canonically ordered observation identifiers.
+
+The engine preserves:
+
+- Original observation and source identities.
+- Registered source editions.
+- Scenario identifiers.
+- Resource metric definitions.
+- Field types and field widths.
+- Execution scopes.
+- Reported value semantics.
+- Within-source or cross-source relationships.
+- Comparability classifications and restriction reasons.
+
+The engine performs contextual assessment only. It does
+not calculate improvement ratios, percentage reductions,
+dominance relationships or numerical rankings.
+
+### 24.2 Logical observation coverage
+
+| Resource metric | Observations | Assessed pairs |
+|---|---:|---:|
+| Logical qubits | 42 | 861 |
+| Toffoli count | 39 | 741 |
+| Toffoli depth | 7 | 21 |
+| CNOT count | 8 | 28 |
+| Circuit depth | 9 | 36 |
+| Clifford count | 9 | 36 |
+| T-count | 9 | 36 |
+| T-depth | 9 | 36 |
+| Total | 132 | 1795 |
+
+### 24.3 Pairwise comparison results
+
+| Measurement | Count |
+|---|---:|
+| Logical observations | 132 |
+| Possible unordered pairs | 8646 |
+| Assessed same-metric pairs | 1795 |
+| Excluded different-metric pairs | 6851 |
+| Within-source pairs | 588 |
+| Cross-source pairs | 1207 |
+| Directly comparable pairs | 0 |
+| Contextual-only pairs | 1795 |
+| Incompatible assessed pairs | 0 |
+| Numerical comparisons calculated | 0 |
+| Distinct restriction reasons | 19 |
+
+Different-metric pairs are excluded before assessment
+rather than counted as incompatible assessed pairs.
+
+All actual logical observation pairs are classified as
+contextual-only under the current conservative comparison
+policy.
+
+This result does not imply that the published estimates
+are invalid. It indicates that the available evidence
+does not establish the contextual equivalence required
+for unrestricted numerical comparison.
+
+### 24.4 Methodological restrictions
+
+| Restriction reason | Affected pairs |
+|---|---:|
+| missing:execution_contract_id | 1795 |
+| missing:curve_id | 1510 |
+| different:definition_id | 1431 |
+| different:field_bits | 1260 |
+| different:value_kind | 785 |
+| different:scope | 755 |
+| different:field_type | 740 |
+| missing:component_id | 640 |
+| different:gate_basis_id | 501 |
+| different:resource_relation | 386 |
+| missing:field_bits | 304 |
+| different:curve_id | 198 |
+| different:component_id | 128 |
+| missing:assumptions.batch_execution_policy | 117 |
+| missing:assumptions.batch_instance_count | 117 |
+| missing:assumptions.amortization_basis | 38 |
+| missing:assumptions.result_definition | 38 |
+| different:assumptions.batch_execution_policy | 2 |
+| different:assumptions.batch_instance_count | 2 |
+
+Restriction counts are non-exclusive. Individual
+observation pairs may have multiple restriction reasons.
+
+Missing contextual identifiers represent information
+that is not established by the structured observations.
+They must not be interpreted as evidence that the
+underlying publications necessarily omit that information.
+
+In particular, identical field widths or identical
+resource metric names do not establish equivalent
+circuits, workloads or execution contracts.
+
+### 24.5 Reproducible analysis artifacts
+
+The logical comparison artifacts are stored under:
+
+benchmark_outputs/ecc_ecdlp_literature/logical_comparability/
+
+- pairwise_assessments.json
+- pairwise_assessments.csv
+- comparability_summary.json
+- comparability_manifest.json
+
+The analysis manifest records the parent consolidation
+snapshot, parent manifest digest, implementation digest,
+artifact SHA-256 digests and artifact sizes.
+
+Generate the comparison snapshot with:
+
+    python analyze_ecc_ecdlp_literature_comparability.py \
+        --resource-level logical
+
+Verify an existing snapshot without rewriting artifacts:
+
+    python analyze_ecc_ecdlp_literature_comparability.py \
+        --resource-level logical \
+        --verify-only
+
+### 24.6 Validation
+
+| Validation measurement | Result |
+|---|---:|
+| Dedicated comparison-engine tests passed | 18 |
+| Complete literature regression tests passed | 233 |
+| Additional subtests passed | 18 |
+| Independently verified logical pair records | 1795 |
+| Verified comparison output artifacts | 3 |
+| Verified parent consolidation output artifacts | 5 |
+| Comparison files rewritten on repeat generation | 0 |
+| Comparison files rewritten during verification | 0 |
+| Consolidation files rewritten during verification | 0 |
+
+Dedicated tests cover complete pair coverage, canonical
+identifiers, comparison symmetry, semantic consistency,
+source relationships, restriction counts, deterministic
+serialization, manifest integrity and idempotent
+publication.
+
+Synthetic equivalent execution contracts demonstrate
+that directly comparable classifications are supported.
+
+Synthetic differing execution contracts demonstrate
+that the corresponding comparison restrictions are
+preserved.
+
+These synthetic fixtures do not modify the published
+observation dataset and do not establish actual
+equivalence between literature execution contracts.
+
+The engine also supports physical resource assessment.
+Physical comparison artifacts and detailed methodological
+analysis are reserved for the subsequent physical
+resource comparison milestone.
+
+### 24.7 Verified snapshot identifiers
+
+Observation dataset SHA-256:
+
+db843ab9cc9f63606626d568208de84d1a56f155b5946a87a3bbcf2df8e06486
+
+Parent consolidated snapshot SHA-256:
+
+87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521
+
+Logical comparability snapshot SHA-256:
+
+ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834
+
+Logical comparability manifest SHA-256:
+
+3a43b27a26b34f8df66eab1176610226ed3652497fe935220c3536dc7425d9f8
+
+The verified logical comparison snapshot provides the
+input checkpoint for subsequent descriptive logical
+resource trade-off analysis.
+
+The source registry, published observation dataset and
+consolidated normalization artifacts remain unchanged.

@@ -1,0 +1,6622 @@
+[
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 5,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 492,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 628,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 388,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 150,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 202,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 146,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 114,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 72,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2176,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2757,
+    "source_operation_counts": {
+      "ccx": 492,
+      "cx": 628,
+      "mcx": 1072,
+      "x": 2176
+    },
+    "source_operations": 4368,
+    "source_qubits": 43
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 5,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 406,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 521,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 376,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 158,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 230,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 174,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 126,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 72,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2158,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2487,
+    "source_operation_counts": {
+      "ccx": 406,
+      "cx": 521,
+      "mcx": 1136,
+      "x": 2158
+    },
+    "source_operations": 4221,
+    "source_qubits": 46
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": true,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 5,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1829,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2348,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 1542,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 618,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 868,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 640,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 480,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 288,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 8792,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 10567,
+    "source_operation_counts": {
+      "ccx": 1829,
+      "cx": 2348,
+      "mcx": 4436,
+      "x": 8792
+    },
+    "source_operations": 17405,
+    "source_qubits": 66
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": true,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 5,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 919,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1192,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 784,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 310,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 436,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 320,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 240,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 144,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 4458,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 5323,
+    "source_operation_counts": {
+      "ccx": 919,
+      "cx": 1192,
+      "mcx": 2234,
+      "x": 4458
+    },
+    "source_operations": 8803,
+    "source_qubits": 59
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 5,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1564,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 628,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2880,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2880,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2176,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 7535,
+    "source_operation_counts": {
+      "ccx": 1564,
+      "cx": 628,
+      "rccx": 2880,
+      "rccx_dg": 2880,
+      "x": 2176
+    },
+    "source_operations": 10128,
+    "source_qubits": 49
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 5,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1542,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 521,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3140,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3140,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2158,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 7869,
+    "source_operation_counts": {
+      "ccx": 1542,
+      "cx": 521,
+      "rccx": 3140,
+      "rccx_dg": 3140,
+      "x": 2158
+    },
+    "source_operations": 10501,
+    "source_qubits": 52
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": true,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 5,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 6245,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2348,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 14,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12040,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 12040,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 8792,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 30887,
+    "source_operation_counts": {
+      "ccx": 6245,
+      "cx": 2348,
+      "mcx": 20,
+      "rccx": 12040,
+      "rccx_dg": 12040,
+      "x": 8792
+    },
+    "source_operations": 41485,
+    "source_qubits": 72
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": true,
+    "field_bits": 3,
+    "group_order": 7,
+    "inversion_schedule": "factorized",
+    "job_id": "p5_a2_b1_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 5,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 3127,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1192,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 20,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 6020,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 6020,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 4458,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 15483,
+    "source_operation_counts": {
+      "ccx": 3127,
+      "cx": 1192,
+      "mcx": 26,
+      "rccx": 6020,
+      "rccx_dg": 6020,
+      "x": 4458
+    },
+    "source_operations": 20843,
+    "source_qubits": 65
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 460,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 514,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 478,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 188,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 234,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 190,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 126,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 72,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2628,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2939,
+    "source_operation_counts": {
+      "ccx": 460,
+      "cx": 514,
+      "mcx": 1288,
+      "x": 2628
+    },
+    "source_operations": 4890,
+    "source_qubits": 46
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 382,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 407,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 440,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 192,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 270,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 218,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 138,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 72,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2586,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2633,
+    "source_operation_counts": {
+      "ccx": 382,
+      "cx": 407,
+      "mcx": 1330,
+      "x": 2586
+    },
+    "source_operations": 4705,
+    "source_qubits": 49
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1717,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1892,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 1850,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 762,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 1012,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 816,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 528,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 288,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 10552,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 11223,
+    "source_operation_counts": {
+      "ccx": 1717,
+      "cx": 1892,
+      "mcx": 5256,
+      "x": 10552
+    },
+    "source_operations": 19417,
+    "source_qubits": 69
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 863,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 964,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 938,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 382,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 508,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 408,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 264,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 144,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 5338,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 5651,
+    "source_operation_counts": {
+      "ccx": 863,
+      "cx": 964,
+      "mcx": 2644,
+      "x": 5338
+    },
+    "source_operations": 9809,
+    "source_qubits": 62
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 7,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1748,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 514,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3378,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3378,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2628,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 8751,
+    "source_operation_counts": {
+      "ccx": 1748,
+      "cx": 514,
+      "rccx": 3378,
+      "rccx_dg": 3378,
+      "x": 2628
+    },
+    "source_operations": 11646,
+    "source_qubits": 52
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 7,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1712,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 407,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3628,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3628,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2586,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 9069,
+    "source_operation_counts": {
+      "ccx": 1712,
+      "cx": 407,
+      "rccx": 3628,
+      "rccx_dg": 3628,
+      "x": 2586
+    },
+    "source_operations": 11961,
+    "source_qubits": 55
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 6953,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1892,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 14,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 14012,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 14012,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 10552,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 35719,
+    "source_operation_counts": {
+      "ccx": 6953,
+      "cx": 1892,
+      "mcx": 20,
+      "rccx": 14012,
+      "rccx_dg": 14012,
+      "x": 10552
+    },
+    "source_operations": 47441,
+    "source_qubits": 75
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 1,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 5,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a2_b1_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 3481,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 964,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 20,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 7006,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 7006,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5338,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 17899,
+    "source_operation_counts": {
+      "ccx": 3481,
+      "cx": 964,
+      "mcx": 26,
+      "rccx": 7006,
+      "rccx_dg": 7006,
+      "x": 5338
+    },
+    "source_operations": 23821,
+    "source_qubits": 68
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 9,
+    "maximum_mcx_controls": 9,
+    "modulus": 11,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 964,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1152,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 784,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 960,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 646,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 438,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 350,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 252,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 128,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 6668,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 7495,
+    "source_operation_counts": {
+      "ccx": 964,
+      "cx": 1152,
+      "mcx": 3558,
+      "x": 6668
+    },
+    "source_operations": 12342,
+    "source_qubits": 64
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 9,
+    "maximum_mcx_controls": 9,
+    "modulus": 11,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 828,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 983,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 746,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 968,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 660,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 506,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 402,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 276,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 128,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 6714,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 7115,
+    "source_operation_counts": {
+      "ccx": 828,
+      "cx": 983,
+      "mcx": 3686,
+      "x": 6714
+    },
+    "source_operations": 12211,
+    "source_qubits": 67
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 9,
+    "maximum_mcx_controls": 9,
+    "modulus": 11,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 3625,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 4336,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3062,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 3870,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 2616,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 1888,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 1504,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 1056,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 512,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 26912,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 29307,
+    "source_operation_counts": {
+      "ccx": 3625,
+      "cx": 4336,
+      "mcx": 14508,
+      "x": 26912
+    },
+    "source_operations": 49381,
+    "source_qubits": 91
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 9,
+    "maximum_mcx_controls": 9,
+    "modulus": 11,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1817,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2192,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 1540,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 1942,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 1310,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 944,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 752,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 528,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 256,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 13530,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 14697,
+    "source_operation_counts": {
+      "ccx": 1817,
+      "cx": 2192,
+      "mcx": 7272,
+      "x": 13530
+    },
+    "source_operations": 24811,
+    "source_qubits": 82
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 11,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 4522,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1152,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 10552,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 10552,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 6668,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 25753,
+    "source_operation_counts": {
+      "ccx": 4522,
+      "cx": 1152,
+      "rccx": 10552,
+      "rccx_dg": 10552,
+      "x": 6668
+    },
+    "source_operations": 33446,
+    "source_qubits": 71
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 11,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 4514,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 983,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 11248,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 11248,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 6714,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 26965,
+    "source_operation_counts": {
+      "ccx": 4514,
+      "cx": 983,
+      "rccx": 11248,
+      "rccx_dg": 11248,
+      "x": 6714
+    },
+    "source_operations": 34707,
+    "source_qubits": 74
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 11,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 18113,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 4336,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 14,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 43600,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 43600,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 26912,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 105523,
+    "source_operation_counts": {
+      "ccx": 18113,
+      "cx": 4336,
+      "mcx": 20,
+      "rccx": 43600,
+      "rccx_dg": 43600,
+      "x": 26912
+    },
+    "source_operations": 136581,
+    "source_qubits": 98
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 4,
+    "direct_arity_verified": false,
+    "field_bits": 4,
+    "group_order": 17,
+    "inversion_schedule": "factorized",
+    "job_id": "p11_a2_b4_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 11,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 9061,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2192,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 10,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 14,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 21800,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 21800,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 13530,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 52805,
+    "source_operation_counts": {
+      "ccx": 9061,
+      "cx": 2192,
+      "mcx": 28,
+      "rccx": 21800,
+      "rccx_dg": 21800,
+      "x": 13530
+    },
+    "source_operations": 68411,
+    "source_qubits": 89
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 17,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 2812,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3064,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2334,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2018,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 2140,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 1100,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 878,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 630,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 416,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 300,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 12320,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 18903,
+    "source_operation_counts": {
+      "ccx": 2812,
+      "cx": 3064,
+      "mcx": 9816,
+      "x": 12320
+    },
+    "source_operations": 28012,
+    "source_qubits": 84
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 17,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 2666,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2863,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2250,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2088,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 2216,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 1148,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 954,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 690,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 456,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 300,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 12538,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 18529,
+    "source_operation_counts": {
+      "ccx": 2666,
+      "cx": 2863,
+      "mcx": 10102,
+      "x": 12538
+    },
+    "source_operations": 28169,
+    "source_qubits": 87
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 17,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 11005,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 11936,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 9170,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 8214,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 8728,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 4496,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 3664,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 2640,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 1744,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 1200,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 49888,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 74959,
+    "source_operation_counts": {
+      "ccx": 11005,
+      "cx": 11936,
+      "mcx": 39856,
+      "x": 49888
+    },
+    "source_operations": 112685,
+    "source_qubits": 115
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 17,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 5507,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5998,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 4596,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 4108,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4372,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 2248,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 1832,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 1320,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 872,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 600,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 25030,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 37527,
+    "source_operation_counts": {
+      "ccx": 5507,
+      "cx": 5998,
+      "mcx": 19948,
+      "x": 25030
+    },
+    "source_operations": 56483,
+    "source_qubits": 104
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 17,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 12628,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3064,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 30672,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 30672,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 12320,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 74705,
+    "source_operation_counts": {
+      "ccx": 12628,
+      "cx": 3064,
+      "rccx": 30672,
+      "rccx_dg": 30672,
+      "x": 12320
+    },
+    "source_operations": 89356,
+    "source_qubits": 92
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 17,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 12768,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2863,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 32168,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 32168,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 12538,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 77607,
+    "source_operation_counts": {
+      "ccx": 12768,
+      "cx": 2863,
+      "rccx": 32168,
+      "rccx_dg": 32168,
+      "x": 12538
+    },
+    "source_operations": 92505,
+    "source_qubits": 95
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 17,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 50841,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 11936,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 16,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 125680,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 125680,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 49888,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 304719,
+    "source_operation_counts": {
+      "ccx": 50841,
+      "cx": 11936,
+      "mcx": 20,
+      "rccx": 125680,
+      "rccx_dg": 125680,
+      "x": 49888
+    },
+    "source_operations": 364045,
+    "source_qubits": 123
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 2,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 19,
+    "inversion_schedule": "factorized",
+    "job_id": "p17_a2_b2_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 17,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 25425,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5998,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 16,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 62840,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 62840,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 25030,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 152407,
+    "source_operation_counts": {
+      "ccx": 25425,
+      "cx": 5998,
+      "mcx": 30,
+      "rccx": 62840,
+      "rccx_dg": 62840,
+      "x": 25030
+    },
+    "source_operations": 182163,
+    "source_qubits": 112
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 31,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1394,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1488,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 1500,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 1768,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 2440,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 1264,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 1000,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 866,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 660,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 400,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 16080,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 17611,
+    "source_operation_counts": {
+      "ccx": 1394,
+      "cx": 1488,
+      "mcx": 9898,
+      "x": 16080
+    },
+    "source_operations": 28860,
+    "source_qubits": 94
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 31,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1178,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1213,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 1356,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 1740,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 2442,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 1288,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 1080,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 934,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 700,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 400,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 16166,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 16841,
+    "source_operation_counts": {
+      "ccx": 1178,
+      "cx": 1213,
+      "mcx": 9940,
+      "x": 16166
+    },
+    "source_operations": 28497,
+    "source_qubits": 97
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 31,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 5193,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5484,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 5714,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 7018,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 9780,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 5104,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 4160,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 3600,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2720,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 1600,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 64664,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 68999,
+    "source_operation_counts": {
+      "ccx": 5193,
+      "cx": 5484,
+      "mcx": 39696,
+      "x": 64664
+    },
+    "source_operations": 115037,
+    "source_qubits": 125
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 10,
+    "maximum_mcx_controls": 10,
+    "modulus": 31,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 2601,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2772,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2868,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 3510,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4898,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 2552,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 2080,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 1800,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 1360,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 800,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 32418,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 34547,
+    "source_operation_counts": {
+      "ccx": 2601,
+      "cx": 2772,
+      "mcx": 19868,
+      "x": 32418
+    },
+    "source_operations": 57659,
+    "source_qubits": 114
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 31,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 11292,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1488,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 35428,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 35428,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 16080,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 82359,
+    "source_operation_counts": {
+      "ccx": 11292,
+      "cx": 1488,
+      "rccx": 35428,
+      "rccx_dg": 35428,
+      "x": 16080
+    },
+    "source_operations": 99716,
+    "source_qubits": 102
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 31,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 11118,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1213,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 36418,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 36418,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 16166,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 83955,
+    "source_operation_counts": {
+      "ccx": 11118,
+      "cx": 1213,
+      "rccx": 36418,
+      "rccx_dg": 36418,
+      "x": 16166
+    },
+    "source_operations": 101333,
+    "source_qubits": 105
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 31,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 44869,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5484,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 16,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 143692,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 143692,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 64664,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 332723,
+    "source_operation_counts": {
+      "ccx": 44869,
+      "cx": 5484,
+      "mcx": 20,
+      "rccx": 143692,
+      "rccx_dg": 143692,
+      "x": 64664
+    },
+    "source_operations": 402421,
+    "source_qubits": 133
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 14,
+    "direct_arity_verified": false,
+    "field_bits": 5,
+    "group_order": 23,
+    "inversion_schedule": "factorized",
+    "job_id": "p31_a2_b14_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 31,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 22439,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2772,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 16,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 71846,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 71846,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 32418,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 166409,
+    "source_operation_counts": {
+      "ccx": 22439,
+      "cx": 2772,
+      "mcx": 30,
+      "rccx": 71846,
+      "rccx_dg": 71846,
+      "x": 32418
+    },
+    "source_operations": 201351,
+    "source_qubits": 122
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 11,
+    "maximum_mcx_controls": 11,
+    "modulus": 61,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 3410,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3524,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3650,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 4396,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 5718,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 4234,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 2344,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 1752,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 1418,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 890,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 720,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 33896,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 41165,
+    "source_operation_counts": {
+      "ccx": 3410,
+      "cx": 3524,
+      "mcx": 25122,
+      "x": 33896
+    },
+    "source_operations": 65952,
+    "source_qubits": 124
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 11,
+    "maximum_mcx_controls": 11,
+    "modulus": 61,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 3156,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3197,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3496,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 4442,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 5786,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 4362,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 2398,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 1856,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 1494,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 950,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 720,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 34590,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 40611,
+    "source_operation_counts": {
+      "ccx": 3156,
+      "cx": 3197,
+      "mcx": 25504,
+      "x": 34590
+    },
+    "source_operations": 66447,
+    "source_qubits": 127
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 11,
+    "maximum_mcx_controls": 11,
+    "modulus": 61,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 13189,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 13540,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 14294,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 17678,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 23012,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 17204,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 9484,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 7216,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 5824,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 3680,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 2880,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 137168,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 163655,
+    "source_operation_counts": {
+      "ccx": 13189,
+      "cx": 13540,
+      "mcx": 101272,
+      "x": 137168
+    },
+    "source_operations": 265169,
+    "source_qubits": 159
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 11,
+    "maximum_mcx_controls": 11,
+    "modulus": 61,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 6599,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 6806,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 7160,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 8840,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 11508,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 8608,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 4742,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 3608,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2912,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 1840,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 1440,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 68682,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 81879,
+    "source_operation_counts": {
+      "ccx": 6599,
+      "cx": 6806,
+      "mcx": 50658,
+      "x": 68682
+    },
+    "source_operations": 132745,
+    "source_qubits": 146
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 61,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 28532,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3524,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 92290,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 92290,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 33896,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 213953,
+    "source_operation_counts": {
+      "ccx": 28532,
+      "cx": 3524,
+      "rccx": 92290,
+      "rccx_dg": 92290,
+      "x": 33896
+    },
+    "source_operations": 250532,
+    "source_qubits": 133
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 61,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 28660,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3197,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 94850,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 94850,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 34590,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 218995,
+    "source_operation_counts": {
+      "ccx": 28660,
+      "cx": 3197,
+      "rccx": 94850,
+      "rccx_dg": 94850,
+      "x": 34590
+    },
+    "source_operations": 256147,
+    "source_qubits": 136
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 6,
+    "maximum_mcx_controls": 6,
+    "modulus": 61,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 114441,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 13540,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 374280,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 374280,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 137168,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 865999,
+    "source_operation_counts": {
+      "ccx": 114441,
+      "cx": 13540,
+      "mcx": 20,
+      "rccx": 374280,
+      "rccx_dg": 374280,
+      "x": 137168
+    },
+    "source_operations": 1013729,
+    "source_qubits": 168
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 5,
+    "direct_arity_verified": false,
+    "field_bits": 6,
+    "group_order": 59,
+    "inversion_schedule": "factorized",
+    "job_id": "p61_a2_b5_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 6,
+    "maximum_mcx_controls": 6,
+    "modulus": 61,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 57225,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 6806,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 14,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 187140,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 187140,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 68682,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 433051,
+    "source_operation_counts": {
+      "ccx": 57225,
+      "cx": 6806,
+      "mcx": 32,
+      "rccx": 187140,
+      "rccx_dg": 187140,
+      "x": 68682
+    },
+    "source_operations": 507025,
+    "source_qubits": 155
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 12,
+    "maximum_mcx_controls": 12,
+    "modulus": 127,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 2712,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2846,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2970,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 3930,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 5288,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 4966,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 4644,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 2428,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2030,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 1814,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 1442,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 784,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 46844,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 51139,
+    "source_operation_counts": {
+      "ccx": 2712,
+      "cx": 2846,
+      "mcx": 30296,
+      "x": 46844
+    },
+    "source_operations": 82698,
+    "source_qubits": 144
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 12,
+    "maximum_mcx_controls": 12,
+    "modulus": 127,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 2292,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2339,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2654,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 3840,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 5244,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 4966,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 4690,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 2488,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2170,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 1938,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 1526,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 784,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 47634,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 49865,
+    "source_operation_counts": {
+      "ccx": 2292,
+      "cx": 2339,
+      "mcx": 30300,
+      "x": 47634
+    },
+    "source_operations": 82565,
+    "source_qubits": 147
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 12,
+    "maximum_mcx_controls": 12,
+    "modulus": 127,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 10073,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 10484,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 11250,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 15542,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 21068,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 19864,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 18680,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 9832,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 8400,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 7504,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 5936,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 3136,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 189176,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 202119,
+    "source_operation_counts": {
+      "ccx": 10073,
+      "cx": 10484,
+      "mcx": 121212,
+      "x": 189176
+    },
+    "source_operations": 330945,
+    "source_qubits": 183
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 12,
+    "maximum_mcx_controls": 12,
+    "modulus": 127,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 5041,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5284,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 5640,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 7772,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 10536,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 9932,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 9346,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 4916,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 4200,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 3752,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 2968,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 1568,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 94698,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 101115,
+    "source_operation_counts": {
+      "ccx": 5041,
+      "cx": 5284,
+      "mcx": 60630,
+      "x": 94698
+    },
+    "source_operations": 165653,
+    "source_qubits": 168
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 127,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 33008,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2846,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 133886,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 133886,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 46844,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 300805,
+    "source_operation_counts": {
+      "ccx": 33008,
+      "cx": 2846,
+      "rccx": 133886,
+      "rccx_dg": 133886,
+      "x": 46844
+    },
+    "source_operations": 350470,
+    "source_qubits": 154
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 127,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 32592,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2339,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 136576,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 136576,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 47634,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 305443,
+    "source_operation_counts": {
+      "ccx": 32592,
+      "cx": 2339,
+      "rccx": 136576,
+      "rccx_dg": 136576,
+      "x": 47634
+    },
+    "source_operations": 355717,
+    "source_qubits": 157
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 7,
+    "maximum_mcx_controls": 7,
+    "modulus": 127,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 131265,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 10484,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 540924,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 540924,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 189176,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 1212607,
+    "source_operation_counts": {
+      "ccx": 131265,
+      "cx": 10484,
+      "mcx": 20,
+      "rccx": 540924,
+      "rccx_dg": 540924,
+      "x": 189176
+    },
+    "source_operations": 1412793,
+    "source_qubits": 193
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 51,
+    "direct_arity_verified": false,
+    "field_bits": 7,
+    "group_order": 109,
+    "inversion_schedule": "factorized",
+    "job_id": "p127_a2_b51_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 7,
+    "maximum_mcx_controls": 7,
+    "modulus": 127,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 65637,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5284,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 16,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 270462,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 270462,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 94698,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 606359,
+    "source_operation_counts": {
+      "ccx": 65637,
+      "cx": 5284,
+      "mcx": 34,
+      "rccx": 270462,
+      "rccx_dg": 270462,
+      "x": 94698
+    },
+    "source_operations": 706577,
+    "source_qubits": 178
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 13,
+    "maximum_mcx_controls": 13,
+    "modulus": 251,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 6326,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 6480,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 6834,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 8902,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 11710,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 10958,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 8014,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 7478,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 3838,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 2730,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 2210,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 2300,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 1280,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 93772,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 105099,
+    "source_operation_counts": {
+      "ccx": 6326,
+      "cx": 6480,
+      "mcx": 66254,
+      "x": 93772
+    },
+    "source_operations": 172832,
+    "source_qubits": 180
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 13,
+    "maximum_mcx_controls": 13,
+    "modulus": 251,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 5888,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5941,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 6536,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 8968,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 11818,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 11100,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 8202,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 7594,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 3916,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 2878,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 2374,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 2412,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 1280,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 96182,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 104723,
+    "source_operation_counts": {
+      "ccx": 5888,
+      "cx": 5941,
+      "mcx": 67078,
+      "x": 96182
+    },
+    "source_operations": 175089,
+    "source_qubits": 183
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 13,
+    "maximum_mcx_controls": 13,
+    "modulus": 251,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 24501,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 24972,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 26742,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 35742,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 47060,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 44116,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 32432,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 30156,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 15508,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 11216,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 9168,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 9424,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 5120,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 380152,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 419763,
+    "source_operation_counts": {
+      "ccx": 24501,
+      "cx": 24972,
+      "mcx": 266684,
+      "x": 380152
+    },
+    "source_operations": 696309,
+    "source_qubits": 223
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 13,
+    "maximum_mcx_controls": 13,
+    "modulus": 251,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 12255,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 12534,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 13388,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 17872,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 23532,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 22058,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 16216,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 15084,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 7754,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 5608,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 4584,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 4712,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 2560,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 190198,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 209941,
+    "source_operation_counts": {
+      "ccx": 12255,
+      "cx": 12534,
+      "mcx": 133368,
+      "x": 190198
+    },
+    "source_operations": 348355,
+    "source_qubits": 206
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 251,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 72580,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 6480,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 294214,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 294214,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 93772,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 662593,
+    "source_operation_counts": {
+      "ccx": 72580,
+      "cx": 6480,
+      "rccx": 294214,
+      "rccx_dg": 294214,
+      "x": 93772
+    },
+    "source_operations": 761260,
+    "source_qubits": 191
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 251,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 72966,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5941,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 300902,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 300902,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 96182,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 676097,
+    "source_operation_counts": {
+      "ccx": 72966,
+      "cx": 5941,
+      "rccx": 300902,
+      "rccx_dg": 300902,
+      "x": 96182
+    },
+    "source_operations": 776893,
+    "source_qubits": 194
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 251,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 291165,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 24972,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 1190232,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1190232,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 380152,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2677499,
+    "source_operation_counts": {
+      "ccx": 291165,
+      "cx": 24972,
+      "mcx": 20,
+      "rccx": 1190232,
+      "rccx_dg": 1190232,
+      "x": 380152
+    },
+    "source_operations": 3076773,
+    "source_qubits": 234
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 34,
+    "direct_arity_verified": false,
+    "field_bits": 8,
+    "group_order": 239,
+    "inversion_schedule": "factorized",
+    "job_id": "p251_a2_b34_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 251,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 145587,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 12534,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 18,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 595116,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 595116,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 190198,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 1338809,
+    "source_operation_counts": {
+      "ccx": 145587,
+      "cx": 12534,
+      "mcx": 36,
+      "rccx": 595116,
+      "rccx_dg": 595116,
+      "x": 190198
+    },
+    "source_operations": 1538587,
+    "source_qubits": 217
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 14,
+    "maximum_mcx_controls": 14,
+    "modulus": 257,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 23748,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 24208,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 21802,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 23440,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 24674,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 20610,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 17162,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 12664,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 8492,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 4244,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 2970,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 2342,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 1992,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 1296,
+        "name": "mcx",
+        "num_controls": 14,
+        "num_qubits": 15
+      },
+      {
+        "count": 100080,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 215915,
+    "source_operation_counts": {
+      "ccx": 23748,
+      "cx": 24208,
+      "mcx": 141688,
+      "x": 100080
+    },
+    "source_operations": 289724,
+    "source_qubits": 193
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 14,
+    "maximum_mcx_controls": 14,
+    "modulus": 257,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 23846,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 24179,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 21946,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 24222,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 25320,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 21274,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 17690,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 13066,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 8784,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 4356,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 3142,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 2490,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 2136,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 1296,
+        "name": "mcx",
+        "num_controls": 14,
+        "num_qubits": 15
+      },
+      {
+        "count": 102818,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 219333,
+    "source_operation_counts": {
+      "ccx": 23846,
+      "cx": 24179,
+      "mcx": 145722,
+      "x": 102818
+    },
+    "source_operations": 296565,
+    "source_qubits": 196
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 14,
+    "maximum_mcx_controls": 14,
+    "modulus": 257,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 95269,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 96920,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 87498,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 95326,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 99992,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 83768,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 69704,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 51460,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 34564,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 17200,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 12224,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 9664,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 8256,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 5184,
+        "name": "mcx",
+        "num_controls": 14,
+        "num_qubits": 15
+      },
+      {
+        "count": 406064,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 870623,
+    "source_operation_counts": {
+      "ccx": 95269,
+      "cx": 96920,
+      "mcx": 574840,
+      "x": 406064
+    },
+    "source_operations": 1173093,
+    "source_qubits": 240
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 14,
+    "maximum_mcx_controls": 14,
+    "modulus": 257,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 47639,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 48514,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 43768,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 47664,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 49998,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 41884,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 34852,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 25730,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 17288,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 8600,
+        "name": "mcx",
+        "num_controls": 10,
+        "num_qubits": 11
+      },
+      {
+        "count": 6112,
+        "name": "mcx",
+        "num_controls": 11,
+        "num_qubits": 12
+      },
+      {
+        "count": 4832,
+        "name": "mcx",
+        "num_controls": 12,
+        "num_qubits": 13
+      },
+      {
+        "count": 4128,
+        "name": "mcx",
+        "num_controls": 13,
+        "num_qubits": 14
+      },
+      {
+        "count": 2592,
+        "name": "mcx",
+        "num_controls": 14,
+        "num_qubits": 15
+      },
+      {
+        "count": 203166,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 435375,
+    "source_operation_counts": {
+      "ccx": 47639,
+      "cx": 48514,
+      "mcx": 287448,
+      "x": 203166
+    },
+    "source_operations": 586767,
+    "source_qubits": 221
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 257,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 165436,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 24208,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 567948,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 567948,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 100080,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 1314107,
+    "source_operation_counts": {
+      "ccx": 165436,
+      "cx": 24208,
+      "rccx": 567948,
+      "rccx_dg": 567948,
+      "x": 100080
+    },
+    "source_operations": 1425620,
+    "source_qubits": 205
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 257,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 169568,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 24179,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 586854,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 586854,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 102818,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 1356061,
+    "source_operation_counts": {
+      "ccx": 169568,
+      "cx": 24179,
+      "rccx": 586854,
+      "rccx_dg": 586854,
+      "x": 102818
+    },
+    "source_operations": 1470273,
+    "source_qubits": 208
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 9,
+    "maximum_mcx_controls": 9,
+    "modulus": 257,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 670089,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 96920,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 2309604,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2309604,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 406064,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 5340463,
+    "source_operation_counts": {
+      "ccx": 670089,
+      "cx": 96920,
+      "mcx": 20,
+      "rccx": 2309604,
+      "rccx_dg": 2309604,
+      "x": 406064
+    },
+    "source_operations": 5792301,
+    "source_qubits": 252
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 2,
+    "curve_b": 18,
+    "direct_arity_verified": false,
+    "field_bits": 9,
+    "group_order": 269,
+    "inversion_schedule": "factorized",
+    "job_id": "p257_a2_b18_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 9,
+    "maximum_mcx_controls": 9,
+    "modulus": 257,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 335049,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 48514,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 20,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 12,
+        "name": "mcx",
+        "num_controls": 9,
+        "num_qubits": 10
+      },
+      {
+        "count": 1154802,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1154802,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 203166,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2670295,
+    "source_operation_counts": {
+      "ccx": 335049,
+      "cx": 48514,
+      "mcx": 38,
+      "rccx": 1154802,
+      "rccx_dg": 1154802,
+      "x": 203166
+    },
+    "source_operations": 2896371,
+    "source_qubits": 233
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_exact_mcx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 460,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 514,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 478,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 188,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 234,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 190,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 126,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 72,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2628,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2939,
+    "source_operation_counts": {
+      "ccx": 460,
+      "cx": 514,
+      "mcx": 1288,
+      "x": 2628
+    },
+    "source_operations": 4890,
+    "source_qubits": 46
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_exact_mcx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 384,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 407,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 440,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 192,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 270,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 218,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 138,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 72,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 2586,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 2633,
+    "source_operation_counts": {
+      "ccx": 384,
+      "cx": 407,
+      "mcx": 1330,
+      "x": 2586
+    },
+    "source_operations": 4707,
+    "source_qubits": 49
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_exact_mcx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1721,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1892,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 1850,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 762,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 1012,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 816,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 528,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 288,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 10552,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 11223,
+    "source_operation_counts": {
+      "ccx": 1721,
+      "cx": 1892,
+      "mcx": 5256,
+      "x": 10552
+    },
+    "source_operations": 19421,
+    "source_qubits": 69
+  },
+  {
+    "architecture": "exact_mcx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_exact_mcx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 8,
+    "maximum_mcx_controls": 8,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 865,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 964,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 938,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 382,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 508,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 408,
+        "name": "mcx",
+        "num_controls": 6,
+        "num_qubits": 7
+      },
+      {
+        "count": 264,
+        "name": "mcx",
+        "num_controls": 7,
+        "num_qubits": 8
+      },
+      {
+        "count": 144,
+        "name": "mcx",
+        "num_controls": 8,
+        "num_qubits": 9
+      },
+      {
+        "count": 5338,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 5651,
+    "source_operation_counts": {
+      "ccx": 865,
+      "cx": 964,
+      "mcx": 2644,
+      "x": 5338
+    },
+    "source_operations": 9811,
+    "source_qubits": 62
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "coordinate_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_clean_rccx_factorized_general_addition_coordinate_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 7,
+    "operation": "general_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1748,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 514,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3378,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3378,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2628,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 8751,
+    "source_operation_counts": {
+      "ccx": 1748,
+      "cx": 514,
+      "rccx": 3378,
+      "rccx_dg": 3378,
+      "x": 2628
+    },
+    "source_operations": 11646,
+    "source_qubits": 52
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "doubling_kernel",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_clean_rccx_factorized_point_doubling_doubling_kernel",
+    "maximum_controls": 2,
+    "maximum_mcx_controls": 0,
+    "modulus": 7,
+    "operation": "point_doubling",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 1714,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 407,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 3628,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 3628,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 2586,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 9083,
+    "source_operation_counts": {
+      "ccx": 1714,
+      "cx": 407,
+      "rccx": 3628,
+      "rccx_dg": 3628,
+      "x": 2586
+    },
+    "source_operations": 11963,
+    "source_qubits": 55
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "candidate_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_clean_rccx_factorized_complete_addition_candidate_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 6957,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 1892,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 14,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 14012,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 14012,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 10552,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 35747,
+    "source_operation_counts": {
+      "ccx": 6957,
+      "cx": 1892,
+      "mcx": 20,
+      "rccx": 14012,
+      "rccx_dg": 14012,
+      "x": 10552
+    },
+    "source_operations": 47445,
+    "source_qubits": 75
+  },
+  {
+    "architecture": "clean_rccx",
+    "composition": "controlled_copy",
+    "count_method": "verified_component_arity_composition",
+    "curve_a": 1,
+    "curve_b": 0,
+    "direct_arity_verified": false,
+    "field_bits": 3,
+    "group_order": 8,
+    "inversion_schedule": "factorized",
+    "job_id": "p7_a1_b0_clean_rccx_factorized_complete_addition_controlled_copy",
+    "maximum_controls": 5,
+    "maximum_mcx_controls": 5,
+    "modulus": 7,
+    "operation": "complete_addition",
+    "previous_source_counts_verified": true,
+    "signature_counts": [
+      {
+        "count": 3483,
+        "name": "ccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 964,
+        "name": "cx",
+        "num_controls": 1,
+        "num_qubits": 2
+      },
+      {
+        "count": 20,
+        "name": "mcx",
+        "num_controls": 3,
+        "num_qubits": 4
+      },
+      {
+        "count": 2,
+        "name": "mcx",
+        "num_controls": 4,
+        "num_qubits": 5
+      },
+      {
+        "count": 4,
+        "name": "mcx",
+        "num_controls": 5,
+        "num_qubits": 6
+      },
+      {
+        "count": 7006,
+        "name": "rccx",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 7006,
+        "name": "rccx_dg",
+        "num_controls": 2,
+        "num_qubits": 3
+      },
+      {
+        "count": 5338,
+        "name": "x",
+        "num_controls": 0,
+        "num_qubits": 1
+      }
+    ],
+    "source_depth_upper_bound": 17913,
+    "source_operation_counts": {
+      "ccx": 3483,
+      "cx": 964,
+      "mcx": 26,
+      "rccx": 7006,
+      "rccx_dg": 7006,
+      "x": 5338
+    },
+    "source_operations": 23823,
+    "source_qubits": 68
+  }
+]

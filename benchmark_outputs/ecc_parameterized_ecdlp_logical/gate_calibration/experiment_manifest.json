@@ -1,0 +1,33 @@
+{
+  "configuration_count": 54,
+  "exhaustive_source_qubits": 8,
+  "experiment": "ecc_parameterized_logical_gate_calibration",
+  "limitations": [
+    "Closed-control reversible arithmetic gates",
+    "Exact isolated lowered gate definitions",
+    "No inter-gate cancellation or optimization",
+    "Larger gates validated on deterministic basis samples",
+    "T-depth composition uses fixed-decomposition bounds",
+    "Clean lowering ancillas reused compositionally",
+    "No physical fault-tolerant resource estimation"
+  ],
+  "maximum_controls": 24,
+  "mcx_policies": [
+    "ccx_chain",
+    "rccx_chain"
+  ],
+  "output_sha256": {
+    "gate_calibration.csv": "b3ad45f9f7518f6c64a54eaeda60cd0b8c1769e1b1f69ffc5375ab805b02c613",
+    "gate_calibration.json": "9550c667daf01a148dcf6485803d8051ae3f4ec160159a45e118ffc42a1170a1"
+  },
+  "qiskit_version": "2.1.2",
+  "schema_version": 1,
+  "source_sha256": {
+    "arithmetic_validation.py": "656e9a05970ebfc19e1dca34d608da091d4cafe799a5627b15c32bef287db404",
+    "benchmark_fault_tolerant.py": "c0b3ff953ee07e5afcfe5ef8985a498a03f9d48ba368ce8627223897b04176db",
+    "consolidate_ecc_ecdlp_resources.py": "22b6331a55344ac6e67987e84cc15bcc70f49cb685a5fda75838a331290ff798",
+    "ecc_parameterized_gate_accounting.py": "77d6543b371e36429407ca91867ab88501d62cf905a252018d05fdfea80668a6",
+    "ecc_parameterized_logical_resources.py": "f530e2b93c9f0bb517ec63114ac30d2e2d896c084ab74544053739954835459e",
+    "src/q8s/runtime/qprov/fault_tolerant_resources.py": "2480756833f7074025ac226051df92dcf748c5ab2f8da6ab241f8ab9754997b8"
+  }
+}

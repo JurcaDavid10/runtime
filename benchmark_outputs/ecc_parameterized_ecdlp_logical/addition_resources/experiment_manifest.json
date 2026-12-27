@@ -1,0 +1,79 @@
+{
+  "configuration_counts": {
+    "arity_resources": 80,
+    "logical_resources": 160
+  },
+  "direct_arity_check_count": 4,
+  "experiment": "ecc_parameterized_addition_logical",
+  "input_sha256": {
+    "benchmark_outputs/ecc_parameterized_complete_addition/source/composition_comparisons.csv": "a62fe724994fd7fd1aaaeadc956f5bfcf5e25f5775ea69e38c636381de039356",
+    "benchmark_outputs/ecc_parameterized_complete_addition/source/composition_comparisons.json": "7eee6e22210128394cc912cefe1e222eb638e3d2a5727eb526892fe67a990806",
+    "benchmark_outputs/ecc_parameterized_complete_addition/source/experiment_manifest.json": "f1c8a0bc46adbcb75d4653dab140bd1a361684afb2962bb58cb3f9c567044c71",
+    "benchmark_outputs/ecc_parameterized_complete_addition/source/source_resources.csv": "8094e6831c3006385f9b057f4a38b3cfb86cc3911f3a33e4561bbb2b51531eb0",
+    "benchmark_outputs/ecc_parameterized_complete_addition/source/source_resources.json": "0d1ca8c3d7a764ffc921f01e77dc78f238528de214a990e4dea1d411654d0ffa",
+    "benchmark_outputs/ecc_parameterized_ecdlp_logical/gate_calibration/experiment_manifest.json": "a2287a66365d3b68b2150ba4a0462787b9ef653726c65ff2658bcc4931dbcdab",
+    "benchmark_outputs/ecc_parameterized_ecdlp_logical/gate_calibration/gate_calibration.csv": "b3ad45f9f7518f6c64a54eaeda60cd0b8c1769e1b1f69ffc5375ab805b02c613",
+    "benchmark_outputs/ecc_parameterized_ecdlp_logical/gate_calibration/gate_calibration.json": "9550c667daf01a148dcf6485803d8051ae3f4ec160159a45e118ffc42a1170a1",
+    "benchmark_outputs/ecc_parameterized_point_doubling/source/experiment_manifest.json": "cc658f9f87723fd2a1a6dc34ebb306dc8618c98d3d7bd5567ae32b2a722580ec",
+    "benchmark_outputs/ecc_parameterized_point_doubling/source/source_resources.csv": "948fa17a3fbccc918179bd63661e48202dbaed16d5176e6d57421f59a40d7624",
+    "benchmark_outputs/ecc_parameterized_point_doubling/source/source_resources.json": "14dc1b3cfbec1e1bb6489e9df81ad5cf7f08fd034f08f91fd843b3d8440b249f",
+    "benchmark_outputs/ecc_parameterized_point_predicates/source/experiment_manifest.json": "ff4b84b4484409491acd3126b20d0af0f5c7d8d1d7c280da8fcec1e2fdceeb14",
+    "benchmark_outputs/ecc_parameterized_point_predicates/source/source_resources.csv": "c167f484690151dac971b80432a137cf0bfc9cc5fa731411382ab55ffbe88a31",
+    "benchmark_outputs/ecc_parameterized_point_predicates/source/source_resources.json": "f77b8f207d3a549fa8873111978f600a7f9f4d260a5b0ee0463edc7f964f4b0d"
+  },
+  "inversion_schedule": "factorized",
+  "limitations": [
+    "Toy prime-field elliptic curves",
+    "Factorized inversion schedule only",
+    "Clifford-T counts for fixed unsimplified decompositions",
+    "Reusable clean lowering ancillas",
+    "T-depth reported as compositional bounds",
+    "No full-circuit compiler optimization",
+    "No physical fault-tolerant overhead",
+    "Nonfunctional markers used only for source accounting",
+    "Direct complete-circuit arity checks limited to F5"
+  ],
+  "maximum_logical_qubits": 259,
+  "maximum_observed_controls": 14,
+  "mcx_policies": [
+    "ccx_chain",
+    "rccx_chain"
+  ],
+  "output_sha256": {
+    "arity_resources.csv": "9d6e1ba4630fcdb91332009261d49fca9ee0ce3f88aaa77fc6857a0c462c6eb8",
+    "arity_resources.json": "49757f6a1325fdd87b800a470d943d6673cf63db6971b9c515dd37912aecc33e",
+    "logical_resources.csv": "fe5d93031f7510a41a87e654612bcf88f1a3d662d5a79dbc33f3fdc6e85decc8",
+    "logical_resources.json": "d8a81167e3e793179ed6e0642d0c3c725fe669fa35fdd5d3836a2cbae8b4a37f"
+  },
+  "python_version": "3.10.22",
+  "qiskit_version": "2.1.2",
+  "schema_version": 1,
+  "source_sha256": {
+    "arithmetic_validation.py": "656e9a05970ebfc19e1dca34d608da091d4cafe799a5627b15c32bef287db404",
+    "benchmark_ecc_parameterized_addition_logical.py": "c6a089609a1a44faf36a375a4c847fbc2a365455bb22949d99e905c93dfb0133",
+    "benchmark_ecc_parameterized_complete_addition.py": "6da0662aeba23c077185378550344de94cde1825152b62f32ac6eb2a5aa53080",
+    "benchmark_ecc_parameterized_point_doubling.py": "cf4d8b56d6a385810b17112f04ad71ca38c1e72fc6860179978834b711a0fba9",
+    "benchmark_ecc_parameterized_point_predicates.py": "8a94b5948153368f85a2b1ccf0c01e05356edfafa701c430ebb753c9fb5edbdf",
+    "benchmark_fault_tolerant.py": "c0b3ff953ee07e5afcfe5ef8985a498a03f9d48ba368ce8627223897b04176db",
+    "benchmark_memory_guard.py": "790271ea5e8a820eaedb57dbc8de2e217bc1bcc92a7cc2210395a79c57529673",
+    "consolidate_ecc_ecdlp_resources.py": "22b6331a55344ac6e67987e84cc15bcc70f49cb685a5fda75838a331290ff798",
+    "ecc_parameterized_addition_guarded.py": "f1ddc2fb18dc9716c4c53a0b0b2f10da6b7d76f2693a82e35620b79c70500b48",
+    "ecc_parameterized_addition_source_accounting.py": "185bb64588606daa974f59908332606bb36368808e72d4a63c0b948907d96adc",
+    "ecc_parameterized_case_selection.py": "7912c0e9163b41d55dfb4b95153941daad75a4faaae9133c0426e62c99fc3b46",
+    "ecc_parameterized_complete_addition.py": "df0a56c81406325e875e7335d08b1fa912f045d94f41bb071700c91303da39d8",
+    "ecc_parameterized_curve_selection.py": "03107d0a1c6336fac6496c4707d865de27a85001d9434ac90deb164f128fbdd4",
+    "ecc_parameterized_gate_accounting.py": "77d6543b371e36429407ca91867ab88501d62cf905a252018d05fdfea80668a6",
+    "ecc_parameterized_logical_resources.py": "f530e2b93c9f0bb517ec63114ac30d2e2d896c084ab74544053739954835459e",
+    "ecc_parameterized_point_addition.py": "33ae38bc2861c347551b6e967fa5dcf8669bba7806d4d356b3537585ea78efae",
+    "ecc_parameterized_point_doubling.py": "01bdc211b5907a5682d12adccbe8787b0980b54b279edc1fa970c81cf8bc91e7",
+    "ecc_parameterized_point_encoding.py": "710539013f7758649442f5c9ab5df9a5e91e85b22262efe0bea08156587f052a",
+    "ecc_parameterized_point_validity.py": "df498fa4a7d409e9354faf9136ba08fce31fd5c687b45f629cb384a1d3672be3",
+    "ecc_parameterized_reference.py": "c659c36c5393af920fcb817070706b326dd2be0fc28d207e1aa8f11117fbd690",
+    "ecc_point_encoding.py": "74d6ef1ca21e2ae835c245af9ca04d55134e190274ef882a5c9d99b9ff32f3bb",
+    "ecc_reference.py": "c6744753b7e9634b82a012f108e4ada36fe47861ceffec73abc85648304ceb69",
+    "parameterized_modular_arithmetic.py": "c52a00ddea0760b4db0f67771364a5cef09d1acc862be76eba18759751361c08",
+    "parameterized_modular_inversion.py": "90f95a5061769c0621fa4ab51168f8d20efc2bf63ef390d8ad4b06c9a3ea17e5",
+    "parameterized_modular_products.py": "6f82c5d40ecfda9d335e29532baca5d844b7910d900c794ae01e4a8efdb5b4ba",
+    "src/q8s/runtime/qprov/fault_tolerant_resources.py": "2480756833f7074025ac226051df92dcf748c5ab2f8da6ab241f8ab9754997b8"
+  }
+}

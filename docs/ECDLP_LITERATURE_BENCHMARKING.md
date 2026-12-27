@@ -885,3 +885,162 @@ The reusable ingestion layer validates complete datasets,
 rejects conflicting and duplicate observations, preserves
 existing records, and performs atomic dataset replacement
 under the single-writer assumption.
+
+## 20. Verified physical and active-volume literature extraction
+
+### 20.1 Webber et al. (2022)
+
+Source edition: arXiv:2108.12371v3.
+
+Evidence: Section 3.2, Figure 2, pages 13-14.
+
+Four directly reported physical qubit estimates are extracted
+for the modelled 256-bit ECDLP workload.
+
+| Maximum runtime | Physical error rate | Physical qubits |
+| --- | ---: | ---: |
+| 10 minutes | 1e-3 | 1.9 billion |
+| 1 hour | 1e-3 | 317 million |
+| 1 day | 1e-3 | 13 million |
+| 1 hour | 1e-4 | 33 million |
+
+All four configurations use a one-microsecond code cycle.
+
+The observations retain the authors' surface-code model,
+AutoCCZ factory assumptions, logical resource inputs,
+reaction-time model, and physical error assumptions.
+
+The maximum runtime values are stored as scenario constraints
+rather than measured execution durations.
+
+The AutoCCZ estimation methodology is classified as heuristic
+rather than a certified circuit-independent upper bound.
+
+The adopted logical resource inputs are linked to the
+depth-optimized Haner 2020 resource estimates.
+
+No independent curve-specific equivalence or ECDLP recovery
+probability is inferred.
+
+Only directly reported physical qubit estimates are admitted.
+Approximate coordinates obtained by graph digitization and
+secondary comparisons are excluded.
+
+### 20.2 Litinski (2023)
+
+Source edition: arXiv:2306.08585v1.
+
+Evidence: Figures 1 and 2, Sections 2.1-2.3.
+
+The extraction covers three architecture configurations:
+
+- Baseline architecture with two-dimensional local connectivity.
+- Active-volume architecture with one simultaneous instance.
+- Active-volume architecture with four simultaneous instances.
+
+Fourteen hardware scenarios are included across superconducting
+qubits, trapped ions, and photonic fusion-based architectures.
+
+The extraction contains 24 observations:
+
+| Resource metric | Observations |
+| --- | ---: |
+| Logical device qubits | 3 |
+| Amortized Toffoli count | 1 |
+| Total physical qubits | 6 |
+| Amortized quantum time per result | 14 |
+
+Logical device capacity is distinguished from the logical width
+of an independently constructed quantum circuit.
+
+Device footprints are retained for the complete configured
+device and are not divided by the number of parallel results.
+
+Time-per-result observations are classified as amortized
+quantum computation estimates.
+
+They do not represent measured execution durations,
+initial-result latency, or complete classical and quantum
+end-to-end processing time.
+
+The unadjusted published Toffoli count is retained without
+applying the separate runtime overhead adjustment.
+
+The six potentially reaction-limited timing estimates marked
+in Figure 1 retain explicit reaction-limit qualifications.
+
+The physical error assumption is represented as a fraction
+of the surface-code threshold. It is not interpreted as an
+absolute physical error probability.
+
+Photonic resource-state generation rates are preserved as
+hardware metadata. They are not converted into physical qubit
+counts.
+
+Asymptotic expressions and unsupported active-volume resource
+metrics remain outside the current observation extraction scope.
+
+### 20.3 Cross-model scientific comparability
+
+The Webber and Litinski studies employ distinct physical
+resource estimation models and operational assumptions.
+
+Webber reports heuristic AutoCCZ space-time trade-offs under
+specified runtime constraints.
+
+Litinski reports conditional device footprints and amortized
+per-result costs under baseline and active-volume architectures.
+
+Neither model is assumed to be equivalent to the serial
+surface-code scenario model developed within QARW.
+
+Direct cross-model quantitative comparisons require separately
+reviewed equivalence of resource definitions, workload,
+execution scope, and physical assumptions.
+
+The current comparison framework therefore retains unmatched
+configurations as contextual comparisons.
+
+Document edition and evidence locations have been reviewed.
+Independent document-byte hashes remain unavailable.
+
+### 20.4 Cumulative extraction validation
+
+| Source | Logical | Physical | Total |
+| --- | ---: | ---: | ---: |
+| Roetteler 2017 | 21 | 0 | 21 |
+| Haner 2020 | 45 | 0 | 45 |
+| Webber 2022 | 0 | 4 | 4 |
+| Litinski 2023 | 4 | 20 | 24 |
+| Total | 70 | 24 | 94 |
+
+| Validation | Result |
+| --- | ---: |
+| Source-reviewed observations | 94 |
+| Pending observations | 0 |
+| Webber targeted tests passed | 10 |
+| Litinski targeted tests passed | 12 |
+| Complete literature regression tests passed | 157 |
+| Subtests passed | 18 |
+| Failed tests | 0 |
+| Webber repeat observations skipped | 4 |
+| Litinski repeat observations skipped | 24 |
+| Duplicate observations created | 0 |
+
+Registry SHA-256:
+
+2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f
+
+Webber extraction checkpoint SHA-256:
+
+803dd56cdba935f4d46065323ca1a96f837322f48585f5a753c34e831cbcf19b
+
+Consolidated observation dataset SHA-256:
+
+136e624908e42cd0cd21a5fc3ed6b1a8a604b7e3a0afcaaa75baa0bc317385a5
+
+All previously admitted observations have been preserved.
+
+Repeated ingestion is idempotent and reproduces the same
+dataset SHA-256 at each extraction checkpoint.
+

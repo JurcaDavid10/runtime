@@ -3638,6 +3638,1880 @@
         "The numeric expression preserves reported precision and does not establish exact gate counts.",
         "No certified recovery probability or repeated-execution cost is inferred."
       ]
+    },
+    {
+      "observation_id": "webber_2022_ten_minutes_p1e3_total_physical_qubits",
+      "source_id": "webber_2022",
+      "edition_identifier": "2108.12371v3",
+      "scenario_id": "webber_2022_ten_minutes_p1e3",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "webber_2022_physical_qubit_footprint",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "webber_2022_clifford_t_autoccz",
+        "component_id": null,
+        "physical_assumption_id": "webber_2022_ten_minutes_p1e3",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.9 billion",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "1.9e9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2108.12371v3",
+        "locator": "Section 3.2, Figure 2A discussion, page 13",
+        "document_url": "https://arxiv.org/pdf/2108.12371",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "maximum_runtime_label": "10 minutes",
+        "maximum_runtime_seconds": "600",
+        "runtime_semantics": "maximum_runtime_constraint",
+        "physical_error_rate": "1e-3",
+        "code_cycle_time_microseconds": "1",
+        "reaction_time_model": "code_cycle_time / 4 + 10 microseconds",
+        "abstract_reaction_time_microseconds": "10",
+        "error_correction_code": "surface_code",
+        "physical_noise_model": "random_pauli_error",
+        "factory_model": "autoccz",
+        "parallelization_model": "heuristic_autoccz_space_time_tradeoff",
+        "reported_output_error": "approximately 0.06",
+        "topological_error_budget": "less than 0.01",
+        "distillation_error_budget": "less than 0.05",
+        "logical_resource_source": "haner_2020",
+        "logical_resource_reference": "haner_2020_p256_low_d",
+        "input_logical_qubits": "2871",
+        "input_t_count": "5.76e9",
+        "input_measurement_depth": "1.88e7",
+        "recovery_probability": null,
+        "data_code_distance": null,
+        "factory_count": null
+      },
+      "notes": [
+        "Published physical resource estimate under an assumed fault-tolerant model.",
+        "The maximum runtime is a scenario constraint, not a measured runtime.",
+        "AutoCCZ resource estimates are heuristic and are not certified upper bounds for arbitrary circuits.",
+        "The authors use rounded logical resource inputs from the depth optimized Haner 2020 estimates.",
+        "Curve-specific circuit equivalence is not independently established.",
+        "The abstract states a reaction time of 10 microseconds, while Figure 2 specifies a code-cycle-dependent reaction-time model.",
+        "The reported output error and error budgets do not establish an ECDLP recovery probability.",
+        "No executed hardware measurement, repeated-execution cost, or physical space-time volume is inferred."
+      ]
+    },
+    {
+      "observation_id": "webber_2022_one_hour_p1e3_total_physical_qubits",
+      "source_id": "webber_2022",
+      "edition_identifier": "2108.12371v3",
+      "scenario_id": "webber_2022_one_hour_p1e3",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "webber_2022_physical_qubit_footprint",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "webber_2022_clifford_t_autoccz",
+        "component_id": null,
+        "physical_assumption_id": "webber_2022_one_hour_p1e3",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "317 million",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "317e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2108.12371v3",
+        "locator": "Section 3.2, Figure 2A discussion, page 13",
+        "document_url": "https://arxiv.org/pdf/2108.12371",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "maximum_runtime_label": "1 hour",
+        "maximum_runtime_seconds": "3600",
+        "runtime_semantics": "maximum_runtime_constraint",
+        "physical_error_rate": "1e-3",
+        "code_cycle_time_microseconds": "1",
+        "reaction_time_model": "code_cycle_time / 4 + 10 microseconds",
+        "abstract_reaction_time_microseconds": "10",
+        "error_correction_code": "surface_code",
+        "physical_noise_model": "random_pauli_error",
+        "factory_model": "autoccz",
+        "parallelization_model": "heuristic_autoccz_space_time_tradeoff",
+        "reported_output_error": "approximately 0.06",
+        "topological_error_budget": "less than 0.01",
+        "distillation_error_budget": "less than 0.05",
+        "logical_resource_source": "haner_2020",
+        "logical_resource_reference": "haner_2020_p256_low_d",
+        "input_logical_qubits": "2871",
+        "input_t_count": "5.76e9",
+        "input_measurement_depth": "1.88e7",
+        "recovery_probability": null,
+        "data_code_distance": null,
+        "factory_count": null
+      },
+      "notes": [
+        "Published physical resource estimate under an assumed fault-tolerant model.",
+        "The maximum runtime is a scenario constraint, not a measured runtime.",
+        "AutoCCZ resource estimates are heuristic and are not certified upper bounds for arbitrary circuits.",
+        "The authors use rounded logical resource inputs from the depth optimized Haner 2020 estimates.",
+        "Curve-specific circuit equivalence is not independently established.",
+        "The abstract states a reaction time of 10 microseconds, while Figure 2 specifies a code-cycle-dependent reaction-time model.",
+        "The reported output error and error budgets do not establish an ECDLP recovery probability.",
+        "No executed hardware measurement, repeated-execution cost, or physical space-time volume is inferred."
+      ]
+    },
+    {
+      "observation_id": "webber_2022_one_day_p1e3_total_physical_qubits",
+      "source_id": "webber_2022",
+      "edition_identifier": "2108.12371v3",
+      "scenario_id": "webber_2022_one_day_p1e3",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "webber_2022_physical_qubit_footprint",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "webber_2022_clifford_t_autoccz",
+        "component_id": null,
+        "physical_assumption_id": "webber_2022_one_day_p1e3",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "13 million",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "13e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2108.12371v3",
+        "locator": "Section 3.2, Figure 2A discussion, page 13",
+        "document_url": "https://arxiv.org/pdf/2108.12371",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "maximum_runtime_label": "1 day",
+        "maximum_runtime_seconds": "86400",
+        "runtime_semantics": "maximum_runtime_constraint",
+        "physical_error_rate": "1e-3",
+        "code_cycle_time_microseconds": "1",
+        "reaction_time_model": "code_cycle_time / 4 + 10 microseconds",
+        "abstract_reaction_time_microseconds": "10",
+        "error_correction_code": "surface_code",
+        "physical_noise_model": "random_pauli_error",
+        "factory_model": "autoccz",
+        "parallelization_model": "heuristic_autoccz_space_time_tradeoff",
+        "reported_output_error": "approximately 0.06",
+        "topological_error_budget": "less than 0.01",
+        "distillation_error_budget": "less than 0.05",
+        "logical_resource_source": "haner_2020",
+        "logical_resource_reference": "haner_2020_p256_low_d",
+        "input_logical_qubits": "2871",
+        "input_t_count": "5.76e9",
+        "input_measurement_depth": "1.88e7",
+        "recovery_probability": null,
+        "data_code_distance": null,
+        "factory_count": null
+      },
+      "notes": [
+        "Published physical resource estimate under an assumed fault-tolerant model.",
+        "The maximum runtime is a scenario constraint, not a measured runtime.",
+        "AutoCCZ resource estimates are heuristic and are not certified upper bounds for arbitrary circuits.",
+        "The authors use rounded logical resource inputs from the depth optimized Haner 2020 estimates.",
+        "Curve-specific circuit equivalence is not independently established.",
+        "The abstract states a reaction time of 10 microseconds, while Figure 2 specifies a code-cycle-dependent reaction-time model.",
+        "The reported output error and error budgets do not establish an ECDLP recovery probability.",
+        "No executed hardware measurement, repeated-execution cost, or physical space-time volume is inferred."
+      ]
+    },
+    {
+      "observation_id": "webber_2022_one_hour_p1e4_total_physical_qubits",
+      "source_id": "webber_2022",
+      "edition_identifier": "2108.12371v3",
+      "scenario_id": "webber_2022_one_hour_p1e4",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "webber_2022_physical_qubit_footprint",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "webber_2022_clifford_t_autoccz",
+        "component_id": null,
+        "physical_assumption_id": "webber_2022_one_hour_p1e4",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "33 million",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "33e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2108.12371v3",
+        "locator": "Section 3.2, Figure 2B discussion, page 14",
+        "document_url": "https://arxiv.org/pdf/2108.12371",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "maximum_runtime_label": "1 hour",
+        "maximum_runtime_seconds": "3600",
+        "runtime_semantics": "maximum_runtime_constraint",
+        "physical_error_rate": "1e-4",
+        "code_cycle_time_microseconds": "1",
+        "reaction_time_model": "code_cycle_time / 4 + 10 microseconds",
+        "abstract_reaction_time_microseconds": "10",
+        "error_correction_code": "surface_code",
+        "physical_noise_model": "random_pauli_error",
+        "factory_model": "autoccz",
+        "parallelization_model": "heuristic_autoccz_space_time_tradeoff",
+        "reported_output_error": "approximately 0.06",
+        "topological_error_budget": "less than 0.01",
+        "distillation_error_budget": "less than 0.05",
+        "logical_resource_source": "haner_2020",
+        "logical_resource_reference": "haner_2020_p256_low_d",
+        "input_logical_qubits": "2871",
+        "input_t_count": "5.76e9",
+        "input_measurement_depth": "1.88e7",
+        "recovery_probability": null,
+        "data_code_distance": null,
+        "factory_count": null
+      },
+      "notes": [
+        "Published physical resource estimate under an assumed fault-tolerant model.",
+        "The maximum runtime is a scenario constraint, not a measured runtime.",
+        "AutoCCZ resource estimates are heuristic and are not certified upper bounds for arbitrary circuits.",
+        "The authors use rounded logical resource inputs from the depth optimized Haner 2020 estimates.",
+        "Curve-specific circuit equivalence is not independently established.",
+        "The abstract states a reaction time of 10 microseconds, while Figure 2 specifies a code-cycle-dependent reaction-time model.",
+        "The reported output error and error budgets do not establish an ECDLP recovery probability.",
+        "No executed hardware measurement, repeated-execution cost, or physical space-time volume is inferred."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_baseline_logical_logical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_baseline_logical",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "litinski_2023_total_logical_device_capacity",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6000",
+        "source_unit_label": "logical device qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "6000"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; Figure 2, page 3; baseline architecture",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "baseline",
+        "connectivity": "two_dimensional_local",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Total logical device capacity, including memory and additional logical resources.",
+        "This is not the logical width of an independently constructed circuit.",
+        "The author uses an estimated logical memory requirement."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_logical_logical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_logical",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "litinski_2023_total_logical_device_capacity",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6000",
+        "source_unit_label": "logical device qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "6000"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; Figure 2, page 3; active_single architecture",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Total logical device capacity, including memory and additional logical resources.",
+        "This is not the logical width of an independently constructed circuit.",
+        "The author uses an estimated logical memory requirement."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_logical_logical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_logical",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "litinski_2023_total_logical_device_capacity",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "24000",
+        "source_unit_label": "logical device qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "24000"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; Figure 2, page 3; active_parallel4 architecture",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Total logical device capacity, including memory and additional logical resources.",
+        "This is not the logical width of an independently constructed circuit.",
+        "The author uses an estimated logical memory requirement."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_baseline_logical_toffoli_count",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_baseline_logical",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "litinski_2023_unadjusted_toffoli_count_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "109 million",
+        "source_unit_label": "Toffoli gates per key",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "109e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Section 2.1, page 10",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "baseline",
+        "connectivity": "two_dimensional_local",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "amortization_basis": "reported_gate_count_per_key_before_runtime_adjustment",
+        "runtime_overhead_factor": "10/9"
+      },
+      "notes": [
+        "Published base Toffoli count per key.",
+        "The separately described 10/9 runtime overhead adjustment is not applied to this stored value.",
+        "Amortized resource estimate rather than an independently counted full single-execution circuit."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_baseline_superconducting_1us_total_physical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_baseline_superconducting_1us",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "litinski_2023_physical_device_footprint",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_baseline_superconducting_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "9.4 million",
+        "source_unit_label": "physical device qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "9.4e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; baseline; superconducting; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "baseline",
+        "connectivity": "two_dimensional_local",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "28",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Total device footprint for the reported number of simultaneous algorithm instances.",
+        "Physical qubits are not divided by the number of results.",
+        "Conditional surface-code resource estimate."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_baseline_superconducting_1us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_baseline_superconducting_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_baseline_superconducting_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.8 hours",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "hours",
+        "relation": "approx",
+        "values": [
+          "3.8"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; baseline; superconducting; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "baseline",
+        "connectivity": "two_dimensional_local",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "28",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_baseline_trapped_ions_1000us_total_physical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_baseline_trapped_ions_1000us",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "litinski_2023_physical_device_footprint",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_baseline_trapped_ions_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "9.4 million",
+        "source_unit_label": "physical device qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "9.4e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; baseline; trapped_ions; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "baseline",
+        "connectivity": "two_dimensional_local",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "trapped_ions",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "28",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Total device footprint for the reported number of simultaneous algorithm instances.",
+        "Physical qubits are not divided by the number of results.",
+        "Conditional surface-code resource estimate."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_baseline_trapped_ions_1000us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_baseline_trapped_ions_1000us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_baseline_trapped_ions_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "160 days",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "160"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; baseline; trapped_ions; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "baseline",
+        "connectivity": "two_dimensional_local",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "trapped_ions",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "28",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_superconducting_1us_total_physical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_superconducting_1us",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "litinski_2023_physical_device_footprint",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_superconducting_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6.9 million",
+        "source_unit_label": "physical device qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "6.9e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; superconducting; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Total device footprint for the reported number of simultaneous algorithm instances.",
+        "Physical qubits are not divided by the number of results.",
+        "Conditional surface-code resource estimate."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_superconducting_1us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_superconducting_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_superconducting_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "58 seconds",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "58"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; superconducting; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Marked potentially reaction-limited in Figure 1. Additional reaction-time or depth improvements may be required."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_trapped_ions_1000us_total_physical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_trapped_ions_1000us",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "litinski_2023_physical_device_footprint",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_trapped_ions_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6.9 million",
+        "source_unit_label": "physical device qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "6.9e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; trapped_ions; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "trapped_ions",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Total device footprint for the reported number of simultaneous algorithm instances.",
+        "Physical qubits are not divided by the number of results.",
+        "Conditional surface-code resource estimate."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_trapped_ions_1000us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_trapped_ions_1000us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_trapped_ions_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "16 hours",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "hours",
+        "relation": "approx",
+        "values": [
+          "16"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; trapped_ions; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "trapped_ions",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_photonic_1us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_photonic_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_photonic_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "58 seconds",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "58"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; photonic; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "3.5 THz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Marked potentially reaction-limited in Figure 1. Additional reaction-time or depth improvements may be required.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_photonic_10us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_photonic_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_photonic_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "9.7 minutes",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "9.7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; photonic; 10 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "10",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "350 GHz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Marked potentially reaction-limited in Figure 1. Additional reaction-time or depth improvements may be required.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_photonic_100us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_photonic_100us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_photonic_100us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.6 hours",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "hours",
+        "relation": "approx",
+        "values": [
+          "1.6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; photonic; 100 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "100",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "35 GHz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_single_photonic_1000us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_single_photonic_1000us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_single_photonic_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "16 hours",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "hours",
+        "relation": "approx",
+        "values": [
+          "16"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_single; photonic; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_single",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "1",
+        "batch_execution_policy": "one_result_at_a_time",
+        "logical_memory_qubits": "3000",
+        "total_logical_device_qubits": "6000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "3.5 GHz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_superconducting_1us_total_physical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_superconducting_1us",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "litinski_2023_physical_device_footprint",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_superconducting_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "28 million",
+        "source_unit_label": "physical device qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "28e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; superconducting; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Total device footprint for the reported number of simultaneous algorithm instances.",
+        "Physical qubits are not divided by the number of results.",
+        "Conditional surface-code resource estimate."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_superconducting_1us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_superconducting_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_superconducting_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "8.3 seconds",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "8.3"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; superconducting; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Marked potentially reaction-limited in Figure 1. Additional reaction-time or depth improvements may be required.",
+        "The reported duration is amortized over four results generated in parallel groups."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_trapped_ions_1000us_total_physical_qubits",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_trapped_ions_1000us",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "litinski_2023_physical_device_footprint",
+        "value_kind": "estimate",
+        "scope": "batch_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_trapped_ions_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "28 million",
+        "source_unit_label": "physical device qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "28e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; trapped_ions; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "trapped_ions",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Total device footprint for the reported number of simultaneous algorithm instances.",
+        "Physical qubits are not divided by the number of results.",
+        "Conditional surface-code resource estimate."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_trapped_ions_1000us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_trapped_ions_1000us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_trapped_ions_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.3 hours",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "hours",
+        "relation": "approx",
+        "values": [
+          "2.3"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; trapped_ions; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "trapped_ions",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": null,
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "The reported duration is amortized over four results generated in parallel groups."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_photonic_1us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_photonic_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_photonic_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "8.3 seconds",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "8.3"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; photonic; 1 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "1",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "14 THz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Marked potentially reaction-limited in Figure 1. Additional reaction-time or depth improvements may be required.",
+        "The reported duration is amortized over four results generated in parallel groups.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_photonic_10us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_photonic_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_photonic_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.4 minutes",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "1.4"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; photonic; 10 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "10",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "1.4 THz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "asterisk",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "Marked potentially reaction-limited in Figure 1. Additional reaction-time or depth improvements may be required.",
+        "The reported duration is amortized over four results generated in parallel groups.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_photonic_100us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_photonic_100us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_photonic_100us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "14 minutes",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "14"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; photonic; 100 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "100",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "140 GHz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "The reported duration is amortized over four results generated in parallel groups.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
+    },
+    {
+      "observation_id": "litinski_2023_active_parallel4_photonic_1000us_runtime_s",
+      "source_id": "litinski_2023",
+      "edition_identifier": "2306.08585v1",
+      "scenario_id": "litinski_2023_active_parallel4_photonic_1000us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "litinski_2023_average_quantum_time_per_key",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "litinski_2023_toffoli_resource_model",
+        "component_id": null,
+        "physical_assumption_id": "litinski_2023_active_parallel4_photonic_1000us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.3 hours",
+        "source_unit_label": "time per 256-bit key",
+        "unit": "hours",
+        "relation": "approx",
+        "values": [
+          "2.3"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2306.08585v1",
+        "locator": "Figure 1, page 2; active_parallel4; photonic; 1000 microsecond code cycle",
+        "document_url": "https://arxiv.org/pdf/2306.08585",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture": "active_parallel4",
+        "connectivity": "logarithmic_nonlocal",
+        "batch_instance_count": "4",
+        "batch_execution_policy": "four_parallel_results",
+        "logical_memory_qubits": "12000",
+        "total_logical_device_qubits": "24000",
+        "result_definition": "one_valid_ecdlp_key_as_modelled_by_source",
+        "classical_computation": "hybrid_quantum_classical_algorithm",
+        "recovery_probability": null,
+        "hardware_platform": "photonic",
+        "code_cycle_time_microseconds": "1000",
+        "error_correction_code": "surface_code",
+        "code_distance": "24",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "resource_state_generation_rate": "14 GHz",
+        "runtime_overhead_factor": "10/9",
+        "reference_reaction_time_microseconds": "10",
+        "figure_reaction_limit_flag": "not_marked",
+        "amortization_basis": "average_quantum_time_per_result_with_state_reuse",
+        "runtime_semantics": "amortized_quantum_time_per_result"
+      },
+      "notes": [
+        "Reported average quantum computation time per result, not initial-result latency or measured hardware runtime.",
+        "Classical computation costs are not included as an end-to-end wall-clock estimate in this observation.",
+        "The physical error assumption is 10% of the surface-code threshold, not an absolute physical error rate of 0.1.",
+        "The reported duration is amortized over four results generated in parallel groups.",
+        "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
+      ]
     }
   ]
 }

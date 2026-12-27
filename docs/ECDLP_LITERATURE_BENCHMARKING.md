@@ -1044,3 +1044,171 @@ All previously admitted observations have been preserved.
 Repeated ingestion is idempotent and reproduces the same
 dataset SHA-256 at each extraction checkpoint.
 
+## 21. Binary-field and contemporary ECDLP literature extraction
+
+Milestones 8.7.4B.4.5 and 8.7.4B.4.6A extend the reviewed
+literature dataset with Garn and Kan (2025) and Babbush
+et al. (2026), respectively.
+
+### 21.1 Garn and Kan (2025)
+
+Source identifier: `garn_kan_2025`.
+
+Pinned edition: arXiv:2503.02984v2.
+
+Primary source:
+
+https://arxiv.org/abs/2503.02984v2
+
+The extraction covers binary-field ECDLP resource estimates
+for field widths of 163, 233, 283, and 571 bits.
+
+Quantitative observations were reviewed against the relevant
+tables and associated methodological discussion.
+
+| Observation category | Count |
+|---|---:|
+| Component gate counts | 16 |
+| Complete point addition resources | 8 |
+| Full phase estimation resources | 8 |
+| Hybrid phase estimation resources | 8 |
+| Physical device footprints | 4 |
+| Matter-based runtime estimates | 16 |
+| Photonic runtime estimates | 16 |
+| Total logical observations | 40 |
+| Total physical observations | 36 |
+| Total observations | 76 |
+
+The extraction preserves the distinction between full
+and hybrid phase estimation configurations.
+
+Component resource counts are not treated as complete ECDLP
+execution costs. Binary-field arithmetic is not treated as
+equivalent to prime-field arithmetic, even at matching
+nominal field widths.
+
+Physical runtime estimates preserve the source's averaging
+convention and hardware-specific assumptions.
+
+Shared matter-based device footprints are not duplicated
+across hardware runtime configurations. Photonic interleaving
+modules are not interpreted as physical qubit counts.
+
+The source's error-rate assumptions expressed relative to an
+error-correction threshold are not converted into absolute
+physical error probabilities without additional evidence.
+
+### 21.2 Babbush et al. (2026)
+
+Source identifier: `babbush_2026`.
+
+Pinned edition: arXiv:2603.28846v2.
+
+Primary source:
+
+https://arxiv.org/abs/2603.28846v2
+
+The selected observations concern resource estimates for
+256-bit prime-field ECDLP, including secp256k1.
+
+Two logical circuit variants are represented separately:
+a logical-qubit-optimized variant and a Toffoli-count-optimized
+variant.
+
+| Metric | Low-qubit variant | Low-gate variant |
+|---|---:|---:|
+| Logical qubits | <1200 | <1450 |
+| Toffoli gates | <90000000 | <70000000 |
+| Estimated full-execution runtime (minutes) | 23 | 18 |
+
+The strict logical resource inequalities are preserved from
+the revised abstract as estimated upper bounds rather than
+exact circuit resource counts.
+
+The physical dataset also includes one shared device-footprint
+estimate of fewer than 500000 physical qubits.
+
+This footprint is not duplicated as independently established
+resource estimates for the two logical circuit variants.
+
+The full-execution runtime estimates remain distinct from
+latency estimates that assume precomputation.
+
+The extraction contains four logical and three physical
+observations.
+
+The authors report zero-knowledge verification of underlying
+point-addition circuit properties. This is recorded as
+source-reported evidence rather than independent QARW
+verification of a complete cryptographic-scale ECDLP circuit.
+
+No undisclosed circuit implementations are reconstructed.
+
+### 21.3 Scientific comparability restrictions
+
+Neither source establishes direct numerical comparability
+with the parameterized toy-curve workloads implemented in QARW.
+
+Relevant restrictions include:
+
+- Prime-field versus binary-field arithmetic.
+- Different curve families and field widths.
+- Component versus full-instance resource semantics.
+- Exact counts versus approximate estimates and bounds.
+- Single-instance versus averaged or amortized resource costs.
+- Different physical error-correction and hardware models.
+- Unknown or non-equivalent execution contracts.
+- Missing independently established recovery-confidence guarantees.
+
+Source-reviewed observations represent reviewed published
+claims, not experimentally reproduced cryptographic-scale
+quantum computations.
+
+Document hashes are not asserted where the original document
+bytes were not independently hashed.
+
+The source registry's pending quantitative review status
+remains distinct from review of the individual observations
+admitted to the quantitative dataset.
+
+### 21.4 Consolidated validation checkpoint
+
+| Research source | Observations |
+|---|---:|
+| Roetteler et al. (2017) | 21 |
+| Haner et al. (2020) | 45 |
+| Webber et al. (2022) | 4 |
+| Litinski (2023) | 24 |
+| Garn and Kan (2025) | 76 |
+| Babbush et al. (2026) | 7 |
+| Total | 177 |
+
+| Validation metric | Result |
+|---|---:|
+| Sources represented | 6 |
+| Source-reviewed observations | 177 |
+| Pending observations | 0 |
+| Logical observations | 114 |
+| Physical observations | 63 |
+| Prime-field observations | 101 |
+| Binary-field observations | 76 |
+| Garn and Kan targeted tests passed | 13 |
+| Babbush targeted tests passed | 13 |
+| Complete literature regression tests passed | 183 |
+| Additional subtests passed | 18 |
+| Duplicate observations created on repeat ingestion | 0 |
+
+Registry SHA-256:
+
+2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f
+
+Garn and Kan extraction checkpoint SHA-256:
+
+e78ff332d1c822400f796f4ecea6807722c003913bd03da95d52447368eec400
+
+Consolidated observation dataset SHA-256:
+
+b79ec210e7085cb3f84f0d66d02e749686dc8e612657fdb7abaed3e37ea25fe3
+
+Both extraction procedures demonstrated idempotent ingestion
+with unchanged dataset hashes on repeated execution.

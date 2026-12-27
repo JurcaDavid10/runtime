@@ -5512,6 +5512,4747 @@
         "The reported duration is amortized over four results generated in parallel groups.",
         "Resource-state generation rate is retained as hardware metadata without conversion into a physical qubit count."
       ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_modular_multiplication_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_modular_multiplication",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "110956",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "110956"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=163; modular_multiplication; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "300"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_modular_multiplication_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_modular_multiplication",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "999",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "999"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=163; modular_multiplication; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "300"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_modular_multiplication_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_modular_multiplication",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "225402",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "225402"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=233; modular_multiplication; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "448"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_modular_multiplication_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_modular_multiplication",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1448",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "1448"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=233; modular_multiplication; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "448"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_modular_multiplication_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_modular_multiplication",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "325206",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "325206"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=283; modular_multiplication; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "618"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_modular_multiplication_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_modular_multiplication",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1776",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "1776"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=283; modular_multiplication; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "618"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_modular_multiplication_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_modular_multiplication",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1287610",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "1287610"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=571; modular_multiplication; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "2208"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_modular_multiplication_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_modular_multiplication",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_multiplication",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3860",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "3860"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table II, page 8; n=571; modular_multiplication; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "crt_modular_multiplication",
+        "reported_swap_count": "2208"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_modular_inversion_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_modular_inversion",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1651326",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "1651326"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=163; modular_inversion; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "14765",
+        "modular_multiplication_count": "14"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_modular_inversion_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_modular_inversion",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "13986",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "13986"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=163; modular_inversion; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "14765",
+        "modular_multiplication_count": "14"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_modular_inversion_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_modular_inversion",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3761228",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "3761228"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=233; modular_inversion; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "55298",
+        "modular_multiplication_count": "16"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_modular_inversion_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_modular_inversion",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "23168",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "23168"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=233; modular_inversion; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "55298",
+        "modular_multiplication_count": "16"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_modular_inversion_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_modular_inversion",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6254129",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "6254129"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=283; modular_inversion; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "47997",
+        "modular_multiplication_count": "18"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_modular_inversion_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_modular_inversion",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "31968",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "31968"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=283; modular_inversion; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "47997",
+        "modular_multiplication_count": "18"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_modular_inversion_cnot_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_modular_inversion",
+      "context": {
+        "metric_id": "cnot_count",
+        "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "27646645",
+        "source_unit_label": "CNOT gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "27646645"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=571; modular_inversion; cnot_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "134422",
+        "modular_multiplication_count": "20"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_modular_inversion_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_modular_inversion",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_modular_inversion",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "77200",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "eq",
+        "values": [
+          "77200"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table III, page 8; n=571; modular_inversion; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "arithmetic_method": "fermat_little_theorem_inversion",
+        "reported_swap_count": "134422",
+        "modular_multiplication_count": "20"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_complete_point_addition_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_complete_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "7.13 × 10^4",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "7.13e4"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=163; complete_point_addition; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_complete_point_addition_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_complete_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1963",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1963"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=163; complete_point_addition; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_complete_point_addition_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_complete_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.15 × 10^5",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.15e5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=233; complete_point_addition; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_complete_point_addition_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_complete_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2803",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2803"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=233; complete_point_addition; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_complete_point_addition_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_complete_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.55 × 10^5",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.55e5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=283; complete_point_addition; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_complete_point_addition_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_complete_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3403",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3403"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=283; complete_point_addition; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_complete_point_addition_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_complete_point_addition",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.65 × 10^5",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "3.65e5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=571; complete_point_addition; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_complete_point_addition_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_complete_point_addition",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+        "value_kind": "exact",
+        "scope": "component",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": "binary_ec_point_addition",
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6859",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "6859"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table IV, page 9; n=571; complete_point_addition; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "exceptional_cases": "included"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_phase_estimation_full_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_phase_estimation_full",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.05 × 10^6",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "2.05e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=163; phase_estimation_full; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "13",
+        "active_volume_optimal_window": "13",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_phase_estimation_full_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_phase_estimation_full",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2126",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2126"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=163; phase_estimation_full; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "13",
+        "active_volume_optimal_window": "13",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_phase_estimation_full_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_phase_estimation_full",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4.42 × 10^6",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "4.42e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=233; phase_estimation_full; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "13",
+        "active_volume_optimal_window": "14",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_phase_estimation_full_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_phase_estimation_full",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3036",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3036"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=233; phase_estimation_full; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "13",
+        "active_volume_optimal_window": "14",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_phase_estimation_full_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_phase_estimation_full",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "7.09 × 10^6",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "7.09e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=283; phase_estimation_full; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "15",
+        "active_volume_optimal_window": "15",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_phase_estimation_full_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_phase_estimation_full",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3686",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3686"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=283; phase_estimation_full; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "15",
+        "active_volume_optimal_window": "15",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_phase_estimation_full_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_phase_estimation_full",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.09 × 10^7",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "3.09e7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=571; phase_estimation_full; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "16",
+        "active_volume_optimal_window": "16",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_phase_estimation_full_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_phase_estimation_full",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "7430",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "7430"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table V, page 9; n=571; phase_estimation_full; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "16",
+        "active_volume_optimal_window": "16",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_phase_estimation_hybrid_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.42 × 10^6",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.42e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=163; phase_estimation_hybrid; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "13",
+        "active_volume_optimal_window": "13",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_phase_estimation_hybrid_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2126",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2126"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=163; phase_estimation_hybrid; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "13",
+        "active_volume_optimal_window": "13",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_phase_estimation_hybrid_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.65 × 10^6",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "3.65e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=233; phase_estimation_hybrid; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "14",
+        "active_volume_optimal_window": "14",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_phase_estimation_hybrid_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3036",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3036"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=233; phase_estimation_hybrid; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "14",
+        "active_volume_optimal_window": "14",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_phase_estimation_hybrid_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "5.80 × 10^6",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "5.80e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=283; phase_estimation_hybrid; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "14",
+        "active_volume_optimal_window": "14",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_phase_estimation_hybrid_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3686",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3686"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=283; phase_estimation_hybrid; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "14",
+        "active_volume_optimal_window": "14",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_phase_estimation_hybrid_toffoli_count",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.78 × 10^7",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "2.78e7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=571; phase_estimation_hybrid; toffoli_count",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "15",
+        "active_volume_optimal_window": "15",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_phase_estimation_hybrid_logical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_phase_estimation_hybrid",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "7430",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "7430"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VI, page 9; n=571; phase_estimation_hybrid; logical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "toffoli_optimal_window": "15",
+        "active_volume_optimal_window": "15",
+        "quantum_stage": "two_round_phase_estimation"
+      },
+      "notes": [
+        "Resources for the phase estimation circuit reported in the source.",
+        "The hybrid variant is distinct from the full quantum variant.",
+        "End-to-end recovery costs are not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_matter_device_footprint_total_physical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_matter_device_footprint",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "garn_kan_2025_matter_device_footprint_total_physical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_matter_device_footprint",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.45 × 10^6",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "2.45e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=163; matter_device_footprint; total_physical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "matter_based",
+        "code_distance": "24",
+        "footprint_semantics": "shared_table_vii_device_size"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_matter_full_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_matter_full_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_matter_full_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.6 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "3.6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=163; matter_full_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "24",
+        "shared_table_vii_physical_qubits": "2.45e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_matter_full_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_matter_full_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.5 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "2.5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=163; matter_full_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "24",
+        "shared_table_vii_physical_qubits": "2.45e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_matter_hybrid_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_matter_hybrid_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_matter_hybrid_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.5 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "2.5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=163; matter_hybrid_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "24",
+        "shared_table_vii_physical_qubits": "2.45e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_matter_hybrid_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_matter_hybrid_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.8 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "1.8"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=163; matter_hybrid_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "24",
+        "shared_table_vii_physical_qubits": "2.45e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_matter_device_footprint_total_physical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_matter_device_footprint",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "garn_kan_2025_matter_device_footprint_total_physical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_matter_device_footprint",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.79 × 10^6",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "3.79e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=233; matter_device_footprint; total_physical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "matter_based",
+        "code_distance": "25",
+        "footprint_semantics": "shared_table_vii_device_size"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_matter_full_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_matter_full_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_matter_full_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "8.2 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "8.2"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=233; matter_full_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "25",
+        "shared_table_vii_physical_qubits": "3.79e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_matter_full_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_matter_full_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "5.7 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "5.7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=233; matter_full_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "25",
+        "shared_table_vii_physical_qubits": "3.79e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_matter_hybrid_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_matter_hybrid_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_matter_hybrid_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6.8 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "6.8"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=233; matter_hybrid_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "25",
+        "shared_table_vii_physical_qubits": "3.79e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_matter_hybrid_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_matter_hybrid_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4.7 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "4.7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=233; matter_hybrid_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "25",
+        "shared_table_vii_physical_qubits": "3.79e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_matter_device_footprint_total_physical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_matter_device_footprint",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "garn_kan_2025_matter_device_footprint_total_physical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_matter_device_footprint",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4.98 × 10^6",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "4.98e6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=283; matter_device_footprint; total_physical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "matter_based",
+        "code_distance": "26",
+        "footprint_semantics": "shared_table_vii_device_size"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_matter_full_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_matter_full_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_matter_full_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "13.7 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "13.7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=283; matter_full_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "26",
+        "shared_table_vii_physical_qubits": "4.98e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_matter_full_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_matter_full_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "9.5 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "9.5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=283; matter_full_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "26",
+        "shared_table_vii_physical_qubits": "4.98e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_matter_hybrid_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_matter_hybrid_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_matter_hybrid_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "11.2 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "11.2"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=283; matter_hybrid_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "26",
+        "shared_table_vii_physical_qubits": "4.98e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_matter_hybrid_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_matter_hybrid_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "7.8 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "7.8"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=283; matter_hybrid_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "26",
+        "shared_table_vii_physical_qubits": "4.98e6"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_matter_device_footprint_total_physical_qubits",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_matter_device_footprint",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "garn_kan_2025_matter_device_footprint_total_physical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_matter_device_footprint",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.16 × 10^7",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "approx",
+        "values": [
+          "1.16e7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=571; matter_device_footprint; total_physical_qubits",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": null,
+        "classically_precomputed_bits": null,
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "matter_based",
+        "code_distance": "28",
+        "footprint_semantics": "shared_table_vii_device_size"
+      },
+      "notes": [
+        "Published binary-field resource observation. Prime-field equivalence is not inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_matter_full_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_matter_full_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_matter_full_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "64.1 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "64.1"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=571; matter_full_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "28",
+        "shared_table_vii_physical_qubits": "1.16e7"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_matter_full_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_full_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_matter_full_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "44.5 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "44.5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=571; matter_full_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "28",
+        "shared_table_vii_physical_qubits": "1.16e7"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_matter_hybrid_superconducting_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_matter_hybrid_superconducting",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_superconducting_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_matter_hybrid_superconducting",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "57.7 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "57.7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=571; matter_hybrid_superconducting; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "superconducting",
+        "code_cycle_time_microseconds": "1",
+        "code_distance": "28",
+        "shared_table_vii_physical_qubits": "1.16e7"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_matter_hybrid_trapped_ion_or_neutral_atom",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_matter_hybrid_trapped_ion_or_neutral_atom_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_matter_hybrid_trapped_ion_or_neutral_atom",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "40.0 days",
+        "source_unit_label": "average runtime",
+        "unit": "days",
+        "relation": "approx",
+        "values": [
+          "40.0"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VII, page 12; n=571; matter_hybrid_trapped_ion_or_neutral_atom; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "baseline",
+        "hardware_platform": "trapped_ion_or_neutral_atom",
+        "code_cycle_time_microseconds": "1000",
+        "code_distance": "28",
+        "shared_table_vii_physical_qubits": "1.16e7"
+      },
+      "notes": [
+        "Conditional average successful quantum computation duration.",
+        "The shared Table VII device footprint is recorded separately.",
+        "No independent recovery certificate is inferred."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_photonic_full_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_photonic_full_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_photonic_full_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "10.9 seconds",
+        "source_unit_label": "average runtime",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "10.9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=163; photonic_full_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "22",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "2058",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_photonic_full_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_photonic_full_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_photonic_full_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.8 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "1.8"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=163; photonic_full_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "22",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "206",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_photonic_full_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_photonic_full_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_photonic_full_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "23.4 seconds",
+        "source_unit_label": "average runtime",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "23.4"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=233; photonic_full_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "23",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "3213",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_photonic_full_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_photonic_full_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_photonic_full_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.9 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "3.9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=233; photonic_full_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "23",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "322",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_photonic_full_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_photonic_full_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_photonic_full_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "36.7 seconds",
+        "source_unit_label": "average runtime",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "36.7"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=283; photonic_full_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "23",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "3900",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_photonic_full_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_photonic_full_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_photonic_full_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "6.1 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "6.1"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=283; photonic_full_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "23",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "390",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_photonic_full_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_photonic_full_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_photonic_full_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.6 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "2.6"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=571; photonic_full_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "25",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "9288",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_photonic_full_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_photonic_full_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_full_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_photonic_full_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "26.3 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "26.3"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=571; photonic_full_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "full",
+        "classically_precomputed_bits": "0",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "25",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "929",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_photonic_hybrid_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_photonic_hybrid_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_photonic_hybrid_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "7.0 seconds",
+        "source_unit_label": "average runtime",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "7.0"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=163; photonic_hybrid_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "21",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "1876",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n163_photonic_hybrid_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n163_photonic_hybrid_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 163,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n163_photonic_hybrid_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.2 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "1.2"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=163; photonic_hybrid_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "21",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "188",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_photonic_hybrid_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_photonic_hybrid_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_photonic_hybrid_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "18.0 seconds",
+        "source_unit_label": "average runtime",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "18.0"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=233; photonic_hybrid_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "22",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "2939",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n233_photonic_hybrid_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n233_photonic_hybrid_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 233,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n233_photonic_hybrid_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3.0 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "3.0"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=233; photonic_hybrid_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "22",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "294",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_photonic_hybrid_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_photonic_hybrid_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_photonic_hybrid_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "29.9 seconds",
+        "source_unit_label": "average runtime",
+        "unit": "seconds",
+        "relation": "approx",
+        "values": [
+          "29.9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=283; photonic_hybrid_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "23",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "3900",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n283_photonic_hybrid_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n283_photonic_hybrid_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 283,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n283_photonic_hybrid_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4.9 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "4.9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=283; photonic_hybrid_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "23",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "390",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_photonic_hybrid_1us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_photonic_hybrid_1us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_1us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_photonic_hybrid_1us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.4 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "2.4"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=571; photonic_hybrid_1us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "25",
+        "delay_microseconds": "1",
+        "interleaving_module_count": "9288",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "garn_kan_2025_n571_photonic_hybrid_10us_runtime_s",
+      "source_id": "garn_kan_2025",
+      "edition_identifier": "2503.02984v2",
+      "scenario_id": "garn_kan_2025_n571_photonic_hybrid_10us",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "garn_kan_2025_photonic_hybrid_10us_runtime_s",
+        "value_kind": "estimate",
+        "scope": "amortized_per_result",
+        "workload_id": "ecdlp",
+        "field_type": "binary",
+        "field_bits": 571,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "garn_kan_2025_clifford_toffoli",
+        "component_id": null,
+        "physical_assumption_id": "garn_kan_2025_n571_photonic_hybrid_10us",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "23.5 minutes",
+        "source_unit_label": "average runtime",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "23.5"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2503.02984v2",
+        "locator": "Section IV, Table VIII, page 12; n=571; photonic_hybrid_10us; runtime_s",
+        "document_url": "https://arxiv.org/pdf/2503.02984",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "field_representation": "binary_polynomial_basis",
+        "curve_identity": null,
+        "workload_variant": "hybrid",
+        "classically_precomputed_bits": "48",
+        "recovery_probability": null,
+        "error_correction_code": "surface_code",
+        "physical_error_rate": null,
+        "physical_error_fraction_of_threshold": "0.1",
+        "model_failure_probability_budget": "0.05",
+        "average_runtime_adjustment": "10/9",
+        "amortization_basis": "source_average_successful_computation_adjustment",
+        "result_definition": "successful_quantum_computation_as_modelled_by_source",
+        "architecture": "active_volume",
+        "hardware_platform": "photonic",
+        "code_distance": "25",
+        "delay_microseconds": "10",
+        "interleaving_module_count": "929",
+        "generation_rate_per_module": "1 GHz"
+      },
+      "notes": [
+        "Photonic footprint is expressed in interleaving modules.",
+        "No conversion from interleaving modules to physical qubits is performed.",
+        "Published conditional average runtime, not hardware measurement."
+      ]
+    },
+    {
+      "observation_id": "babbush_2026_low_qubits_logical_qubits",
+      "source_id": "babbush_2026",
+      "edition_identifier": "2603.28846v2",
+      "scenario_id": "low_qubits",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "babbush_2026_logical_circuit_width",
+        "value_kind": "estimated_upper_bound",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "babbush_2026_reported_toffoli_basis",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "<1200",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "lt",
+        "values": [
+          "1200"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2603.28846v2",
+        "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+        "document_url": "https://arxiv.org/pdf/2603.28846v2",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "low_qubits",
+        "group_order_bits": "256",
+        "resource_scope": "single_ecdlp_instance",
+        "state_reuse_included": "false",
+        "cross_instance_division_batching_included": "false",
+        "circuit_disclosure": "implementation_withheld",
+        "verification_basis": "author_reported_zero_knowledge_verification_of_point_addition"
+      },
+      "notes": [
+        "The strict inequality is taken from the revised abstract.",
+        "Section III.B presents rounded resource thresholds.",
+        "The full ECDLP resource estimate is not an independently executed or verified QARW circuit.",
+        "The source concerns a single ECDLP instance, not a certified end-to-end recovery probability."
+      ]
+    },
+    {
+      "observation_id": "babbush_2026_low_qubits_toffoli_count",
+      "source_id": "babbush_2026",
+      "edition_identifier": "2603.28846v2",
+      "scenario_id": "low_qubits",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "babbush_2026_reported_toffoli_count",
+        "value_kind": "estimated_upper_bound",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "babbush_2026_reported_toffoli_basis",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "<90 million",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "lt",
+        "values": [
+          "90000000"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2603.28846v2",
+        "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+        "document_url": "https://arxiv.org/pdf/2603.28846v2",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "low_qubits",
+        "group_order_bits": "256",
+        "resource_scope": "single_ecdlp_instance",
+        "state_reuse_included": "false",
+        "cross_instance_division_batching_included": "false",
+        "circuit_disclosure": "implementation_withheld",
+        "verification_basis": "author_reported_zero_knowledge_verification_of_point_addition"
+      },
+      "notes": [
+        "The strict inequality is taken from the revised abstract.",
+        "Section III.B presents rounded resource thresholds.",
+        "The full ECDLP resource estimate is not an independently executed or verified QARW circuit.",
+        "The source concerns a single ECDLP instance, not a certified end-to-end recovery probability."
+      ]
+    },
+    {
+      "observation_id": "babbush_2026_low_gates_logical_qubits",
+      "source_id": "babbush_2026",
+      "edition_identifier": "2603.28846v2",
+      "scenario_id": "low_gates",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "babbush_2026_logical_circuit_width",
+        "value_kind": "estimated_upper_bound",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "babbush_2026_reported_toffoli_basis",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "<1450",
+        "source_unit_label": "logical qubits",
+        "unit": "qubits",
+        "relation": "lt",
+        "values": [
+          "1450"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2603.28846v2",
+        "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+        "document_url": "https://arxiv.org/pdf/2603.28846v2",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "low_gates",
+        "group_order_bits": "256",
+        "resource_scope": "single_ecdlp_instance",
+        "state_reuse_included": "false",
+        "cross_instance_division_batching_included": "false",
+        "circuit_disclosure": "implementation_withheld",
+        "verification_basis": "author_reported_zero_knowledge_verification_of_point_addition"
+      },
+      "notes": [
+        "The strict inequality is taken from the revised abstract.",
+        "Section III.B presents rounded resource thresholds.",
+        "The full ECDLP resource estimate is not an independently executed or verified QARW circuit.",
+        "The source concerns a single ECDLP instance, not a certified end-to-end recovery probability."
+      ]
+    },
+    {
+      "observation_id": "babbush_2026_low_gates_toffoli_count",
+      "source_id": "babbush_2026",
+      "edition_identifier": "2603.28846v2",
+      "scenario_id": "low_gates",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "babbush_2026_reported_toffoli_count",
+        "value_kind": "estimated_upper_bound",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": "babbush_2026_reported_toffoli_basis",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "<70 million",
+        "source_unit_label": "Toffoli gates",
+        "unit": "gates",
+        "relation": "lt",
+        "values": [
+          "70000000"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2603.28846v2",
+        "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+        "document_url": "https://arxiv.org/pdf/2603.28846v2",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "architecture_variant": "low_gates",
+        "group_order_bits": "256",
+        "resource_scope": "single_ecdlp_instance",
+        "state_reuse_included": "false",
+        "cross_instance_division_batching_included": "false",
+        "circuit_disclosure": "implementation_withheld",
+        "verification_basis": "author_reported_zero_knowledge_verification_of_point_addition"
+      },
+      "notes": [
+        "The strict inequality is taken from the revised abstract.",
+        "Section III.B presents rounded resource thresholds.",
+        "The full ECDLP resource estimate is not an independently executed or verified QARW circuit.",
+        "The source concerns a single ECDLP instance, not a certified end-to-end recovery probability."
+      ]
+    },
+    {
+      "observation_id": "babbush_2026_shared_superconducting_footprint_total_physical_qubits",
+      "source_id": "babbush_2026",
+      "edition_identifier": "2603.28846v2",
+      "scenario_id": "shared_superconducting_footprint",
+      "context": {
+        "metric_id": "total_physical_qubits",
+        "definition_id": "babbush_2026_physical_device_footprint",
+        "value_kind": "estimated_upper_bound",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": "babbush_2026_superconducting_surface_code",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "fewer than half a million",
+        "source_unit_label": "physical qubits",
+        "unit": "qubits",
+        "relation": "lt",
+        "values": [
+          "500000"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2603.28846v2",
+        "locator": "Abstract, p. 1; Section III.B, pp. 7-8.",
+        "document_url": "https://arxiv.org/pdf/2603.28846v2",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "hardware_family": "superconducting",
+        "physical_error_rate": "0.001",
+        "connectivity": "planar_degree_four",
+        "error_correction": "surface_code_variants",
+        "logical_storage": "dense_surface_code_yokes",
+        "resource_scope": "single_ecdlp_instance",
+        "architecture_variant": "shared_two_variant_estimate"
+      },
+      "notes": [
+        "Shared physical resource projection reported for the two logical circuit variants.",
+        "Not a separately resolved physical footprint for each variant.",
+        "Not an experimentally measured hardware footprint."
+      ]
+    },
+    {
+      "observation_id": "babbush_2026_low_qubits_runtime_s",
+      "source_id": "babbush_2026",
+      "edition_identifier": "2603.28846v2",
+      "scenario_id": "low_qubits",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "babbush_2026_full_execution_runtime",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": "babbush_2026_superconducting_surface_code",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "23 minutes",
+        "source_unit_label": "minutes",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "23"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2603.28846v2",
+        "locator": "Section III.B, p. 8.",
+        "document_url": "https://arxiv.org/pdf/2603.28846v2",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "hardware_family": "superconducting",
+        "physical_error_rate": "0.001",
+        "connectivity": "planar_degree_four",
+        "error_correction": "surface_code_variants",
+        "logical_storage": "dense_surface_code_yokes",
+        "resource_scope": "single_ecdlp_instance",
+        "architecture_variant": "low_qubits",
+        "runtime_model": "reaction_limited",
+        "precomputation_excluded_from_runtime": "false"
+      },
+      "notes": [
+        "Author-reported rounded full-execution estimate.",
+        "Distinct from latency estimates that assume a precomputed initial state.",
+        "No end-to-end recovery-confidence certificate is established by this observation.",
+        "Not an experimentally measured execution time."
+      ]
+    },
+    {
+      "observation_id": "babbush_2026_low_gates_runtime_s",
+      "source_id": "babbush_2026",
+      "edition_identifier": "2603.28846v2",
+      "scenario_id": "low_gates",
+      "context": {
+        "metric_id": "runtime_s",
+        "definition_id": "babbush_2026_full_execution_runtime",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "secp256k1",
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": "babbush_2026_superconducting_surface_code",
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "18 minutes",
+        "source_unit_label": "minutes",
+        "unit": "minutes",
+        "relation": "approx",
+        "values": [
+          "18"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2603.28846v2",
+        "locator": "Section III.B, p. 8.",
+        "document_url": "https://arxiv.org/pdf/2603.28846v2",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "hardware_family": "superconducting",
+        "physical_error_rate": "0.001",
+        "connectivity": "planar_degree_four",
+        "error_correction": "surface_code_variants",
+        "logical_storage": "dense_surface_code_yokes",
+        "resource_scope": "single_ecdlp_instance",
+        "architecture_variant": "low_gates",
+        "runtime_model": "reaction_limited",
+        "precomputation_excluded_from_runtime": "false"
+      },
+      "notes": [
+        "Author-reported rounded full-execution estimate.",
+        "Distinct from latency estimates that assume a precomputed initial state.",
+        "No end-to-end recovery-confidence certificate is established by this observation.",
+        "Not an experimentally measured execution time."
+      ]
     }
   ]
 }

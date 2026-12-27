@@ -1,0 +1,144 @@
+{
+  "canonical_unit_counts": {
+    "gates": 65,
+    "layers": 25,
+    "qubits": 57,
+    "seconds": 48
+  },
+  "comparison_performed": false,
+  "context_null_policy": "Null values may represent unknown or inapplicable information.",
+  "evidence_review_counts": {
+    "source_reviewed": 195
+  },
+  "field_type_counts": {
+    "binary": 76,
+    "prime": 119
+  },
+  "field_width_coverage": [
+    {
+      "count": 19,
+      "field_bits": 163,
+      "field_type": "binary"
+    },
+    {
+      "count": 19,
+      "field_bits": 233,
+      "field_type": "binary"
+    },
+    {
+      "count": 19,
+      "field_bits": 283,
+      "field_type": "binary"
+    },
+    {
+      "count": 19,
+      "field_bits": 571,
+      "field_type": "binary"
+    },
+    {
+      "count": 8,
+      "field_bits": null,
+      "field_type": "prime"
+    },
+    {
+      "count": 3,
+      "field_bits": 110,
+      "field_type": "prime"
+    },
+    {
+      "count": 3,
+      "field_bits": 160,
+      "field_type": "prime"
+    },
+    {
+      "count": 3,
+      "field_bits": 192,
+      "field_type": "prime"
+    },
+    {
+      "count": 3,
+      "field_bits": 224,
+      "field_type": "prime"
+    },
+    {
+      "count": 63,
+      "field_bits": 256,
+      "field_type": "prime"
+    },
+    {
+      "count": 18,
+      "field_bits": 384,
+      "field_type": "prime"
+    },
+    {
+      "count": 18,
+      "field_bits": 521,
+      "field_type": "prime"
+    }
+  ],
+  "input_sha256": {
+    "observations": "db843ab9cc9f63606626d568208de84d1a56f155b5946a87a3bbcf2df8e06486",
+    "registry": "2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f"
+  },
+  "metric_counts": {
+    "circuit_depth": 9,
+    "clifford_count": 9,
+    "cnot_count": 8,
+    "logical_qubits": 42,
+    "runtime_s": 48,
+    "t_count": 9,
+    "t_depth": 9,
+    "toffoli_count": 39,
+    "toffoli_depth": 7,
+    "total_physical_qubits": 15
+  },
+  "normalized_observations": 195,
+  "null_context_counts": {
+    "curve_id": 133,
+    "definition_id": 0,
+    "execution_contract_id": 195,
+    "field_bits": 8,
+    "gate_basis_id": 10,
+    "physical_assumption_id": 132,
+    "recovery_model_id": 195,
+    "target_confidence": 195
+  },
+  "registered_sources": 9,
+  "relation_counts": {
+    "approx": 134,
+    "eq": 56,
+    "lt": 5
+  },
+  "represented_sources": 8,
+  "resource_level_counts": {
+    "logical": 132,
+    "physical": 63
+  },
+  "schema_version": 1,
+  "scope_counts": {
+    "amortized_per_result": 47,
+    "batch_execution": 9,
+    "component": 32,
+    "single_execution": 107
+  },
+  "source_counts": {
+    "babbush_2026": 7,
+    "chevignard_2026": 0,
+    "garn_kan_2025": 76,
+    "haner_2020": 45,
+    "litinski_2023": 24,
+    "luo_2026": 2,
+    "roetteler_2017": 21,
+    "schrottenloher_2026": 16,
+    "webber_2022": 4
+  },
+  "sources_without_observations": [
+    "chevignard_2026"
+  ],
+  "total_observations": 195,
+  "value_kind_counts": {
+    "estimate": 155,
+    "estimated_upper_bound": 5,
+    "exact": 35
+  }
+}

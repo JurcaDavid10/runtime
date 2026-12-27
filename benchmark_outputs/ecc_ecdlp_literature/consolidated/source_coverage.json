@@ -1,0 +1,253 @@
+{
+  "input_sha256": {
+    "observations": "db843ab9cc9f63606626d568208de84d1a56f155b5946a87a3bbcf2df8e06486",
+    "registry": "2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f"
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "edition": {
+        "identifier": "2603.28846v2",
+        "kind": "arxiv",
+        "revision_date": "2026-04-15",
+        "url": "https://arxiv.org/abs/2603.28846v2"
+      },
+      "logical_count": 4,
+      "metric_counts": {
+        "logical_qubits": 2,
+        "runtime_s": 2,
+        "toffoli_count": 2,
+        "total_physical_qubits": 1
+      },
+      "observation_count": 7,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 3,
+      "publication_status": "published",
+      "publication_year": 2026,
+      "registered_resource_levels": [
+        "logical",
+        "physical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "babbush_2026",
+      "source_reviewed_count": 7,
+      "title": "Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations"
+    },
+    {
+      "edition": {
+        "identifier": "10.1007/978-3-032-25291-3_13",
+        "kind": "publisher",
+        "revision_date": null,
+        "url": "https://doi.org/10.1007/978-3-032-25291-3_13"
+      },
+      "logical_count": 0,
+      "metric_counts": {},
+      "observation_count": 0,
+      "observation_coverage_status": "no_observations",
+      "pending_count": 0,
+      "physical_count": 0,
+      "publication_status": "published",
+      "publication_year": 2026,
+      "registered_resource_levels": [
+        "logical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "chevignard_2026",
+      "source_reviewed_count": 0,
+      "title": "Reducing the Number of Qubits in Quantum Discrete Logarithms on Elliptic Curves"
+    },
+    {
+      "edition": {
+        "identifier": "2503.02984v2",
+        "kind": "arxiv",
+        "revision_date": "2025-08-29",
+        "url": "https://arxiv.org/abs/2503.02984v2"
+      },
+      "logical_count": 40,
+      "metric_counts": {
+        "cnot_count": 8,
+        "logical_qubits": 12,
+        "runtime_s": 32,
+        "toffoli_count": 20,
+        "total_physical_qubits": 4
+      },
+      "observation_count": 76,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 36,
+      "publication_status": "published",
+      "publication_year": 2025,
+      "registered_resource_levels": [
+        "logical",
+        "physical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "garn_kan_2025",
+      "source_reviewed_count": 76,
+      "title": "Quantum resource estimates for computing binary elliptic curve discrete logarithms"
+    },
+    {
+      "edition": {
+        "identifier": "2001.09580v1",
+        "kind": "arxiv",
+        "revision_date": "2020-01-27",
+        "url": "https://arxiv.org/abs/2001.09580v1"
+      },
+      "logical_count": 45,
+      "metric_counts": {
+        "circuit_depth": 9,
+        "clifford_count": 9,
+        "logical_qubits": 9,
+        "t_count": 9,
+        "t_depth": 9
+      },
+      "observation_count": 45,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 0,
+      "publication_status": "published",
+      "publication_year": 2020,
+      "registered_resource_levels": [
+        "logical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "haner_2020",
+      "source_reviewed_count": 45,
+      "title": "Improved Quantum Circuits for Elliptic Curve Discrete Logarithms"
+    },
+    {
+      "edition": {
+        "identifier": "2306.08585v1",
+        "kind": "arxiv",
+        "revision_date": "2023-06-14",
+        "url": "https://arxiv.org/abs/2306.08585v1"
+      },
+      "logical_count": 4,
+      "metric_counts": {
+        "logical_qubits": 3,
+        "runtime_s": 14,
+        "toffoli_count": 1,
+        "total_physical_qubits": 6
+      },
+      "observation_count": 24,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 20,
+      "publication_status": "preprint",
+      "publication_year": 2023,
+      "registered_resource_levels": [
+        "logical",
+        "physical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "litinski_2023",
+      "source_reviewed_count": 24,
+      "title": "How to compute a 256-bit elliptic curve private key with only 50 million Toffoli gates"
+    },
+    {
+      "edition": {
+        "identifier": "2607.13816v3",
+        "kind": "arxiv",
+        "revision_date": "2026-09-05",
+        "url": "https://arxiv.org/abs/2607.13816v3"
+      },
+      "logical_count": 2,
+      "metric_counts": {
+        "logical_qubits": 1,
+        "toffoli_count": 1
+      },
+      "observation_count": 2,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 0,
+      "publication_status": "preprint",
+      "publication_year": 2026,
+      "registered_resource_levels": [
+        "logical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "luo_2026",
+      "source_reviewed_count": 2,
+      "title": "Quantum Algorithm for Elliptic Curve Discrete Logarithms with Space-Efficient Point Addition"
+    },
+    {
+      "edition": {
+        "identifier": "1706.06752v3",
+        "kind": "arxiv",
+        "revision_date": "2017-10-31",
+        "url": "https://arxiv.org/abs/1706.06752v3"
+      },
+      "logical_count": 21,
+      "metric_counts": {
+        "logical_qubits": 7,
+        "toffoli_count": 7,
+        "toffoli_depth": 7
+      },
+      "observation_count": 21,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 0,
+      "publication_status": "published",
+      "publication_year": 2017,
+      "registered_resource_levels": [
+        "logical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "roetteler_2017",
+      "source_reviewed_count": 21,
+      "title": "Quantum Resource Estimates for Computing Elliptic Curve Discrete Logarithms"
+    },
+    {
+      "edition": {
+        "identifier": "2606.02235v1",
+        "kind": "arxiv",
+        "revision_date": "2026-06-01",
+        "url": "https://arxiv.org/abs/2606.02235v1"
+      },
+      "logical_count": 16,
+      "metric_counts": {
+        "logical_qubits": 8,
+        "toffoli_count": 8
+      },
+      "observation_count": 16,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 0,
+      "publication_status": "preprint",
+      "publication_year": 2026,
+      "registered_resource_levels": [
+        "logical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "schrottenloher_2026",
+      "source_reviewed_count": 16,
+      "title": "Optimized Point Addition Circuits for Elliptic Curve Discrete Logarithms"
+    },
+    {
+      "edition": {
+        "identifier": "2108.12371v3",
+        "kind": "arxiv",
+        "revision_date": "2021-11-11",
+        "url": "https://arxiv.org/abs/2108.12371v3"
+      },
+      "logical_count": 0,
+      "metric_counts": {
+        "total_physical_qubits": 4
+      },
+      "observation_count": 4,
+      "observation_coverage_status": "all_admitted_observations_reviewed",
+      "pending_count": 0,
+      "physical_count": 4,
+      "publication_status": "published",
+      "publication_year": 2022,
+      "registered_resource_levels": [
+        "physical"
+      ],
+      "registry_quantitative_review_status": "pending",
+      "source_id": "webber_2022",
+      "source_reviewed_count": 4,
+      "title": "The Impact of Hardware Specifications on Reaching Quantum Advantage in the Fault Tolerant Regime"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "coverage": {
+    "normalized_observations": 195,
+    "registered_sources": 9,
+    "represented_sources": 8,
+    "resource_level_counts": {
+      "logical": 132,
+      "physical": 63
+    },
+    "sources_without_observations": [
+      "chevignard_2026"
+    ],
+    "total_observations": 195
+  },
+  "dataset_kind": "normalized_ecdlp_literature_observations",
+  "implementation_sha256": {
+    "consolidate_ecc_ecdlp_literature.py": "fa2c6d9e21e4fa4a0677bd99d6f692fd8b19d78cfd4c8e6d8427a94d81130895",
+    "ecc_ecdlp_literature_metrics.py": "f4a87bc700c1abbb15d52facbaaec87c92990cb5365f50aea13582e9b43e9119",
+    "ecc_ecdlp_literature_normalization.py": "fd9d0fda4468b1face30b98b5b249c46aaf7e59917ce8249fa133d6d4f4218a2",
+    "ecc_ecdlp_literature_observations.py": "96a5817f75b634908e24d54852b49b247f06cabf94879d9b9bcdb422f08bcee5",
+    "ecc_ecdlp_literature_registry.py": "705f8bf3d92649b3dbf2b0f04a4c149f385f126a7b0c8ddb29a48640d1bdbc33",
+    "ecc_ecdlp_literature_registry_v2.py": "e34a614033bb3267bdfcd7f127ad6f898d0dd95dac5ff58d88c3c5626787ac19"
+  },
+  "input_sha256": {
+    "legacy_registry": "82a5db3c87302500f2b9db2384381d988ac6faba43df66b99a7810591f76ecb4",
+    "observations": "db843ab9cc9f63606626d568208de84d1a56f155b5946a87a3bbcf2df8e06486",
+    "registry": "2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f"
+  },
+  "manifest_kind": "ecdlp_literature_consolidation",
+  "output_bytes": {
+    "normalized_observations.csv": 411065,
+    "normalized_observations.json": 630842,
+    "source_coverage.csv": 2651,
+    "source_coverage.json": 8055,
+    "summary_metrics.json": 2943
+  },
+  "output_sha256": {
+    "normalized_observations.csv": "696dfc33289b9e680ac96f90ff65a15ceec23036f598a9cc486b83cbb790ee86",
+    "normalized_observations.json": "0885b1dcbc2761afb66c9b8799e5be2d9380f32abc09ddb3f365fdfeed5bd8b5",
+    "source_coverage.csv": "8bf28c14d418849684c3c78f538fcec59c5a99c53021589086f61a0ad9174584",
+    "source_coverage.json": "05d5f240ad58cf6c13e046f19281ba9eae4ba356b429edb68a0b36c3c49144f7",
+    "summary_metrics.json": "31d5604738bfa577d2964f9f9ef9bb5f9854a59567d862baf17eaf10a91a5c05"
+  },
+  "schema_version": 1,
+  "snapshot_sha256": "87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521"
+}

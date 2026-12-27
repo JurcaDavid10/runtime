@@ -1394,3 +1394,190 @@ observations are preserved without modification.
 The current dataset is suitable for subsequent conservative
 comparison and normalization analysis, subject to the
 source-specific definitions and methodological restrictions.
+
+## 23. Consolidated literature normalization and provenance
+
+Milestone 8.7.4B.5 implements deterministic consolidation,
+normalization, coverage accounting, and artifact verification
+for the reviewed ECDLP literature observations.
+
+### 23.1 Consolidation methodology
+
+The consolidation implementation is provided by:
+
+`consolidate_ecc_ecdlp_literature.py`
+
+It reuses the established source registry, observation
+validation, metric catalog, and exact rational normalization
+implementations.
+
+The original observations are preserved without modification.
+
+Each normalized record retains its corresponding complete
+original observation, including source identity, edition,
+metric context, reported values, evidence, assumptions,
+and methodological notes.
+
+Normalization preserves the distinction between exact values,
+estimates, inequalities, and estimated resource bounds.
+
+Exact rational conversion refers to the numerical conversion
+of the admitted reported values. It does not imply that
+an approximate source estimate becomes mathematically exact
+as a statement about the underlying quantum circuit.
+
+### 23.2 Generated artifacts
+
+The consolidated artifacts are stored under:
+
+`benchmark_outputs/ecc_ecdlp_literature/consolidated/`
+
+| Artifact | Purpose |
+|---|---|
+| normalized_observations.json | Complete original and normalized observations |
+| normalized_observations.csv | Tabular representation with preserved provenance |
+| source_coverage.json | Coverage of all registered sources |
+| source_coverage.csv | Tabular source coverage |
+| summary_metrics.json | Consolidated coverage statistics |
+| consolidation_manifest.json | Input, implementation, output and snapshot hashes |
+
+All artifacts use deterministic serialization and stable
+ordering. Generated timestamps and machine-specific
+absolute paths are excluded from their contents.
+
+Repeated generation preserves identical artifact bytes
+when the inputs and implementations are unchanged.
+
+Identical existing artifacts are not rewritten.
+
+The read-only verification mode rebuilds the expected
+artifact payloads and verifies existing contents without
+modifying them.
+
+### 23.3 Consolidated dataset coverage
+
+| Resource metric | Observations |
+|---|---:|
+| Logical qubits | 42 |
+| Toffoli count | 39 |
+| Toffoli depth | 7 |
+| T-count | 9 |
+| T-depth | 9 |
+| CNOT count | 8 |
+| Clifford count | 9 |
+| Circuit depth | 9 |
+| Total physical qubits | 15 |
+| Runtime | 48 |
+| Total | 195 |
+
+| Execution scope | Observations |
+|---|---:|
+| Single execution | 107 |
+| Component | 32 |
+| Batch execution | 9 |
+| Amortized per result | 47 |
+
+| Value semantics | Observations |
+|---|---:|
+| Exact | 35 |
+| Estimate | 155 |
+| Estimated upper bound | 5 |
+
+All nine registered sources are included in the coverage
+artifacts, including Chevignard et al. (2026), which has
+no admitted observations pending publisher-edition
+verification.
+
+### 23.4 Scientific comparability restrictions
+
+All 195 admitted observations currently have unspecified
+execution contract identifiers.
+
+Canonical units and matching metric identifiers do not
+establish scientific equivalence between observations.
+
+Null context values may indicate unknown information
+or information that is inapplicable to a given scope
+or resource metric.
+
+The consolidation stage does not compute cross-source
+resource ratios, rankings, performance improvements,
+or architecture dominance claims.
+
+The summary explicitly records that comparative analysis
+has not yet been performed.
+
+### 23.5 Snapshot provenance and verification
+
+The consolidation manifest contains SHA-256 declarations
+for three input artifacts, six implementation files, and
+five generated data artifacts.
+
+A deterministic snapshot identifier is calculated from
+the canonical manifest payload before inclusion of the
+snapshot identifier itself.
+
+Individual artifact writes use atomic replacement.
+The manifest is published after the data artifacts.
+
+The snapshot is not a multi-file filesystem transaction
+or a digitally signed authenticity guarantee.
+
+The verification implementation rejects missing artifacts,
+modified artifact contents, incorrect snapshot identifiers,
+and unexpected manifest artifact declarations.
+
+### 23.6 Reproduction
+
+Generate the complete consolidated snapshot:
+
+    python consolidate_ecc_ecdlp_literature.py
+
+Verify the existing consolidated snapshot without writes:
+
+    python consolidate_ecc_ecdlp_literature.py --verify-only
+
+Execute the dedicated consolidation tests:
+
+    python -m pytest -q tests/test_ecc_ecdlp_literature_consolidation.py
+
+Execute the complete literature regression suite:
+
+    python -m pytest -q tests/test_ecc_ecdlp_literature_*.py
+
+### 23.7 Validation checkpoint
+
+| Validation metric | Result |
+|---|---:|
+| Registered sources | 9 |
+| Represented sources | 8 |
+| Deferred sources | 1 |
+| Original observations preserved | 195 |
+| Successfully normalized observations | 195 |
+| Verified rational unit conversions | 195 |
+| Logical observations | 132 |
+| Physical observations | 63 |
+| Generated data artifacts | 5 |
+| Generated provenance manifests | 1 |
+| Verified input hashes | 3 |
+| Verified implementation hashes | 6 |
+| Verified output hashes | 5 |
+| Dedicated consolidation tests passed | 14 |
+| Complete literature regression tests passed | 215 |
+| Additional subtests passed | 18 |
+| Artifact writes during repeat generation | 0 |
+
+Observation dataset SHA-256:
+
+db843ab9cc9f63606626d568208de84d1a56f155b5946a87a3bbcf2df8e06486
+
+Consolidated snapshot SHA-256:
+
+87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521
+
+The consolidated snapshot constitutes the reproducible
+input checkpoint for subsequent literature comparability
+analysis.
+
+The source registry and original quantitative observation
+dataset remain unchanged by the consolidation procedure.

@@ -739,3 +739,149 @@ a published scientific resource observation.
 The validation checkpoint establishes the
 infrastructure for subsequent literature-based
 resource extraction and scientific comparison.
+
+## 19. Verified logical resource literature extraction
+
+### 19.1 Roetteler et al. (2017)
+
+Source edition: arXiv:1706.06752v3.
+
+Evidence: Section 5, Table 2, page 21.
+
+The reviewed extraction covers seven prime-field widths:
+
+- 110 bits
+- 160 bits
+- 192 bits
+- 224 bits
+- 256 bits
+- 384 bits
+- 521 bits
+
+For each field width, the dataset preserves three reported
+logical resource metrics:
+
+- Logical qubits.
+- Toffoli gate count.
+- Toffoli depth.
+
+The total extraction contains 21 observations.
+
+Reported rounded gate counts and depths retain their
+original numerical precision and estimate semantics.
+
+Individual curve identities are not inferred solely from
+the field-width labels.
+
+The published Toffoli-depth metric is not interpreted as
+Clifford+T circuit depth or physical execution time.
+
+### 19.2 Haner et al. (2020)
+
+Source edition: arXiv:2001.09580v1.
+
+Evidence: Section 6, Table 1, page 12.
+
+The reviewed extraction covers three NIST prime-field
+elliptic curves:
+
+- P-256
+- P-384
+- P-521
+
+Each curve includes three circuit optimization strategies:
+
+- Low W: logical circuit width.
+- Low T: T-gate count.
+- Low D: overall circuit depth.
+
+Five registered logical resource metrics are extracted
+for each configuration:
+
+- Logical qubits.
+- Clifford gate count.
+- T-gate count.
+- T-depth.
+- Overall circuit depth.
+
+The total extraction contains nine configurations and
+45 observations.
+
+Published binary-exponent expressions are preserved
+alongside exact decimal representations of those expressions.
+
+Exact numerical representation does not imply that the
+underlying published resource estimate is exact.
+
+The estimates originate from Q# component resource
+estimation and analytical composition.
+
+The authors' extrapolation of lookup costs for window
+sizes above 18 is recorded explicitly.
+
+Adapted Roetteler comparison rows are excluded to avoid
+mixing original observations with secondary estimates.
+
+Measurement counts, aggregate gate counts, and fitted
+asymptotic expressions are outside the current extraction
+scope.
+
+### 19.3 Scientific comparability limitations
+
+The extracted observations represent published logical
+resource estimates rather than QARW-generated benchmarks
+or quantum hardware measurements.
+
+Toffoli counts, T-gate counts, Toffoli depth, T-depth,
+and overall circuit depth remain distinct resource metrics.
+
+No unverified gate-basis conversion is performed.
+
+Source-specific resource definitions are preserved.
+
+Unknown execution-equivalence contracts are not inferred.
+
+Consequently, matching field widths or metric labels alone
+do not establish direct quantitative comparability.
+
+No physical resource estimate, certified recovery
+probability, or cumulative recovery cost is inferred
+from these logical observations.
+
+The source editions and evidence locations were reviewed,
+but independent document-byte hashes are unavailable.
+
+Observation-level source review records completion of the
+selected extraction, not exhaustive review of each paper.
+
+### 19.4 Ingestion and regression validation
+
+| Validation | Result |
+| --- | ---: |
+| Roetteler observations | 21 |
+| Haner observations | 45 |
+| Total observations | 66 |
+| Source-reviewed observations | 66 |
+| Pending observations | 0 |
+| Regression tests passed | 135 |
+| Subtests passed | 18 |
+| Failed tests | 0 |
+| Roetteler repeat observations skipped | 21 |
+| Haner repeat observations skipped | 45 |
+| Duplicate observations created | 0 |
+
+Registry SHA-256:
+
+2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f
+
+Observation dataset SHA-256:
+
+f4fbdd624aa264abce677d5de972b619face4ba837b38d3c6510f79f48eca756
+
+Initial and repeat ingestion produced identical dataset
+hashes for each respective extraction checkpoint.
+
+The reusable ingestion layer validates complete datasets,
+rejects conflicting and duplicate observations, preserves
+existing records, and performs atomic dataset replacement
+under the single-writer assumption.

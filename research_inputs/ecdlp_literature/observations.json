@@ -2,5 +2,3642 @@
   "schema_version": 1,
   "dataset_kind": "published_ecdlp_resource_observations",
   "registry_sha256": "2933e8f59d2ec984f768ddff7f0fdaf5b2e528d7d84a0f0b6ee55516a307869f",
-  "observations": []
+  "observations": [
+    {
+      "observation_id": "roetteler_2017_table2_n110_logical_qubits",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n110",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "roetteler_2017_logical_circuit_width",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 110,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1014",
+        "source_unit_label": "#Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1014"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 110 bits; column #Qubits",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Reported logical circuit width, not a proven minimum.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n110_toffoli_count",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n110",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "roetteler_2017_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 110,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "9.44 · 10^9",
+        "source_unit_label": "#Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "9.44e9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 110 bits; column #Toffoli gates",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Simulation-based algorithm resource estimate, preserving the reported rounded precision.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n110_toffoli_depth",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n110",
+      "context": {
+        "metric_id": "toffoli_depth",
+        "definition_id": "roetteler_2017_toffoli_only_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 110,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "8.66 · 10^9",
+        "source_unit_label": "Toffoli depth",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "8.66e9"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 110 bits; column Toffoli depth",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "NOT and CNOT operations do not increment the reported Toffoli-depth counters.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n160_logical_qubits",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n160",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "roetteler_2017_logical_circuit_width",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 160,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1466",
+        "source_unit_label": "#Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1466"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 160 bits; column #Qubits",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Reported logical circuit width, not a proven minimum.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n160_toffoli_count",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n160",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "roetteler_2017_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 160,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.97 · 10^10",
+        "source_unit_label": "#Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "2.97e10"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 160 bits; column #Toffoli gates",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Simulation-based algorithm resource estimate, preserving the reported rounded precision.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n160_toffoli_depth",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n160",
+      "context": {
+        "metric_id": "toffoli_depth",
+        "definition_id": "roetteler_2017_toffoli_only_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 160,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2.73 · 10^10",
+        "source_unit_label": "Toffoli depth",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "2.73e10"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 160 bits; column Toffoli depth",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "NOT and CNOT operations do not increment the reported Toffoli-depth counters.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n192_logical_qubits",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n192",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "roetteler_2017_logical_circuit_width",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 192,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1754",
+        "source_unit_label": "#Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "1754"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 192 bits; column #Qubits",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Reported logical circuit width, not a proven minimum.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n192_toffoli_count",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n192",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "roetteler_2017_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 192,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "5.30 · 10^10",
+        "source_unit_label": "#Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "5.30e10"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 192 bits; column #Toffoli gates",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Simulation-based algorithm resource estimate, preserving the reported rounded precision.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n192_toffoli_depth",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n192",
+      "context": {
+        "metric_id": "toffoli_depth",
+        "definition_id": "roetteler_2017_toffoli_only_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 192,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4.86 · 10^10",
+        "source_unit_label": "Toffoli depth",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "4.86e10"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 192 bits; column Toffoli depth",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "NOT and CNOT operations do not increment the reported Toffoli-depth counters.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n224_logical_qubits",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n224",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "roetteler_2017_logical_circuit_width",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 224,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2042",
+        "source_unit_label": "#Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2042"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 224 bits; column #Qubits",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Reported logical circuit width, not a proven minimum.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n224_toffoli_count",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n224",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "roetteler_2017_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 224,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "8.43 · 10^10",
+        "source_unit_label": "#Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "8.43e10"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 224 bits; column #Toffoli gates",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Simulation-based algorithm resource estimate, preserving the reported rounded precision.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n224_toffoli_depth",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n224",
+      "context": {
+        "metric_id": "toffoli_depth",
+        "definition_id": "roetteler_2017_toffoli_only_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 224,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "7.73 · 10^10",
+        "source_unit_label": "Toffoli depth",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "7.73e10"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 224 bits; column Toffoli depth",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "NOT and CNOT operations do not increment the reported Toffoli-depth counters.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n256_logical_qubits",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n256",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "roetteler_2017_logical_circuit_width",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2330",
+        "source_unit_label": "#Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2330"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 256 bits; column #Qubits",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Reported logical circuit width, not a proven minimum.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n256_toffoli_count",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n256",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "roetteler_2017_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.26 · 10^11",
+        "source_unit_label": "#Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.26e11"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 256 bits; column #Toffoli gates",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Simulation-based algorithm resource estimate, preserving the reported rounded precision.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n256_toffoli_depth",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n256",
+      "context": {
+        "metric_id": "toffoli_depth",
+        "definition_id": "roetteler_2017_toffoli_only_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.16 · 10^11",
+        "source_unit_label": "Toffoli depth",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "1.16e11"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 256 bits; column Toffoli depth",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "NOT and CNOT operations do not increment the reported Toffoli-depth counters.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n384_logical_qubits",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n384",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "roetteler_2017_logical_circuit_width",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3484",
+        "source_unit_label": "#Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3484"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 384 bits; column #Qubits",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Reported logical circuit width, not a proven minimum.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n384_toffoli_count",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n384",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "roetteler_2017_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4.52 · 10^11",
+        "source_unit_label": "#Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "4.52e11"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 384 bits; column #Toffoli gates",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Simulation-based algorithm resource estimate, preserving the reported rounded precision.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n384_toffoli_depth",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n384",
+      "context": {
+        "metric_id": "toffoli_depth",
+        "definition_id": "roetteler_2017_toffoli_only_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4.15 · 10^11",
+        "source_unit_label": "Toffoli depth",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "4.15e11"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 384 bits; column Toffoli depth",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "NOT and CNOT operations do not increment the reported Toffoli-depth counters.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n521_logical_qubits",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n521",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "roetteler_2017_logical_circuit_width",
+        "value_kind": "exact",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": null,
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4719",
+        "source_unit_label": "#Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "4719"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 521 bits; column #Qubits",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Reported logical circuit width, not a proven minimum.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n521_toffoli_count",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n521",
+      "context": {
+        "metric_id": "toffoli_count",
+        "definition_id": "roetteler_2017_toffoli_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.14 · 10^12",
+        "source_unit_label": "#Toffoli gates",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "1.14e12"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 521 bits; column #Toffoli gates",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "Simulation-based algorithm resource estimate, preserving the reported rounded precision.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "roetteler_2017_table2_n521_toffoli_depth",
+      "source_id": "roetteler_2017",
+      "edition_identifier": "1706.06752v3",
+      "scenario_id": "roetteler_2017_table2_n521",
+      "context": {
+        "metric_id": "toffoli_depth",
+        "definition_id": "roetteler_2017_toffoli_only_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": null,
+        "execution_contract_id": null,
+        "gate_basis_id": "roetteler_2017_toffoli_network",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.05 · 10^12",
+        "source_unit_label": "Toffoli depth",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "1.05e12"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/1706.06752v3",
+        "locator": "Section 5, Table 2, printed page 21; ECDLP row 521 bits; column Toffoli depth",
+        "document_url": "https://arxiv.org/pdf/1706.06752",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "curve_form": "Short Weierstrass over a prime field",
+        "implementation": "F# implementation in LIQUi|>",
+        "estimation_method": "Logical resource estimation based on classical circuit simulation",
+        "source_curve_context": "Table 2 identifies observations by prime-field width",
+        "recovery_probability": null
+      },
+      "notes": [
+        "NOT and CNOT operations do not increment the reported Toffoli-depth counters.",
+        "Classical simulation duration is not included as physical quantum execution runtime.",
+        "No QARW-generated production-scale circuit measurement is implied."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_w_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_w",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2124",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2124"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_w_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_w",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.32 · 2^34",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "22677427322.88"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_w_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_w",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.72 · 2^32",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "7387343749.12"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_w_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_w",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.98 · 2^30",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "2126008811.52"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_w_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_w",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.89 · 2^32",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "8117488189.44"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_t_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_t",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2619",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2619"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_t_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_t",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.75 · 2^33",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "15032385536.00"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_t_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_t",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.08 · 2^31",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "2319282339.84"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_t_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_t",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.44 · 2^29",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "773094113.28"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_t_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_t",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.85 · 2^31",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "3972844748.80"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_d_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_d",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "2871",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "2871"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_d_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_d",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.04 · 2^34",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "17867063951.36"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_d_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_d",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.34 · 2^32",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "5755256176.64"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_d_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_d",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.12 · 2^24",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "18790481.92"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p256_low_d_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p256_low_d",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 256,
+        "curve_id": "nist_p256",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.40 · 2^27",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "187904819.20"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_w_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_w",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3151",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3151"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "21",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_w_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_w",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.46 · 2^36",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "100330436034.56"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "21",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_w_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_w",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.51 · 2^34",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "25941602467.84"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "21",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_w_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_w",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.68 · 2^32",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "7215545057.28"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "21",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_w_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_w",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.77 · 2^34",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "30408368455.68"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "21",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_t_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_t",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "3901",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "3901"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_t_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_t",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.05 · 2^35",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "36077725286.40"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_t_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_t",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.74 · 2^32",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "7473243095.04"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_t_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_t",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.21 · 2^31",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "2598455214.08"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_t_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_t",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.31 · 2^33",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "11252814315.52"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "19",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_d_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_d",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4278",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "4278"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_d_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_d",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.73 · 2^35",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "59442347376.64"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_d_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_d",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.13 · 2^34",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "19413252177.92"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_d_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_d",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.23 · 2^25",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "41271951.36"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p384_low_d_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p384_low_d",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 384,
+        "curve_id": "nist_p384",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.48 · 2^28",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "397284474.88"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_w_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_w",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "4258",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "4258"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "22",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_w_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_w",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.85 · 2^37",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "254262063923.20"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "22",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_w_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_w",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.82 · 2^35",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "62534723829.76"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "22",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_w_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_w",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.99 · 2^33",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "17093969838.08"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "22",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_w_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_w",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.09 · 2^36",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "74904229642.24"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "logical_qubits",
+        "window_size": "22",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_t_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_t",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "5273",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "5273"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "20",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_t_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_t",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.45 · 2^35",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "49821620633.60"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "20",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_t_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_t",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.00 · 2^34",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "17179869184.00"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "20",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_t_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_t",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.40 · 2^32",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "6012954214.40"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "20",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_t_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_t",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.54 · 2^34",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "26456998543.36"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "t_count",
+        "window_size": "20",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "yes",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_d_logical_qubits",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_d",
+      "context": {
+        "metric_id": "logical_qubits",
+        "definition_id": "haner_2020_logical_qubits",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "5789",
+        "source_unit_label": "Width / Qubits",
+        "unit": "qubits",
+        "relation": "eq",
+        "values": [
+          "5789"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Width / Qubits",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_d_clifford_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_d",
+      "context": {
+        "metric_id": "clifford_count",
+        "definition_id": "haner_2020_clifford_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.10 · 2^37",
+        "source_unit_label": "Gates / Cliffords",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "151182848819.20"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Gates / Cliffords",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_d_t_count",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_d",
+      "context": {
+        "metric_id": "t_count",
+        "definition_id": "haner_2020_t_count",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.43 · 2^35",
+        "source_unit_label": "Gates / T",
+        "unit": "gates",
+        "relation": "approx",
+        "values": [
+          "49134425866.24"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Gates / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_d_t_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_d",
+      "context": {
+        "metric_id": "t_depth",
+        "definition_id": "haner_2020_t_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.13 · 2^26",
+        "source_unit_label": "Depth / T",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "75833016.32"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Depth / T",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    },
+    {
+      "observation_id": "haner_2020_p521_low_d_circuit_depth",
+      "source_id": "haner_2020",
+      "edition_identifier": "2001.09580v1",
+      "scenario_id": "haner_2020_p521_low_d",
+      "context": {
+        "metric_id": "circuit_depth",
+        "definition_id": "haner_2020_circuit_depth",
+        "value_kind": "estimate",
+        "scope": "single_execution",
+        "workload_id": "ecdlp",
+        "field_type": "prime",
+        "field_bits": 521,
+        "curve_id": "nist_p521",
+        "execution_contract_id": null,
+        "gate_basis_id": "haner_2020_clifford_t",
+        "component_id": null,
+        "physical_assumption_id": null,
+        "recovery_model_id": null,
+        "target_confidence": null
+      },
+      "reported_value": {
+        "original_text": "1.27 · 2^29",
+        "source_unit_label": "Depth / All gates",
+        "unit": "layers",
+        "relation": "approx",
+        "values": [
+          "681826058.24"
+        ]
+      },
+      "evidence": {
+        "source_url": "https://arxiv.org/abs/2001.09580v1",
+        "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Depth / All gates",
+        "document_url": "https://arxiv.org/pdf/2001.09580",
+        "document_sha256": null,
+        "review_status": "source_reviewed",
+        "reviewed_on": "2026-12-27"
+      },
+      "assumptions": {
+        "optimization_target": "circuit_depth",
+        "window_size": "15",
+        "arithmetic_representation": "affine_weierstrass",
+        "gate_basis": "clifford_t",
+        "fourier_method": "semiclassical",
+        "resource_estimation_method": "qsharp_point_addition_and_analytical_composition",
+        "lookup_cost_extrapolation": "no",
+        "recovery_probability": null,
+        "physical_error_rate": null
+      },
+      "notes": [
+        "Published logical resource estimate, not a quantum hardware measurement.",
+        "The paper composes point-addition resource estimates into full-algorithm resource estimates.",
+        "Lookup costs for window sizes above 18 are extrapolated by the authors.",
+        "The numeric expression preserves reported precision and does not establish exact gate counts.",
+        "No certified recovery probability or repeated-execution cost is inferred."
+      ]
+    }
+  ]
 }

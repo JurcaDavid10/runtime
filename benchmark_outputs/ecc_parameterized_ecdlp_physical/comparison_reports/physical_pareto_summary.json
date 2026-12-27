@@ -1,0 +1,46 @@
+[
+  {
+    "certified_count": 10422,
+    "comparison_group_count": 243,
+    "dominated_count": 9972,
+    "empty_group_count": 18,
+    "excluded_count": 1242,
+    "nondominated_count": 450,
+    "scope": "hardware_sensitivity",
+    "source_count": 11664,
+    "unique_nondominated_vectors": 225
+  },
+  {
+    "certified_count": 2592,
+    "comparison_group_count": 9,
+    "dominated_count": 2490,
+    "empty_group_count": 0,
+    "excluded_count": 0,
+    "nondominated_count": 102,
+    "scope": "joint_circuit_factory",
+    "source_count": 2592,
+    "unique_nondominated_vectors": 51
+  },
+  {
+    "certified_count": 2592,
+    "comparison_group_count": 432,
+    "dominated_count": 212,
+    "empty_group_count": 0,
+    "excluded_count": 0,
+    "nondominated_count": 2380,
+    "scope": "matched_factories",
+    "source_count": 2592,
+    "unique_nondominated_vectors": 2380
+  },
+  {
+    "certified_count": 10990,
+    "comparison_group_count": 430,
+    "dominated_count": 10380,
+    "empty_group_count": 184,
+    "excluded_count": 9650,
+    "nondominated_count": 610,
+    "scope": "reference_hardware",
+    "source_count": 20640,
+    "unique_nondominated_vectors": 249
+  }
+]

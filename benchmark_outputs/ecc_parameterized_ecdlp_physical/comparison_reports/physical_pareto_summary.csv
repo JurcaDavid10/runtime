@@ -1,0 +1,5 @@
+certified_count,comparison_group_count,dominated_count,empty_group_count,excluded_count,nondominated_count,scope,source_count,unique_nondominated_vectors
+10422,243,9972,18,1242,450,hardware_sensitivity,11664,225
+2592,9,2490,0,0,102,joint_circuit_factory,2592,51
+2592,432,212,0,0,2380,matched_factories,2592,2380
+10990,430,10380,184,9650,610,reference_hardware,20640,249

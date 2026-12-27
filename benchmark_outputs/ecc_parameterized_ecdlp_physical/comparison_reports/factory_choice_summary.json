@@ -1,0 +1,51 @@
+[
+  {
+    "configuration_count": 240,
+    "objective": "physical_qubit_seconds_99_percent_upper_bound",
+    "optimal_factory_counts": [
+      8
+    ]
+  },
+  {
+    "configuration_count": 192,
+    "objective": "physical_qubit_seconds_99_percent_upper_bound",
+    "optimal_factory_counts": [
+      16
+    ]
+  },
+  {
+    "configuration_count": 6,
+    "objective": "physical_runtime_s_99_percent_upper_bound",
+    "optimal_factory_counts": [
+      16
+    ]
+  },
+  {
+    "configuration_count": 426,
+    "objective": "physical_runtime_s_99_percent_upper_bound",
+    "optimal_factory_counts": [
+      32
+    ]
+  },
+  {
+    "configuration_count": 252,
+    "objective": "total_physical_qubits",
+    "optimal_factory_counts": [
+      1
+    ]
+  },
+  {
+    "configuration_count": 120,
+    "objective": "total_physical_qubits",
+    "optimal_factory_counts": [
+      2
+    ]
+  },
+  {
+    "configuration_count": 60,
+    "objective": "total_physical_qubits",
+    "optimal_factory_counts": [
+      4
+    ]
+  }
+]

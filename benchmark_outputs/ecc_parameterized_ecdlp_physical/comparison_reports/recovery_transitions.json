@@ -1,0 +1,129 @@
+[
+  {
+    "comparison_count": 3888,
+    "dimension": "cycle_time_us",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 3474,
+      "PHYSICALLY_INFEASIBLE->PHYSICALLY_INFEASIBLE": 414
+    },
+    "source_level": 0.1,
+    "target_level": 1.0
+  },
+  {
+    "comparison_count": 3888,
+    "dimension": "cycle_time_us",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 3474,
+      "PHYSICALLY_INFEASIBLE->PHYSICALLY_INFEASIBLE": 414
+    },
+    "source_level": 1.0,
+    "target_level": 10.0
+  },
+  {
+    "comparison_count": 1376,
+    "dimension": "epsilon_per_rotation",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 1216,
+      "NO_LOGICAL_CERTIFICATE->NO_LOGICAL_CERTIFICATE": 160
+    },
+    "source_level": 0.001,
+    "target_level": 0.0001
+  },
+  {
+    "comparison_count": 1376,
+    "dimension": "epsilon_per_rotation",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 1136,
+      "NO_LOGICAL_CERTIFICATE->CERTIFIED": 80,
+      "NO_LOGICAL_CERTIFICATE->NO_LOGICAL_CERTIFICATE": 160
+    },
+    "source_level": 0.01,
+    "target_level": 0.001
+  },
+  {
+    "comparison_count": 432,
+    "dimension": "factories",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 432
+    },
+    "source_level": 1,
+    "target_level": 2
+  },
+  {
+    "comparison_count": 432,
+    "dimension": "factories",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 432
+    },
+    "source_level": 2,
+    "target_level": 4
+  },
+  {
+    "comparison_count": 432,
+    "dimension": "factories",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 432
+    },
+    "source_level": 4,
+    "target_level": 8
+  },
+  {
+    "comparison_count": 432,
+    "dimension": "factories",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 432
+    },
+    "source_level": 8,
+    "target_level": 16
+  },
+  {
+    "comparison_count": 432,
+    "dimension": "factories",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 432
+    },
+    "source_level": 16,
+    "target_level": 32
+  },
+  {
+    "comparison_count": 3888,
+    "dimension": "physical_error_rate",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 3474,
+      "PHYSICALLY_INFEASIBLE->PHYSICALLY_INFEASIBLE": 414
+    },
+    "source_level": 0.0001,
+    "target_level": 0.001
+  },
+  {
+    "comparison_count": 3888,
+    "dimension": "physical_error_rate",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 3474,
+      "PHYSICALLY_INFEASIBLE->PHYSICALLY_INFEASIBLE": 414
+    },
+    "source_level": 0.001,
+    "target_level": 0.003
+  },
+  {
+    "comparison_count": 3888,
+    "dimension": "residual_magic_error",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 3834,
+      "PHYSICALLY_INFEASIBLE->CERTIFIED": 54
+    },
+    "source_level": 1e-11,
+    "target_level": 1e-12
+  },
+  {
+    "comparison_count": 3888,
+    "dimension": "residual_magic_error",
+    "recovery_transition_counts": {
+      "CERTIFIED->CERTIFIED": 2700,
+      "PHYSICALLY_INFEASIBLE->CERTIFIED": 1134,
+      "PHYSICALLY_INFEASIBLE->PHYSICALLY_INFEASIBLE": 54
+    },
+    "source_level": 1e-10,
+    "target_level": 1e-11
+  }
+]

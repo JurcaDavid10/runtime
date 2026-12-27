@@ -1,0 +1,8 @@
+configuration_count,objective,optimal_factory_counts
+240,physical_qubit_seconds_99_percent_upper_bound,[8]
+192,physical_qubit_seconds_99_percent_upper_bound,[16]
+6,physical_runtime_s_99_percent_upper_bound,[16]
+426,physical_runtime_s_99_percent_upper_bound,[32]
+252,total_physical_qubits,[1]
+120,total_physical_qubits,[2]
+60,total_physical_qubits,[4]

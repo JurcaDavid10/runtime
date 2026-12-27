@@ -1,0 +1,470 @@
+[
+  {
+    "configuration_count": 48,
+    "field_bits": 3,
+    "modulus": 5,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 23,
+        "median": 23.0,
+        "minimum": 23
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 451472361.410952,
+        "median": 256591618.56736797,
+        "minimum": 138882479.27084997
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.5338761293132438,
+        "median": 0.5278464460682124,
+        "minimum": 0.5149616183544892
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 2093.755734,
+        "median": 1227.0776805,
+        "minimum": 691.5424949999999
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 7,
+        "median": 7.0,
+        "minimum": 7
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 18449382,
+        "median": 10688832.0,
+        "minimum": 5959338
+      },
+      "serial_runtime_s": {
+        "maximum": 299.107962,
+        "median": 175.2968115,
+        "minimum": 98.79178499999999
+      },
+      "t_count": {
+        "maximum": 2635626,
+        "median": 1526976.0,
+        "minimum": 851334
+      },
+      "total_physical_qubits": {
+        "maximum": 221970,
+        "median": 211400.0,
+        "minimum": 200830
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 3,
+    "modulus": 7,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 23,
+        "median": 23.0,
+        "minimum": 23
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 457517062.74582,
+        "median": 235025273.360829,
+        "minimum": 125538412.29285999
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.6059837062467994,
+        "median": 0.5996765699068679,
+        "minimum": 0.5863089569476447
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 2061.166206,
+        "median": 1092.8502095,
+        "minimum": 605.9622549999999
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 6,
+        "median": 6.0,
+        "minimum": 5
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 18162900,
+        "median": 9530037.0,
+        "minimum": 5258430
+      },
+      "serial_runtime_s": {
+        "maximum": 343.527701,
+        "median": 200.86112749999998,
+        "minimum": 113.256554
+      },
+      "t_count": {
+        "maximum": 3027150,
+        "median": 1749672.0,
+        "minimum": 976194
+      },
+      "total_physical_qubits": {
+        "maximum": 228312,
+        "median": 217742.0,
+        "minimum": 207172
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 4,
+    "modulus": 11,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 25,
+        "median": 25.0,
+        "minimum": 25
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 3007173937.218,
+        "median": 1501313793.16785,
+        "minimum": 752555901.0077999
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.7547741943630889,
+        "median": 0.7259469640638827,
+        "minimum": 0.6106643046729798
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 9119.94425,
+        "median": 4709.039225,
+        "minimum": 2449.2956999999997
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 5,
+        "median": 4.0,
+        "minimum": 4
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 73923090,
+        "median": 37789613.0,
+        "minimum": 19484216
+      },
+      "serial_runtime_s": {
+        "maximum": 1876.622725,
+        "median": 1084.6767874999998,
+        "minimum": 603.26685
+      },
+      "t_count": {
+        "maximum": 15245550,
+        "median": 8711164.0,
+        "minimum": 4791818
+      },
+      "total_physical_qubits": {
+        "maximum": 337230,
+        "median": 322242.0,
+        "minimum": 307254
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 5,
+    "modulus": 17,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 27,
+        "median": 26.0,
+        "minimum": 25
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 12874831497.20007,
+        "median": 5766821889.238253,
+        "minimum": 2511183512.7456
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.7550283532580523,
+        "median": 0.72510442103616,
+        "minimum": 0.6076953430042953
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 28141.831215,
+        "median": 13928.051185499999,
+        "minimum": 6885.4632
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 5,
+        "median": 4.0,
+        "minimum": 4
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 211763590,
+        "median": 107690443.0,
+        "minimum": 54924936
+      },
+      "serial_runtime_s": {
+        "maximum": 5685.210827999999,
+        "median": 3177.3080414999995,
+        "minimum": 1712.3087249999999
+      },
+      "t_count": {
+        "maximum": 42813650,
+        "median": 24463024.0,
+        "minimum": 13651998
+      },
+      "total_physical_qubits": {
+        "maximum": 466240,
+        "median": 414850.0,
+        "minimum": 364708
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 5,
+    "modulus": 31,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 27,
+        "median": 26.0,
+        "minimum": 25
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 18071641511.3412,
+        "median": 7233730659.453276,
+        "minimum": 2888028544.3464
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.7250683667735487,
+        "median": 0.6947863413748754,
+        "minimum": 0.5765720718195697
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 37135.697400000005,
+        "median": 15944.792003999999,
+        "minimum": 7411.1303
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 6,
+        "median": 4.0,
+        "minimum": 4
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 279387708,
+        "median": 117558136.0,
+        "minimum": 59027896
+      },
+      "serial_runtime_s": {
+        "maximum": 6246.127485,
+        "median": 3449.0316175,
+        "minimum": 1843.7255
+      },
+      "t_count": {
+        "maximum": 47025550,
+        "median": 26541484.0,
+        "minimum": 14677738
+      },
+      "total_physical_qubits": {
+        "maximum": 495380,
+        "median": 441910.0,
+        "minimum": 389688
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 6,
+    "modulus": 61,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 27,
+        "median": 27.0,
+        "minimum": 27
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 114499266978.87646,
+        "median": 37342590169.23846,
+        "minimum": 17456818606.44579
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.6308110892665295,
+        "median": 0.5843267714135254,
+        "minimum": 0.3733734746781403
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 192611.84508,
+        "median": 62208.205064999995,
+        "minimum": 31364.775584999996
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 10,
+        "median": 6.0,
+        "minimum": 5
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 1450619940,
+        "median": 459589830.0,
+        "minimum": 231895590
+      },
+      "serial_runtime_s": {
+        "maximum": 19356.060213,
+        "median": 11039.129860500001,
+        "minimum": 6178.079412
+      },
+      "t_count": {
+        "maximum": 145831566,
+        "median": 82247340.0,
+        "minimum": 45609546
+      },
+      "total_physical_qubits": {
+        "maximum": 606112,
+        "median": 581343.0,
+        "minimum": 556574
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 7,
+    "modulus": 127,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 29,
+        "median": 27.0,
+        "minimum": 27
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 342412639735.5404,
+        "median": 68778949384.83313,
+        "minimum": 25449207157.048897
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.6865002901179145,
+        "median": 0.6189593845094317,
+        "minimum": 0.3004839957423428
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 440899.999917,
+        "median": 100303.904205,
+        "minimum": 40432.533804
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 13,
+        "median": 5.0,
+        "minimum": 4
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 3092451518,
+        "median": 740677270.0,
+        "minimum": 298779032
+      },
+      "serial_runtime_s": {
+        "maximum": 34068.252831,
+        "median": 17928.726705,
+        "minimum": 9965.807864999999
+      },
+      "t_count": {
+        "maximum": 239035550,
+        "median": 133570190.0,
+        "minimum": 73540094
+      },
+      "total_physical_qubits": {
+        "maximum": 776622,
+        "median": 658564.0,
+        "minimum": 629424
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 8,
+    "modulus": 251,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 29,
+        "median": 29.0,
+        "minimum": 29
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 3850860852115.138,
+        "median": 300978797294.0907,
+        "minimum": 117242729101.59508
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.6352164994513173,
+        "median": 0.5504151162990969,
+        "minimum": 0.09006905673087133
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 4180320.2517999997,
+        "median": 323190.379302,
+        "minimum": 135692.263385
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 49,
+        "median": 6.0,
+        "minimum": 5
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 29331428714,
+        "median": 2221898628.0,
+        "minimum": 933543310
+      },
+      "serial_runtime_s": {
+        "maximum": 85527.102325,
+        "median": 48355.953038499996,
+        "minimum": 26924.008552
+      },
+      "t_count": {
+        "maximum": 600220406,
+        "median": 335525024.0,
+        "minimum": 185088842
+      },
+      "total_physical_qubits": {
+        "maximum": 941360,
+        "median": 902697.0,
+        "minimum": 864034
+      }
+    }
+  },
+  {
+    "configuration_count": 48,
+    "field_bits": 9,
+    "modulus": 257,
+    "resource_ranges": {
+      "code_distance": {
+        "maximum": 31,
+        "median": 29.0,
+        "minimum": 29
+      },
+      "physical_qubit_seconds_99_percent_upper_bound": {
+        "maximum": 12138358806223.477,
+        "median": 484103133778.65405,
+        "minimum": 168565563115.67938
+      },
+      "physical_recovery_probability_lower_bound": {
+        "maximum": 0.8065943749349521,
+        "median": 0.6972226744563019,
+        "minimum": 0.07804842398385475
+      },
+      "physical_runtime_s_99_percent_upper_bound": {
+        "maximum": 10746208.931558,
+        "median": 484008.752072,
+        "minimum": 182321.738268
+      },
+      "physical_shots_99_percent_upper_bound": {
+        "maximum": 57,
+        "median": 4.0,
+        "minimum": 3
+      },
+      "physical_t_count_99_percent_upper_bound": {
+        "maximum": 70652634210,
+        "median": 3338131752.0,
+        "minimum": 1257966198
+      },
+      "serial_runtime_s": {
+        "maximum": 203065.161604,
+        "median": 108045.962447,
+        "minimum": 60487.184594
+      },
+      "t_count": {
+        "maximum": 1335234642,
+        "median": 751478646.0,
+        "minimum": 417155994
+      },
+      "total_physical_qubits": {
+        "maximum": 1129548,
+        "median": 968256.0,
+        "minimum": 924550
+      }
+    }
+  }
+]

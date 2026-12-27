@@ -1060,3 +1060,196 @@ elliptic curves.
 It does not establish production cryptographic attack
 costs, practical quantum hardware feasibility or
 security thresholds for deployed cryptocurrencies.
+
+## 17. Final integration and validation checkpoint
+
+Validation date: 2026-12-27.
+
+Validated implementation and documentation checkpoint:
+1e3c1b8, on branch feature/crypto-resource-profiler.
+
+### 17.1 Repository regression testing
+
+The supported repository test suite was executed using:
+
+    python -m pytest -q \
+        --ignore-glob='*qrisp*' \
+        --durations=15 \
+        -ra
+
+| Metric | Result |
+|---|---:|
+| Passed tests | 1,562 |
+| Passed subtests | 226 |
+| Failed tests | 0 |
+| Skipped tests | 2 |
+| Warnings | 1 |
+| Pytest duration (seconds) | 5,497.46 |
+| Maximum resident memory (GiB) | 8.86 |
+
+Qrisp-related tests were excluded from this regression.
+
+The two skipped tests require explicit activation of
+extended full-width ECC validation.
+
+The single warning concerns a deprecated OpenTelemetry
+module imported through FastAPI.
+
+The regression includes the computationally expensive
+parameterized elliptic curve arithmetic and optimized
+RCCX tests.
+
+### 17.2 Cross-stage artifact integrity
+
+The final integrity audit covers the committed
+parameterized arithmetic and ECDLP benchmark manifests.
+
+| Verification category | Result |
+|---|---:|
+| Manifests verified | 27 |
+| Initial standard hash declarations verified | 1,896 |
+| Additional historical-format declarations verified | 28 |
+| Combined verified hash declarations | 1,924 |
+| Remaining errors | 0 |
+| Historical implementation fallbacks | 0 |
+
+Three earlier arithmetic manifests use nested source
+hash maps or source-directory-relative filenames.
+
+Their original declaration formats were handled
+explicitly without modifying the historical manifests,
+source artifacts or benchmark outputs.
+
+All additional implementation hashes matched the
+current repository files.
+
+The separate physical snapshot validation also
+confirmed all 641 recorded hash declarations across
+202 unique files.
+
+These physical snapshot declarations overlap the
+cross-stage audit and must not be added to its total
+as independent hash declarations.
+
+### 17.3 Independent scientific consistency verification
+
+Numerical verification independently checked logical
+configuration identities, physical scenario coverage,
+source record relationships, probability bounds and
+cumulative recovery budgets.
+
+| Verification category | Records |
+|---|---:|
+| End-to-end logical configurations | 4,128 |
+| Full-width logical configurations | 432 |
+| Reference physical recovery records | 20,640 |
+| Hardware sensitivity recovery records | 11,664 |
+| Factory recovery records | 2,592 |
+| Integrated recovery records | 34,896 |
+| Certified recovery budgets | 24,004 |
+| Increased conservative shot bounds | 6,312 |
+
+The independent checks reproduced the stored
+probability-bound arithmetic, repetition counts,
+runtime budgets, T-count budgets and physical
+qubit-second budgets for certified records.
+
+The aggregate recovery status counts also matched
+the consolidated scientific report.
+
+These checks establish numerical consistency under
+the documented assumptions. They do not independently
+validate the physical hardware model.
+
+### 17.4 Independent optimization verification
+
+The factory selections and physical Pareto fronts
+were independently reconstructed directly from the
+integrated recovery records.
+
+| Verification category | Result |
+|---|---:|
+| Factory selection groups | 432 |
+| Individual factory objective evaluations | 1,296 |
+| Physical Pareto comparison groups | 1,114 |
+| Nondominated physical records | 3,542 |
+| Physical Pareto summary scopes | 4 |
+
+| Pareto scope | Groups | Nondominated records | Unique vectors |
+|---|---:|---:|---:|
+| Reference hardware | 430 | 610 | 249 |
+| Hardware sensitivity | 243 | 450 | 225 |
+| Matched factories | 432 | 2,380 | 2,380 |
+| Joint circuit and factory | 9 | 102 | 51 |
+
+The independent verification used direct pairwise
+dominance comparisons over the recorded objectives.
+
+All reported frontier memberships, equivalent
+configuration multiplicities, group statistics and
+aggregate physical Pareto summaries were reproduced.
+
+### 17.5 Independent live MLflow verification
+
+The final live tracking backend verification was
+performed directly through MLflow's tracking client,
+without invoking the importer or creating new runs.
+
+| Verification category | Result |
+|---|---:|
+| Parsed publication receipts | 2 |
+| Identical publication run mappings | 685 |
+| Active and finished snapshot runs | 685 |
+| Grouped record artifacts verified | 684 |
+| Summary record identity verified | 1 |
+| Consolidated snapshot artifacts hash-verified | 59 |
+| Report output artifacts hash-verified | 41 |
+| Recovered source configuration records | 34,896 |
+| Grouped metric values counted | 65,832 |
+| New runs created during verification | 0 |
+| Verification duration (seconds) | 69.15 |
+
+Every recovered configuration record matched the
+corresponding committed integrated recovery record.
+
+Group-level configuration and recovery status counts
+were independently checked against the live metrics.
+
+The grouped metric value count provides a coverage
+check; this final independent audit did not separately
+recompute every logged marginal statistic.
+
+The earlier publication receipts established
+idempotent import behavior.
+
+The independent live verification additionally
+established the availability and integrity of the
+published research artifacts.
+
+### 17.6 Completion statement
+
+Milestone 8.7.3 completes the implemented
+parameterized ECDLP resource estimation workflow,
+including logical resource profiling, synthesis-aware
+recovery bounds, conditional physical resource
+estimation, hardware sensitivity analysis,
+multi-objective optimization, MLflow integration
+and consolidated scientific documentation.
+
+All executed regression checks and final integrity,
+numerical consistency and live MLflow verification
+checks passed.
+
+The independent final audits were performed using
+read-only verification commands against the
+committed datasets and local MLflow experiment.
+
+The completion statement is restricted to the
+implemented and evaluated toy-curve workloads,
+the documented resource models and the supported
+test environment.
+
+Production-scale cryptographic resource estimation,
+real fault-tolerant hardware execution and optional
+extended test configurations remain outside this
+completion checkpoint.

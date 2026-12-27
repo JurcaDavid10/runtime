@@ -1,0 +1,60 @@
+{
+  "basic_depth": 12,
+  "basis_gates": [
+    "h",
+    "t",
+    "tdg"
+  ],
+  "complete_width_profile_count": 30,
+  "configuration_counts": {
+    "precision_selections": 27,
+    "qft_width_resources": 30,
+    "rotation_candidates": 58
+  },
+  "denominators": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "epsilon_per_rotation": [
+    0.01,
+    0.001,
+    0.0001
+  ],
+  "error_metric": "phase_aligned_operator_norm",
+  "experiment": "ecc_parameterized_ecdlp_rotation_synthesis",
+  "input_sha256": {
+    "benchmark_outputs/ecc_ecdlp/rotation_synthesis/rotation_calibration.json": "e16e79c101a9bb9eb68d01066586e364efcce92b9f3149736f9f2821575a8bac"
+  },
+  "limitations": [
+    "Candidate selection minimizes T-count only within the calibrated library.",
+    "Rotation errors are conservative compositional operator bounds.",
+    "No hardware error model is included.",
+    "Gate sequences are stored in JSON; CSV contains candidate summaries."
+  ],
+  "maximum_recursion_degree": 5,
+  "maximum_scalar_width": 10,
+  "output_sha256": {
+    "precision_selections.csv": "bc6df69086b262c38acc87570f9dafed6879981da3479513216519f140b431ee",
+    "precision_selections.json": "9b2b148d9342f5d617d28dd507f1b53a5b8d88db65b860cebe6f1625d3bd5593",
+    "qft_width_resources.csv": "6ad9739470acb9a114223185f08feb569d5c10ccf3f9b2c31da7a4e550440a38",
+    "qft_width_resources.json": "9393464a13c10567ffd0c188abeb1601f1990c2c68b5f4ea5d521e8670285ffa",
+    "rotation_candidates.csv": "625009d2c2f28371d299c281592210091463d75cdcda432cb9239ecfc65fc586",
+    "rotation_candidates.json": "907238b377cf9fa6b9b4cceefe483ec0adc98c0a4055958ee1455228d2001356"
+  },
+  "precision_verified_count": 27,
+  "qiskit_version": "2.1.2",
+  "source_sha256": {
+    "benchmark_ecc_ecdlp_logical_stages.py": "0f1256abfeb3836cfc6b6969b9956608dbd99751642b1011c2f5ecebc7afc3af",
+    "ecc_ecdlp_fourier.py": "12348eb3f5130f37f1d83b029e4fa351eec6364630cfb7d7d35db4f1273737aa",
+    "ecc_ecdlp_rotation_synthesis.py": "bc8ac66b9cc6a6b96a697ae97880f36ebb50acd84800bc9345c07495d8b02edd",
+    "ecc_parameterized_ecdlp_rotation_synthesis.py": "7fb92b304d59a6e665046108c02b6948da7b2d0042a1d699600d0957dc0da791",
+    "src/q8s/runtime/qprov/fault_tolerant_resources.py": "2480756833f7074025ac226051df92dcf748c5ab2f8da6ab241f8ab9754997b8"
+  }
+}

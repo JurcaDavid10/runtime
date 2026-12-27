@@ -1790,3 +1790,337 @@ resource trade-off analysis.
 
 The source registry, published observation dataset and
 consolidated normalization artifacts remain unchanged.
+
+## 25. Descriptive logical resource trade-off analysis
+
+Milestone 8.7.4C.3 introduces deterministic scenario-level
+aggregation of normalized logical ECDLP resource observations
+and descriptive assessment of reported architecture variants.
+
+### 25.1 Implementation
+
+The analysis is implemented in:
+
+- analyze_ecc_ecdlp_literature_tradeoffs.py
+- tests/test_ecc_ecdlp_literature_tradeoffs.py
+
+The module independently verifies the current consolidated
+literature snapshot and the logical pairwise comparability
+snapshot before constructing resource profiles.
+
+Each profile groups observations according to:
+
+- Source identity and registered edition.
+- Reported scenario identity.
+- Field type and field width.
+- Curve identity.
+- Execution scope.
+- Workload identity.
+- Component identity.
+
+Original quantitative observations and normalized values
+are preserved exactly within the generated profiles.
+
+Profile association does not establish execution-contract
+equivalence between observations or scenarios.
+
+Unknown context fields remain unknown. Duplicate metric
+identifiers are retained and explicitly marked rather than
+silently resolved.
+
+Profiles with ambiguous duplicate metrics are excluded from
+candidate variant comparisons.
+
+### 25.2 Resource profile coverage
+
+| Literature source | Logical profiles |
+|---|---:|
+| Roetteler et al. (2017) | 7 |
+| Haner et al. (2020) | 9 |
+| Litinski (2023) | 4 |
+| Garn and Kan (2025) | 20 |
+| Babbush et al. (2026) | 2 |
+| Schrottenloher (2026) | 8 |
+| Luo (2026) | 1 |
+| Total | 51 |
+
+All 132 logical observations are preserved across the
+51 resource profiles.
+
+Webber et al. contribute physical observations only and
+are therefore excluded from this logical analysis.
+
+| Profile execution scope | Count |
+|---|---:|
+| Single execution | 31 |
+| Component | 16 |
+| Batch execution | 3 |
+| Amortized per result | 1 |
+| Total | 51 |
+
+| Observation count per profile | Profile count |
+|---|---:|
+| 1 | 4 |
+| 2 | 31 |
+| 3 | 7 |
+| 5 | 9 |
+
+The dataset contains six distinct combinations of logical
+resource metrics.
+
+Thirty-nine profiles contain both logical qubit requirements
+and at least one gate-count metric. Sixteen profiles contain
+both logical qubit requirements and a depth metric.
+
+No actual profile contains duplicate metric identifiers.
+
+### 25.3 Candidate variant comparisons
+
+Candidate comparisons are restricted to scenarios from the
+same source and edition with matching profile grouping fields
+other than scenario identity.
+
+Candidate selection additionally requires shared logical
+qubit coverage and at least one shared gate-count or depth
+metric.
+
+Matching grouping fields establish candidate association,
+not scientific equivalence.
+
+All metric-level classifications and restriction reasons
+are inherited from the verified pairwise comparability engine.
+
+| Literature source | Variant groups | Candidate pairs |
+|---|---:|---:|
+| Haner et al. (2020) | 3 | 9 |
+| Garn and Kan (2025) | 4 | 4 |
+| Babbush et al. (2026) | 1 | 1 |
+| Schrottenloher (2026) | 4 | 4 |
+| Total | 12 | 18 |
+
+| Assessment measurement | Count |
+|---|---:|
+| Candidate scenario pairs | 18 |
+| Candidate metric assessments | 63 |
+| Directly comparable metric assessments | 0 |
+| Contextual-only metric assessments | 63 |
+| Incompatible metric assessments | 0 |
+| Numerical comparisons calculated | 0 |
+| Dominance assessments calculated | 0 |
+| Cross-source rankings calculated | 0 |
+
+### 25.4 Descriptive scientific findings
+
+The following examples reproduce selected reported
+observations from the previously source-reviewed dataset.
+
+They are presented as descriptive literature findings,
+not independent circuit-resource measurements
+or unrestricted numerical comparisons.
+
+#### Prime-field resource scaling
+
+The Roetteler et al. Table 2 profiles contain logical
+qubit requirements, approximate Toffoli counts and
+approximate Toffoli depths for seven field widths
+between 110 and 521 bits.
+
+The reported endpoints are:
+
+| Field width | Logical qubits | Approximate Toffoli count | Approximate Toffoli depth |
+|---:|---:|---:|---:|
+| 110 | 1014 | 9.44e9 | 8.66e9 |
+| 521 | 4719 | 1.14e12 | 1.05e12 |
+
+These resource vectors document the reported increase in
+circuit resources across the selected field widths.
+
+No scaling law is fitted or extrapolated by this analysis.
+
+#### Width, T-count and depth optimization
+
+Haner et al. report multiple optimization objectives
+for NIST P-256, P-384 and P-521.
+
+The P-256 profiles illustrate distinct resource objectives:
+
+| Reported variant | Logical qubits | Approximate T-count | Approximate T-depth |
+|---|---:|---:|---:|
+| Low width | 2124 | 1.72 * 2^32 | 1.98 * 2^30 |
+| Low T-count | 2619 | 1.08 * 2^31 | 1.44 * 2^29 |
+| Low depth | 2871 | 1.34 * 2^32 | 1.12 * 2^24 |
+
+The reported values illustrate why logical qubit
+requirements, gate counts and depth must be considered
+as distinct resource objectives.
+
+The original approximate count and depth semantics are
+preserved. These profiles do not establish physical
+runtime or recovery-cost equivalence.
+
+#### Binary-field arithmetic and phase-estimation variants
+
+Garn and Kan contribute distinct binary-field arithmetic,
+point-addition and phase-estimation resource profiles.
+
+Component-level arithmetic observations are separated
+from the reported full and hybrid phase-estimation variants.
+
+For the 163-bit binary-field example:
+
+| Reported phase-estimation variant | Logical qubits | Approximate Toffoli count |
+|---|---:|---:|
+| Full | 2126 | 2.05e6 |
+| Hybrid | 2126 | 1.42e6 |
+
+The observed width equality and differing reported gate
+estimates are retained as source-specific descriptive
+findings.
+
+The analysis does not calculate gate-count reductions or
+assume equivalent complete ECDLP execution contracts.
+
+Binary-field observations are not merged with prime-field
+resource profiles.
+
+#### Contemporary width and gate-count objectives
+
+Babbush et al. report separate estimated logical resource
+upper bounds for secp256k1:
+
+| Reported variant | Estimated logical qubit upper bound | Estimated Toffoli upper bound |
+|---|---:|---:|
+| Low qubits | <1200 | <90000000 |
+| Low gates | <1450 | <70000000 |
+
+Strict inequality relations are retained in the original
+and normalized resource representations.
+
+These estimates must not be interpreted as exact
+resource counts or used to establish Pareto dominance.
+
+Schrottenloher reports curve-specific and generic
+prime-field variants, including separate point-addition
+and complete ECDLP estimates.
+
+For the secp256k1 complete ECDLP profiles:
+
+| Reported variant | Logical qubits | Approximate reported Toffoli count |
+|---|---:|---:|
+| Low qubits | 1208 | 2^26.11 |
+| Low gates | 1462 | 2^25.78 |
+
+The source-specific combined CCX, CCZ and AND gate
+semantics are retained. The reported counts are not
+automatically interpreted as equivalent pure CCX counts.
+
+Luo contributes a separate space-optimized secp256k1
+profile with an estimated 835 logical qubits and
+an approximate Toffoli count of 2^30.88.
+
+No cross-source ranking is derived from these examples.
+
+#### Execution-aware device and gate accounting
+
+Litinski contributes logical device footprint observations
+with batch-execution scope and a separate gate-count
+observation with amortized-per-result scope.
+
+The baseline and active-volume device footprints of
+6000 and 24000 logical qubits are not interpreted as
+per-result qubit requirements.
+
+The reported approximate 109 million Toffoli gates
+per result are not treated as an equivalent
+single-execution gate count.
+
+Preserving execution scope prevents invalid construction
+of resource vectors from incompatible accounting units.
+
+### 25.5 Reproducible analysis artifacts
+
+The generated artifacts are stored under:
+
+benchmark_outputs/ecc_ecdlp_literature/logical_tradeoffs/
+
+- resource_profiles.json
+- resource_profiles.csv
+- variant_comparisons.json
+- variant_comparisons.csv
+- tradeoff_summary.json
+- tradeoff_manifest.json
+
+Both JSON and CSV exports preserve the structured
+observation records and inherited assessment information.
+
+The manifest records both parent snapshot identifiers,
+both parent manifest digests, the implementation digest,
+output artifact digests and output artifact sizes.
+
+Generate the snapshot with:
+
+    python analyze_ecc_ecdlp_literature_tradeoffs.py
+
+Verify the snapshot without rewriting artifacts:
+
+    python analyze_ecc_ecdlp_literature_tradeoffs.py \
+        --verify-only
+
+### 25.6 Validation
+
+| Validation measurement | Result |
+|---|---:|
+| Dedicated trade-off engine tests passed | 19 |
+| Complete literature regression tests passed | 252 |
+| Additional subtests passed | 18 |
+| Independently verified logical observations | 132 |
+| Independently verified resource profiles | 51 |
+| Independently verified scenario pairs | 18 |
+| Independently verified metric assessments | 63 |
+| Independently verified output artifacts | 5 |
+| Independently verified implementation digests | 1 |
+| Files rewritten during repeat generation | 0 |
+| Files rewritten during read-only verification | 0 |
+
+The dedicated tests verify exact observation preservation,
+profile identities, contextual consistency, ambiguous
+metric handling, candidate coverage, parent assessment
+semantics, strict bound preservation and deterministic
+serialization.
+
+Synthetic ambiguous profiles are retained but excluded
+from candidate variant comparisons.
+
+Synthetic records do not modify the source-reviewed
+literature observation dataset.
+
+Input-order independence, missing-assessment rejection
+and mismatched-parent-snapshot rejection are verified.
+
+The independent verification confirms that all 63
+candidate metric assessments preserve the corresponding
+previously verified pairwise assessment records.
+
+### 25.7 Verified snapshot identifiers
+
+Consolidated snapshot SHA-256:
+
+87f7be3001e34c870be3e69c2b5b3e6a4bb548e13a349afc8eea571e576df521
+
+Logical comparability snapshot SHA-256:
+
+ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834
+
+Logical resource trade-off snapshot SHA-256:
+
+4cbd73d7f445be234858c541210e4b43ca2a1b8ae4b2f041a9828ce1e9376af7
+
+Logical resource trade-off manifest SHA-256:
+
+a3a065f2a6461dd21bc640679b9416eb97faf24cc551c83eb17cddc0635f679d
+
+The verified resource profiles provide the input checkpoint
+for subsequent scientific comparison between QARW-generated
+logical resource estimates and published ECDLP literature.
+
+All parent research artifacts remain unchanged.

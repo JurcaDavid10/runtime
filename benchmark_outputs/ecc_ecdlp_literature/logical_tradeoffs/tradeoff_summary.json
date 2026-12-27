@@ -1,0 +1,74 @@
+{
+  "analysis_kind": "ecdlp_literature_logical_tradeoffs",
+  "comparability_snapshot_sha256": "ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834",
+  "consolidation_snapshot_sha256": "87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521",
+  "resource_level": "logical",
+  "schema_version": 1,
+  "summary": {
+    "comparison_policy": "source_linked_descriptive_resource_profiles",
+    "cross_source_rankings_calculated": 0,
+    "dominance_assessments_calculated": 0,
+    "duplicate_metric_profile_count": 0,
+    "metric_combination_count": 6,
+    "numerical_comparisons_calculated": 0,
+    "observation_count": 132,
+    "profile_count": 51,
+    "profiles_by_field_type": {
+      "binary": 20,
+      "prime": 31
+    },
+    "profiles_by_metric_combination": {
+      "circuit_depth,clifford_count,logical_qubits,t_count,t_depth": 9,
+      "cnot_count,toffoli_count": 8,
+      "logical_qubits": 3,
+      "logical_qubits,toffoli_count": 23,
+      "logical_qubits,toffoli_count,toffoli_depth": 7,
+      "toffoli_count": 1
+    },
+    "profiles_by_observation_count": {
+      "1": 4,
+      "2": 31,
+      "3": 7,
+      "5": 9
+    },
+    "profiles_by_scope": {
+      "amortized_per_result": 1,
+      "batch_execution": 3,
+      "component": 16,
+      "single_execution": 31
+    },
+    "profiles_by_source": {
+      "babbush_2026": 2,
+      "garn_kan_2025": 20,
+      "haner_2020": 9,
+      "litinski_2023": 4,
+      "luo_2026": 1,
+      "roetteler_2017": 7,
+      "schrottenloher_2026": 8
+    },
+    "source_count": 7,
+    "unknown_execution_contract_profile_count": 51,
+    "variant_group_count": 12,
+    "variant_metric_assessment_count": 63,
+    "variant_metric_status_counts": {
+      "comparable": 0,
+      "contextual_only": 63,
+      "incompatible": 0
+    },
+    "variant_pair_count": 18,
+    "variant_pairs_by_source": {
+      "babbush_2026": 1,
+      "garn_kan_2025": 4,
+      "haner_2020": 9,
+      "schrottenloher_2026": 4
+    },
+    "variant_restriction_reason_counts": {
+      "different:definition_id": 8,
+      "missing:curve_id": 12,
+      "missing:execution_contract_id": 63,
+      "missing:field_bits": 4
+    },
+    "width_depth_profile_count": 16,
+    "width_gate_profile_count": 39
+  }
+}

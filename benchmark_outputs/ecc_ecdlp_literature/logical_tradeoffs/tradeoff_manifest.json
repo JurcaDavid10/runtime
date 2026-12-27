@@ -1,0 +1,43 @@
+{
+  "analysis_kind": "ecdlp_literature_logical_tradeoffs",
+  "comparability_snapshot_sha256": "ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834",
+  "consolidation_snapshot_sha256": "87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521",
+  "coverage": {
+    "numerical_comparisons_calculated": 0,
+    "observation_count": 132,
+    "profile_count": 51,
+    "variant_group_count": 12,
+    "variant_metric_assessment_count": 63,
+    "variant_metric_status_counts": {
+      "comparable": 0,
+      "contextual_only": 63,
+      "incompatible": 0
+    },
+    "variant_pair_count": 18
+  },
+  "implementation_sha256": {
+    "analyze_ecc_ecdlp_literature_tradeoffs.py": "886b6682c77dbe4982ebb9b8e27888308f92f7151be83d74a3ad6f7386216310"
+  },
+  "manifest_kind": "ecdlp_literature_tradeoff_manifest",
+  "output_bytes": {
+    "resource_profiles.csv": 326268,
+    "resource_profiles.json": 487670,
+    "tradeoff_summary.json": 2224,
+    "variant_comparisons.csv": 33668,
+    "variant_comparisons.json": 52680
+  },
+  "output_sha256": {
+    "resource_profiles.csv": "f9a7678fa88dc76529d758e75fbd7fed1ad5cafeb2307bd26fbe25c67498a2f4",
+    "resource_profiles.json": "dcb89f782f9c7700a514ba59a6841d49e0059e1439b7b95612fc34dc60528b2a",
+    "tradeoff_summary.json": "074cddd3945f5703ec96d7cc01d450846d83aee31fd6a8af157354254f2db5f0",
+    "variant_comparisons.csv": "e9b251aec036830633e8608b315f9069889076c73f19282d1e1926517ab14b48",
+    "variant_comparisons.json": "0386716c97e55fa39235193c8b4caf9867b237b3c435f254190a9964d7f76824"
+  },
+  "parent_manifest_sha256": {
+    "comparability": "3a43b27a26b34f8df66eab1176610226ed3652497fe935220c3536dc7425d9f8",
+    "consolidation": "e60f33bc21d841de48963395e43084d64f71b533da70ab86035d461777f8a5eb"
+  },
+  "resource_level": "logical",
+  "schema_version": 1,
+  "snapshot_sha256": "4cbd73d7f445be234858c541210e4b43ca2a1b8ae4b2f041a9828ce1e9376af7"
+}

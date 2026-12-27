@@ -1,0 +1,1311 @@
+{
+  "analysis_kind": "ecdlp_literature_logical_tradeoffs",
+  "comparability_snapshot_sha256": "ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834",
+  "comparisons": [
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "secp256k1",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2606.02235v1",
+      "field_bits": 256,
+      "field_type": "prime",
+      "left_profile_id": "d631899669f00696a877b7dec3f34b5dd3debd8e9b0ef535d32bf8aca9532571",
+      "left_scenario_id": "secp256k1_low_gates_full_ecdlp",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_secp256k1_low_gates_full_ecdlp_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "fc1d0c45ba1bf36453578c9a4b55d8c06c7ccf509fc084d2a549ab664efa8cae",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "schrottenloher_2026_secp256k1_low_qubits_full_ecdlp_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_secp256k1_low_gates_full_ecdlp_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "30f510c5a3c38f9c57348f08237e2f0c73bcbce2e81df64163806950a5f043ed",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "schrottenloher_2026_secp256k1_low_qubits_full_ecdlp_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "dd1a87bf3d82149de1229f73427ca3d0da9b55c140e6f91f3ffbce747c90f7b2",
+      "right_scenario_id": "secp256k1_low_qubits_full_ecdlp",
+      "scope": "single_execution",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "schrottenloher_2026",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "ac662da4acc4a1a29959f65037cbdc84c0c71e3f948d922bab2b356c68b73d7e",
+      "variant_pair_id": "129e2b4fbcc27d746f8ac08ede6b8a7575d6eec3bf0ad79a4bfca5c8393aa93f",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p256",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 256,
+      "field_type": "prime",
+      "left_profile_id": "8258e477d232f57cac48eb205bde6ae43c1e10618fe211158987dcf863354d7c",
+      "left_scenario_id": "haner_2020_p256_low_t",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_t_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "4c1a57c88d4dd3a691132fa364bc64d878d48dae237789ed1de249eafe8d3857",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_t_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "ea6413d6e68eef582093fd924b94bcc47a7d5e0ba52e02703041355ac050da70",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_t_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "e9ac533fb28625bcfbc5fd38d1228aa6d1329c2881bac403b3a8ee778fce39b9",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_t_t_count",
+          "metric_id": "t_count",
+          "pair_id": "89d0b0fcbdc99aaa93b991e8c661d4f9fc822e346290b614404ffebd4cfe7a2d",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_t_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "03c8a5d0706d73b6b1e62028b6266847d80a31c15e60f17adf31692ca74e7a03",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "e4d05df93e225c8e1651ee55bc2094dc6544b483df6f97fb9e1ac4fa8a112eec",
+      "right_scenario_id": "haner_2020_p256_low_w",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "d04f9f5e3fa6e1d4aebb7a884b2defa33354ae10d11baed35e4e6a399377cd6e",
+      "variant_pair_id": "135a485e561f393ffd5b4a341e57763ac434a23ac618dcb556b3272ba8916c36",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": null,
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2606.02235v1",
+      "field_bits": null,
+      "field_type": "prime",
+      "left_profile_id": "35e9b913cc255ee391518bb7ebc5dfa067ca0395bb4a12f6746af2bdb348ba8e",
+      "left_scenario_id": "generic_prime_low_gates_full_ecdlp",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_generic_prime_low_gates_full_ecdlp_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "6fd8ee366a95108246ba543a5f932d8092477d68c51bbca8a5766161525928f3",
+          "reasons": [
+            "missing:curve_id",
+            "missing:execution_contract_id",
+            "missing:field_bits"
+          ],
+          "right_observation_id": "schrottenloher_2026_generic_prime_low_qubits_full_ecdlp_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_generic_prime_low_gates_full_ecdlp_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "58292a7d90ccec001decf8d86b2f32282047e23eb2896af47688bd81682db885",
+          "reasons": [
+            "missing:curve_id",
+            "missing:execution_contract_id",
+            "missing:field_bits"
+          ],
+          "right_observation_id": "schrottenloher_2026_generic_prime_low_qubits_full_ecdlp_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "e3c00ea9b3776fde36e0c75eb1755419b35972af1daa8a74a5f455367bd1c2f8",
+      "right_scenario_id": "generic_prime_low_qubits_full_ecdlp",
+      "scope": "single_execution",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "schrottenloher_2026",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "5ab5aa67025370033da9fc2f0e9bd971b0776e649df85e9703de0bba4336f9c4",
+      "variant_pair_id": "3d530a69d19caf5749a929581ec372e5c98e08d07d632cda59de9bfc6d79135b",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p256",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 256,
+      "field_type": "prime",
+      "left_profile_id": "2414070c545e552217067cf82d2ee7300353c530cc20496098b7b7008a345a57",
+      "left_scenario_id": "haner_2020_p256_low_d",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "b9abac42dad77c7c7d9bad07f11acf5cad10a0cff9399b37365c264415330a8a",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "3a46e8017e0ad5c11f90925ad2735f5fd74a0c09816fed94ab9a92afc0845bf2",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "43838fca030584da896333ad72094a5b85dfb2f7b27d5ab5943568b24f47b02f",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_t_count",
+          "metric_id": "t_count",
+          "pair_id": "7fb536cd25b344dbb91e689327d9512486197aec0de0f11eeec0e406572a7d96",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "b2ac6967e56affb32b47c3c49954eeddbd191e538f40c9d3741e090601e1a5d4",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_w_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "e4d05df93e225c8e1651ee55bc2094dc6544b483df6f97fb9e1ac4fa8a112eec",
+      "right_scenario_id": "haner_2020_p256_low_w",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "d04f9f5e3fa6e1d4aebb7a884b2defa33354ae10d11baed35e4e6a399377cd6e",
+      "variant_pair_id": "44e1ade62811c3853428742576d7b17f716b15916ecbffca288eb9ca53e6fdb9",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": null,
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2503.02984v2",
+      "field_bits": 571,
+      "field_type": "binary",
+      "left_profile_id": "4f5b818e9e7fd5b22a51d73fb91fc69b75ac0b434edaae03af695c519607e06e",
+      "left_scenario_id": "garn_kan_2025_n571_phase_estimation_hybrid",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n571_phase_estimation_hybrid_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "7be87d0ba145c182ef14530a80cd8ed9af9aedf8fb8b1aa3a70de7e8c1c496ee",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n571_phase_estimation_full_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n571_phase_estimation_hybrid_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "c7e72e6608630b98bc217f8e568e380e6e28cda9aec9da01f2d72039c43576bf",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n571_phase_estimation_full_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "540c9f4e91a06b26d6ca431d825ef52f39f752684f7468fa62c4c3247773ceea",
+      "right_scenario_id": "garn_kan_2025_n571_phase_estimation_full",
+      "scope": "single_execution",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "garn_kan_2025",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "30abc4c13e17019b088b7ec49468a7271735146f2fcbda1fe8a7a6c0a29b558e",
+      "variant_pair_id": "60f59fba869f98018976fc1c6b3a5b6740fbd913fd05f039a9d8a4774c43f7fe",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": "point_addition_core",
+      "curve_id": "secp256k1",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2606.02235v1",
+      "field_bits": 256,
+      "field_type": "prime",
+      "left_profile_id": "4471bd71448ee99315f69d53e32c0b935a678f45f2f0f9f29b78b654cacaab67",
+      "left_scenario_id": "secp256k1_low_qubits_point_addition",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_secp256k1_low_qubits_point_addition_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "5f44ff20a0a50a4f85f29d9ad4c9d6aedb53c943741ca51c3426d6f8d10d1bd7",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "schrottenloher_2026_secp256k1_low_gates_point_addition_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_secp256k1_low_qubits_point_addition_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "f76663098fee9f1c0118f6cb1a9e06c1967528ff8dc94674b5ba72561531287a",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "schrottenloher_2026_secp256k1_low_gates_point_addition_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "fe4073cdd3783b5a973d00616f32c8cb6577e1ce36965fb1d1185b2d9fe0eeff",
+      "right_scenario_id": "secp256k1_low_gates_point_addition",
+      "scope": "component",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "schrottenloher_2026",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "8221c240f1b37173ce1029c6d604279b7dd3d22082ea70093a28a0e7c885913d",
+      "variant_pair_id": "6b58a890a44c754f473267eecb91bf8a9ab81890e9e6dcf6b3d1bb4fcc3087bf",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": null,
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2503.02984v2",
+      "field_bits": 283,
+      "field_type": "binary",
+      "left_profile_id": "40eefb45a100a86556daee6b4e83301f650f3485f8d958d2e2496f6bf85ed11f",
+      "left_scenario_id": "garn_kan_2025_n283_phase_estimation_full",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n283_phase_estimation_full_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "08dd04c0dbf3c863ec8b2466dccd4c0585590114346916b2c8cd0d47bb7d435c",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n283_phase_estimation_hybrid_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n283_phase_estimation_full_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "2ab97baf8eacaca1621575e544a90e4b0984538033708ff87e0be139509a1668",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n283_phase_estimation_hybrid_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "6138b6949e305ef108a3da9d4882e6fcde2f64da73ab696bc9b9c3be9c3f6a05",
+      "right_scenario_id": "garn_kan_2025_n283_phase_estimation_hybrid",
+      "scope": "single_execution",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "garn_kan_2025",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "05de2ff98b55800610baac593f857347616076b4d5ab28a4bf8cb993d7acbcf8",
+      "variant_pair_id": "7061e0786678272342c8240d64196a80b1cdb900317d5765a8c66b6c54c6335d",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": null,
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2503.02984v2",
+      "field_bits": 233,
+      "field_type": "binary",
+      "left_profile_id": "90b4b0fd4bde022ecb49088d5844f35e660c15df9a6cb4c17d61b8d7e05003cc",
+      "left_scenario_id": "garn_kan_2025_n233_phase_estimation_hybrid",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n233_phase_estimation_hybrid_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "8f1338bdfd2269cdbef34be00cba374bd64cf25049fb3d1edb0be5525b21a836",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n233_phase_estimation_full_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n233_phase_estimation_hybrid_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "f7571c6c7a53036066f73cfe339f060b08fba271f6e4dcf871fc2eead7fe053a",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n233_phase_estimation_full_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "a5f1f330a7c8569780576e6b16fba1af9d133e3281246c7c2ff75ba186b793e3",
+      "right_scenario_id": "garn_kan_2025_n233_phase_estimation_full",
+      "scope": "single_execution",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "garn_kan_2025",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "87863120cc0a364014d7fe0597c424b97736e10b26263aa794f29388fb801df3",
+      "variant_pair_id": "70fdcc594838ae0a5ed2d32189c0cda1d65f3b42a367abb6b1480ebb9832fa6f",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": null,
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2503.02984v2",
+      "field_bits": 163,
+      "field_type": "binary",
+      "left_profile_id": "7d850edbf7453c05e610b304240b4a41d00b340fc6bab67593a5607915d8d20f",
+      "left_scenario_id": "garn_kan_2025_n163_phase_estimation_full",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n163_phase_estimation_full_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "23c04478556e1fbc4d12a72b26bd306141506f73834450ec11df0b4427ce33a3",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n163_phase_estimation_hybrid_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "garn_kan_2025_n163_phase_estimation_full_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "494eb5f15c48e515e3ece61376e544578c46ca525b8cd4c70ad065ca805df1e9",
+          "reasons": [
+            "different:definition_id",
+            "missing:curve_id",
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "garn_kan_2025_n163_phase_estimation_hybrid_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "9d4d23ec02694e8b3f74392a314498afeb9cc1243135b3c6aa654166add350ef",
+      "right_scenario_id": "garn_kan_2025_n163_phase_estimation_hybrid",
+      "scope": "single_execution",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "garn_kan_2025",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "2b6d815e00dc3a5d10d1fe715e5005b2f13de7f2053ed14fb9360601b3c01aa0",
+      "variant_pair_id": "7ac0b0b3e0b62f003cfd404656a05537e0933184f0b9d3b70717cd4d9345a938",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p521",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 521,
+      "field_type": "prime",
+      "left_profile_id": "2ffe1675be24081665ba3dae953dac84a7f302e62cdb986255b630c6fdfb4780",
+      "left_scenario_id": "haner_2020_p521_low_d",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "f11a1461d2d15371b04cfdd3b2f4542e1b683e33f8b57d0feb768edd6b89cf9c",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "d0b46e5f01b864e29f87309ea441822fb7972cbc1fc2383cca31d04451bc0640",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "98c03d8ff2e1dc13052659dc1630d5f7ec52105fe1224cf6bbde28e43168bba0",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_t_count",
+          "metric_id": "t_count",
+          "pair_id": "9ce87c9425419db08ae30f52c54e938c07934b7ed216ea9c355602152cb8b63d",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "2366bffb865f993fee52acebf017a0a2856e659c44aeb4ed8c136230ca80fac9",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "e7836f51e4066bd1342400b38bf45caf90971ce8629e2a3e975ebfe43111fb42",
+      "right_scenario_id": "haner_2020_p521_low_w",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "03a4de6fd28501073e13811e7d8ed4749f201c8f971897bc8f7feec7337c37ac",
+      "variant_pair_id": "8d16b2e49e10d093514153dd7fecf63896d02c072868d94d97ada0b28c3a108e",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "secp256k1",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2603.28846v2",
+      "field_bits": 256,
+      "field_type": "prime",
+      "left_profile_id": "2608ff8c722eeacd4a7538acb2e6fc2b8ae0a0c584398fd45591bf856604919f",
+      "left_scenario_id": "low_qubits",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "babbush_2026_low_qubits_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "e218f692ce891933e52d377f5ac4e51d62f344df9ac82ab4fcba8198b2771210",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "babbush_2026_low_gates_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "babbush_2026_low_qubits_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "f1459148fcde82a598e9bc3caf4bef2a069180e65652255060e535f7f27b1092",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "babbush_2026_low_gates_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "3ff4fe1d20c243352b5cb44e79406e7a1cc4ef98aba5b3da08faa9c911238055",
+      "right_scenario_id": "low_gates",
+      "scope": "single_execution",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "babbush_2026",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "5b36f39182ce1f28a9a750b9f82c9505e0bf3e989747bfaa4bab871c29250196",
+      "variant_pair_id": "8d2568a70b87c5ee6fed55d5f861b3989a28366bbddc123f530eecf640c91974",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p256",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 256,
+      "field_type": "prime",
+      "left_profile_id": "2414070c545e552217067cf82d2ee7300353c530cc20496098b7b7008a345a57",
+      "left_scenario_id": "haner_2020_p256_low_d",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "7bee0dc6dcfc8d96300c3d645a3fcd4d7522661cc9a0c93935e0e21d20f5cf15",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_t_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "45167e10db1e0bb59927897860adc4b98d510ee56610f1fd759ce07c73a48c11",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_t_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "b7a886eea315b6b63f51b14302ad2c58d7648f9e6b78e83f71c4ddaac1ea23a6",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_t_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_t_count",
+          "metric_id": "t_count",
+          "pair_id": "9933fc25028fe1c0380e7f917ff9dfb5f90f7d02076db13384334f654727cfc4",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_t_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p256_low_d_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "6b40e53a8b565d8f0e9970f519272e382c67177a59aef92a915cab0171797f20",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p256_low_t_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "8258e477d232f57cac48eb205bde6ae43c1e10618fe211158987dcf863354d7c",
+      "right_scenario_id": "haner_2020_p256_low_t",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "d04f9f5e3fa6e1d4aebb7a884b2defa33354ae10d11baed35e4e6a399377cd6e",
+      "variant_pair_id": "92d5b4d1b7a209a8dc0dbdaac5938464881acc7e4b8c4cdb292ca00b6ef6fbea",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p384",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 384,
+      "field_type": "prime",
+      "left_profile_id": "b6fccc487008f2fc209acc66d28bb97194460cb728cd56cc47b10aa7cc3e291a",
+      "left_scenario_id": "haner_2020_p384_low_t",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "15ec8065f2fd67d790e9e19bfe9fa19570ada21c71d0d0bf8850937a92a1ecd0",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "b80511d053a8a11da3db4624d15fc1084078b2fcd51e590f1d90136da38b1549",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "a9a8da61b0f4ba392df196a55cc7ac4488191c75da7e8b310a404bd3d960c402",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_t_count",
+          "metric_id": "t_count",
+          "pair_id": "9fb2f3a9b53e265f362215c65e4b395f2aceca52d6d51525f2b52052e3715b68",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "348df643a377385d0a0e01c636f8d424ed9d4ba9913e2a8a70455fbb029fb312",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "ffb4b22a99289c677497da98c9e1422f8ce331d97c5a6c2b289c80bf386fb293",
+      "right_scenario_id": "haner_2020_p384_low_w",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "fafdbf12b4e7901e9b35ec98a0eb785c25496833038c9db46021f38fd04c0aea",
+      "variant_pair_id": "a22b196060e00f6a0664bbb5ac32a3b44559db1b6d7b1a9e5ffb128fa831c9c5",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": "point_addition_core",
+      "curve_id": null,
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2606.02235v1",
+      "field_bits": null,
+      "field_type": "prime",
+      "left_profile_id": "6ce67b867dd88c3ed3beb34934946079bb628df1506d78e1c7c1cd167aa7341b",
+      "left_scenario_id": "generic_prime_low_gates_point_addition",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_generic_prime_low_gates_point_addition_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "4d5aa10dab8cc0c24635530e1025ffaf19d6c868f1e08fa155fcce504b98352b",
+          "reasons": [
+            "missing:curve_id",
+            "missing:execution_contract_id",
+            "missing:field_bits"
+          ],
+          "right_observation_id": "schrottenloher_2026_generic_prime_low_qubits_point_addition_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "schrottenloher_2026_generic_prime_low_gates_point_addition_toffoli_count",
+          "metric_id": "toffoli_count",
+          "pair_id": "28fe1c73161280d5338925cde4216a838853116fb6103a7c0bc2dc39523fd070",
+          "reasons": [
+            "missing:curve_id",
+            "missing:execution_contract_id",
+            "missing:field_bits"
+          ],
+          "right_observation_id": "schrottenloher_2026_generic_prime_low_qubits_point_addition_toffoli_count",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "f790b0aae30bff2bd18c9302177cb9246746e96359fd3351fc782a8d14d05d49",
+      "right_scenario_id": "generic_prime_low_qubits_point_addition",
+      "scope": "component",
+      "shared_metric_count": 2,
+      "shared_metric_ids": [
+        "logical_qubits",
+        "toffoli_count"
+      ],
+      "source_id": "schrottenloher_2026",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 2,
+        "incompatible": 0
+      },
+      "variant_group_id": "423a7bb23a178b0a9889043821db031e423ec66cdc1d728a4ab59d725ad0acbc",
+      "variant_pair_id": "ac11ee7736b6a0e4dd41b6a2279a120af01b7422728496199794f123e8819b00",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p521",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 521,
+      "field_type": "prime",
+      "left_profile_id": "744434c8fd443dffce1304218fb7cea5aa0774bd2478f7288cec885b05d9afc7",
+      "left_scenario_id": "haner_2020_p521_low_t",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_t_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "c61f2f3bbb6e42d869b766e73dd26139db17d238f864feabb62e92627962b139",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_t_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "287af02a0b034c80747dbae9d773bbf0df079b8526733e97895bba50e509c323",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_t_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "801a63bc49a928ec6bbaf4f9e91bbcb2c0d63ec6bcb8afc6b1c787fe00fc55ee",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_t_t_count",
+          "metric_id": "t_count",
+          "pair_id": "554fc9096ab460e836bf04266a2ecc2e1596bf4eecff2db08f68c4ae9549f873",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_t_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "f61d0699e30493d41472efd210672da620ee25bdca116caa63b669897d7d20ea",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_w_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "e7836f51e4066bd1342400b38bf45caf90971ce8629e2a3e975ebfe43111fb42",
+      "right_scenario_id": "haner_2020_p521_low_w",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "03a4de6fd28501073e13811e7d8ed4749f201c8f971897bc8f7feec7337c37ac",
+      "variant_pair_id": "cebef15452bc7dfd7d647e768b15564b574751dd0a3513788a0383258a82b619",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p384",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 384,
+      "field_type": "prime",
+      "left_profile_id": "dab2459a47884f2ed8a6c3201faa18fe3af05bc9c67941e3f5e29335e03d193a",
+      "left_scenario_id": "haner_2020_p384_low_d",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_d_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "49ef37f4ebd3a2d7f1b96d1ed42dcb0ed6f9ffc98a56cd6a23b4152193a1a283",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_d_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "1a275dea4b8868f427f3a909485dfc0624e4c7565df11e3d7c7359154e518c65",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_d_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "7319972a7e1ef7827590c7e3a6699bdc0fa0e7a3a61d33827ba4f687fab031ea",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_d_t_count",
+          "metric_id": "t_count",
+          "pair_id": "311b16c0e393273070a71a7571dc2385de4f562161fecef1d2047730e777b692",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_d_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "873d6bd51e55e668967e2c672deb816c8506d7ee0ea9affaf9746ec77b73adf7",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_w_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "ffb4b22a99289c677497da98c9e1422f8ce331d97c5a6c2b289c80bf386fb293",
+      "right_scenario_id": "haner_2020_p384_low_w",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "fafdbf12b4e7901e9b35ec98a0eb785c25496833038c9db46021f38fd04c0aea",
+      "variant_pair_id": "dda6e7b942f5f4610aca049114b90988d88ec09628252c404258125b1addda22",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p384",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 384,
+      "field_type": "prime",
+      "left_profile_id": "b6fccc487008f2fc209acc66d28bb97194460cb728cd56cc47b10aa7cc3e291a",
+      "left_scenario_id": "haner_2020_p384_low_t",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "69c30add52432a59422584a858522b05ea50d4ec2dcabd109711afbb22b726d9",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_d_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "073d0d68848a3b67b9c30b0df9ca26c210969da401735b9f531f72e94615ff64",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_d_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "29b48b51ffdaae1566c8c9f797788bbbacdb27dd8a395d54fd4e1f9386f310f0",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_d_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_t_count",
+          "metric_id": "t_count",
+          "pair_id": "401fbe7134b18bbfd2ed746b8080cf6f1dfa118144f5290c340e4b9ea2039b83",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_d_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p384_low_t_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "8c6ee00ae18bf33e54030c5e6e5bd513578112057a30d1bfb70ed8021ded24fd",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p384_low_d_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "dab2459a47884f2ed8a6c3201faa18fe3af05bc9c67941e3f5e29335e03d193a",
+      "right_scenario_id": "haner_2020_p384_low_d",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "fafdbf12b4e7901e9b35ec98a0eb785c25496833038c9db46021f38fd04c0aea",
+      "variant_pair_id": "f03842560229b15f8f921c95255724ab4b31ffab28d434af62190495bdc5a97a",
+      "workload_id": "ecdlp"
+    },
+    {
+      "comparison_kind": "descriptive_within_source_variant",
+      "component_id": null,
+      "curve_id": "nist_p521",
+      "dominance_assessment_performed": false,
+      "edition_identifier": "2001.09580v1",
+      "field_bits": 521,
+      "field_type": "prime",
+      "left_profile_id": "2ffe1675be24081665ba3dae953dac84a7f302e62cdb986255b630c6fdfb4780",
+      "left_scenario_id": "haner_2020_p521_low_d",
+      "metric_assessments": [
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_circuit_depth",
+          "metric_id": "circuit_depth",
+          "pair_id": "553b45b7cf070ded9c55d42215f8b575c3131fedce38625dcead3120f58c3a90",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_t_circuit_depth",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_clifford_count",
+          "metric_id": "clifford_count",
+          "pair_id": "a6257889a5b8fba6fc4da3299520c79fa2fa02eadd4fe4a18bade81636c34cee",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_t_clifford_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_logical_qubits",
+          "metric_id": "logical_qubits",
+          "pair_id": "8f5c10d696ad8af39074ade5d11aa4be33df33dfd82bb75ddd9fbfe800bb23d3",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_t_logical_qubits",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_t_count",
+          "metric_id": "t_count",
+          "pair_id": "4ded60f2cd9f5b7ebd4eff42dc08ad1d707b7b564f7731d4c4243f86d5e4b908",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_t_t_count",
+          "status": "contextual_only"
+        },
+        {
+          "direct_context_comparable": false,
+          "left_observation_id": "haner_2020_p521_low_d_t_depth",
+          "metric_id": "t_depth",
+          "pair_id": "2e635a6bba05cec1f8bb32da3bde072470c71c5cd2ab0eab306dc308351983c4",
+          "reasons": [
+            "missing:execution_contract_id"
+          ],
+          "right_observation_id": "haner_2020_p521_low_t_t_depth",
+          "status": "contextual_only"
+        }
+      ],
+      "numerical_comparison_performed": false,
+      "right_profile_id": "744434c8fd443dffce1304218fb7cea5aa0774bd2478f7288cec885b05d9afc7",
+      "right_scenario_id": "haner_2020_p521_low_t",
+      "scope": "single_execution",
+      "shared_metric_count": 5,
+      "shared_metric_ids": [
+        "circuit_depth",
+        "clifford_count",
+        "logical_qubits",
+        "t_count",
+        "t_depth"
+      ],
+      "source_id": "haner_2020",
+      "status_counts": {
+        "comparable": 0,
+        "contextual_only": 5,
+        "incompatible": 0
+      },
+      "variant_group_id": "03a4de6fd28501073e13811e7d8ed4749f201c8f971897bc8f7feec7337c37ac",
+      "variant_pair_id": "f6e66759766805c8f755a627902c062d0f98833357598bce5291246c55d0a1c0",
+      "workload_id": "ecdlp"
+    }
+  ],
+  "consolidation_snapshot_sha256": "87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521",
+  "resource_level": "logical",
+  "schema_version": 1
+}

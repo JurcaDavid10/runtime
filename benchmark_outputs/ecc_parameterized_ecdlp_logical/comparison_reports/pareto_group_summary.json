@@ -1,0 +1,5850 @@
+[
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_29974ee88466058260fe",
+    "k_bits": 1,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 4,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_29974ee88466058260fe",
+    "k_bits": 1,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_e2919ee6ce9d3f7660e6",
+    "k_bits": 2,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_e2919ee6ce9d3f7660e6",
+    "k_bits": 2,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_7a6281a958e46aa3dd09",
+    "k_bits": 2,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_7a6281a958e46aa3dd09",
+    "k_bits": 2,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_d78535d11f4aec509459",
+    "k_bits": 4,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 44,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 4,
+    "frontier_vector_count": 2,
+    "full_width": false,
+    "group_id": "workload_d78535d11f4aec509459",
+    "k_bits": 4,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_b2740c1434f9b7fbc471",
+    "k_bits": 4,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_b2740c1434f9b7fbc471",
+    "k_bits": 4,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_85d30efb349dfc939d06",
+    "k_bits": 5,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_85d30efb349dfc939d06",
+    "k_bits": 5,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_c9581ffa633b2fe3f5ad",
+    "k_bits": 5,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_c9581ffa633b2fe3f5ad",
+    "k_bits": 5,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_8914ac696fab401477e2",
+    "k_bits": 6,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_8914ac696fab401477e2",
+    "k_bits": 6,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_ceecf086d5edfe184f7c",
+    "k_bits": 6,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_ceecf086d5edfe184f7c",
+    "k_bits": 6,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_c69dab58cf50108ec1dd",
+    "k_bits": 8,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 4,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_c69dab58cf50108ec1dd",
+    "k_bits": 8,
+    "modulus": 11,
+    "problem_parameters": {
+      "case_id": "toy_p11_a2_b4",
+      "curve_a": 2,
+      "curve_b": 4,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        2
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 11,
+      "public_key": [
+        3,
+        2
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_8305e55959ae6dcd845f",
+    "k_bits": 1,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 1,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 7,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_8305e55959ae6dcd845f",
+    "k_bits": 1,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 1,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_a957f0167e7c104b04c2",
+    "k_bits": 2,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_a957f0167e7c104b04c2",
+    "k_bits": 2,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_14eff6345b381ee2b215",
+    "k_bits": 2,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 30,
+    "eligible_count": 32,
+    "ell_bits": 4,
+    "excluded_count": 16,
+    "field_bits": 7,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_14eff6345b381ee2b215",
+    "k_bits": 2,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 16
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_5056dbf027735376fde5",
+    "k_bits": 4,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5056dbf027735376fde5",
+    "k_bits": 4,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_cf160014bbdebaa9d47f",
+    "k_bits": 4,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_cf160014bbdebaa9d47f",
+    "k_bits": 4,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_6f5840362f4d28d34bf2",
+    "k_bits": 7,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 7,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_6f5840362f4d28d34bf2",
+    "k_bits": 7,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 7,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_3eed4a7fc5eb08eaaad4",
+    "k_bits": 7,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_3eed4a7fc5eb08eaaad4",
+    "k_bits": 7,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_da8f1235f1227e71c95d",
+    "k_bits": 8,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 7,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_da8f1235f1227e71c95d",
+    "k_bits": 8,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 7,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_0c0e89e0c6c1fe2b889f",
+    "k_bits": 8,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 7,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_0c0e89e0c6c1fe2b889f",
+    "k_bits": 8,
+    "modulus": 127,
+    "problem_parameters": {
+      "case_id": "toy_p127_a2_b51",
+      "curve_a": 2,
+      "curve_b": 51,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        46
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 127,
+      "public_key": [
+        12,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_f42f3f83d46c52c97d6a",
+    "k_bits": 1,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 1,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 5,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_f42f3f83d46c52c97d6a",
+    "k_bits": 1,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 1,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_f22511b2b37526e413d0",
+    "k_bits": 2,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 2,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 2,
+    "excluded_count": 48,
+    "field_bits": 5,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_f22511b2b37526e413d0",
+    "k_bits": 2,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 2,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_0e7f665ddf28610df2df",
+    "k_bits": 2,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 4,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_0e7f665ddf28610df2df",
+    "k_bits": 2,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 4,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_a7a729c087a8451f3cab",
+    "k_bits": 4,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 2,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_a7a729c087a8451f3cab",
+    "k_bits": 4,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 2,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_c171c61854fc70c7a361",
+    "k_bits": 4,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 4,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_c171c61854fc70c7a361",
+    "k_bits": 4,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 4,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_28fcdc6de91d80c066ae",
+    "k_bits": 5,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 5,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_28fcdc6de91d80c066ae",
+    "k_bits": 5,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 5,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_8f228f0e54cadd1c7091",
+    "k_bits": 5,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 6,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_8f228f0e54cadd1c7091",
+    "k_bits": 5,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 6,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_5acf81809c8b50d95c8d",
+    "k_bits": 6,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 5,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5acf81809c8b50d95c8d",
+    "k_bits": 6,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 5,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_d386cb90f1387a9bf056",
+    "k_bits": 6,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 6,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_d386cb90f1387a9bf056",
+    "k_bits": 6,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 6,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_5842f4e902cae605883c",
+    "k_bits": 8,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 8,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5842f4e902cae605883c",
+    "k_bits": 8,
+    "modulus": 17,
+    "problem_parameters": {
+      "case_id": "toy_p17_a2_b2",
+      "curve_a": 2,
+      "curve_b": 2,
+      "ell_bits": 8,
+      "generator": [
+        5,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 17,
+      "public_key": [
+        0,
+        6
+      ],
+      "reference_scalar": 7
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_1d0154741beacf29cf72",
+    "k_bits": 1,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 1,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 8,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_1d0154741beacf29cf72",
+    "k_bits": 1,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 1,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_b570d7e1aa3a43dee505",
+    "k_bits": 2,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_b570d7e1aa3a43dee505",
+    "k_bits": 2,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_8e017820100c030e0c39",
+    "k_bits": 2,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 30,
+    "eligible_count": 32,
+    "ell_bits": 4,
+    "excluded_count": 16,
+    "field_bits": 8,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_8e017820100c030e0c39",
+    "k_bits": 2,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 16
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_e58ad8d10869bcf01009",
+    "k_bits": 4,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_e58ad8d10869bcf01009",
+    "k_bits": 4,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 2,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_4aa147d226b6c622a538",
+    "k_bits": 4,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_4aa147d226b6c622a538",
+    "k_bits": 4,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 4,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_302d0cc3296d7ac2bb6e",
+    "k_bits": 8,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_302d0cc3296d7ac2bb6e",
+    "k_bits": 8,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_f4e03c42d9023d37d3a4",
+    "k_bits": 8,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 9,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_f4e03c42d9023d37d3a4",
+    "k_bits": 8,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 9,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_ea1dd85f92e3d412ec80",
+    "k_bits": 9,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_ea1dd85f92e3d412ec80",
+    "k_bits": 9,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 8,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_4db16a1a9982fabc7b75",
+    "k_bits": 9,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 9,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 8,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_4db16a1a9982fabc7b75",
+    "k_bits": 9,
+    "modulus": 251,
+    "problem_parameters": {
+      "case_id": "toy_p251_a2_b34",
+      "curve_a": 2,
+      "curve_b": 34,
+      "ell_bits": 9,
+      "generator": [
+        3,
+        103
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 251,
+      "public_key": [
+        73,
+        221
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_66a63b07e7026ff1aba7",
+    "k_bits": 1,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 9,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_66a63b07e7026ff1aba7",
+    "k_bits": 1,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 10,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_932f5c960b53803e3668",
+    "k_bits": 10,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 10,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 10,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 30,
+    "eligible_count": 32,
+    "ell_bits": 10,
+    "excluded_count": 16,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_932f5c960b53803e3668",
+    "k_bits": 10,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 10,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 10,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 16
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_69f4a2c307257165eea9",
+    "k_bits": 10,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 9,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 10,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_69f4a2c307257165eea9",
+    "k_bits": 10,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 9,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 10,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_12c7ce30fdc12d88c89e",
+    "k_bits": 2,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_12c7ce30fdc12d88c89e",
+    "k_bits": 2,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_5f23f13cbd5d33e5c0f9",
+    "k_bits": 2,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 30,
+    "eligible_count": 32,
+    "ell_bits": 4,
+    "excluded_count": 16,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5f23f13cbd5d33e5c0f9",
+    "k_bits": 2,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 16
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_73950e0471a0f8c2cf3f",
+    "k_bits": 4,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_73950e0471a0f8c2cf3f",
+    "k_bits": 4,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_a7bcb28967ef21eb5a2e",
+    "k_bits": 4,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_a7bcb28967ef21eb5a2e",
+    "k_bits": 4,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_e181d3e3bb6b63fe0de9",
+    "k_bits": 8,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_e181d3e3bb6b63fe0de9",
+    "k_bits": 8,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 10,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_bea68300f78715cee124",
+    "k_bits": 9,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 10,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 10,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_bea68300f78715cee124",
+    "k_bits": 9,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 10,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_1c2950676a4cfc5546b5",
+    "k_bits": 9,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 9,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 9,
+    "excluded_count": 0,
+    "field_bits": 9,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_1c2950676a4cfc5546b5",
+    "k_bits": 9,
+    "modulus": 257,
+    "problem_parameters": {
+      "case_id": "toy_p257_a2_b18",
+      "curve_a": 2,
+      "curve_b": 18,
+      "ell_bits": 9,
+      "generator": [
+        0,
+        77
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 9,
+      "modulus": 257,
+      "public_key": [
+        100,
+        152
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_b985e9decaa8180f137d",
+    "k_bits": 1,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 5,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_b985e9decaa8180f137d",
+    "k_bits": 1,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_a833a12c2f88c7c559a9",
+    "k_bits": 2,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_a833a12c2f88c7c559a9",
+    "k_bits": 2,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_72a9bacf4802c7aa12de",
+    "k_bits": 2,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_72a9bacf4802c7aa12de",
+    "k_bits": 2,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_57683e98fa646d91d896",
+    "k_bits": 4,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_57683e98fa646d91d896",
+    "k_bits": 4,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_0150f8bdf58d88480db5",
+    "k_bits": 4,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_0150f8bdf58d88480db5",
+    "k_bits": 4,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_062768328f4899291984",
+    "k_bits": 5,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_062768328f4899291984",
+    "k_bits": 5,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_f32a23cbb96dfa0e2519",
+    "k_bits": 5,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_f32a23cbb96dfa0e2519",
+    "k_bits": 5,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 5,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_12caac166fc0e4f147f2",
+    "k_bits": 6,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 5,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_12caac166fc0e4f147f2",
+    "k_bits": 6,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 5,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_90fdc36af622b109a926",
+    "k_bits": 6,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_90fdc36af622b109a926",
+    "k_bits": 6,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_191fa0dd746567a69773",
+    "k_bits": 8,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 5,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_191fa0dd746567a69773",
+    "k_bits": 8,
+    "modulus": 31,
+    "problem_parameters": {
+      "case_id": "toy_p31_a2_b14",
+      "curve_a": 2,
+      "curve_b": 14,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        13
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 31,
+      "public_key": [
+        20,
+        26
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_241339d3f9bf10ac6a33",
+    "k_bits": 1,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 3,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_241339d3f9bf10ac6a33",
+    "k_bits": 1,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5ea937b57a702b496d0e",
+    "k_bits": 2,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5ea937b57a702b496d0e",
+    "k_bits": 2,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_2bacaf44617c49fc13b6",
+    "k_bits": 2,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_2bacaf44617c49fc13b6",
+    "k_bits": 2,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_059b38f4c1f2406f0911",
+    "k_bits": 3,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_059b38f4c1f2406f0911",
+    "k_bits": 3,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_96fd25dc684c7627cc9c",
+    "k_bits": 3,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_96fd25dc684c7627cc9c",
+    "k_bits": 3,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_51f4f99b3577c7fb8c70",
+    "k_bits": 4,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_51f4f99b3577c7fb8c70",
+    "k_bits": 4,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_924b34fe8b42cd20eb31",
+    "k_bits": 4,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_924b34fe8b42cd20eb31",
+    "k_bits": 4,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_99db92e17bc77aada7d3",
+    "k_bits": 4,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_99db92e17bc77aada7d3",
+    "k_bits": 4,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_0156f6732c29b64db564",
+    "k_bits": 8,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 44,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 4,
+    "frontier_vector_count": 2,
+    "full_width": false,
+    "group_id": "workload_0156f6732c29b64db564",
+    "k_bits": 8,
+    "modulus": 5,
+    "problem_parameters": {
+      "case_id": "toy_p5_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 5,
+      "public_key": [
+        1,
+        3
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_d5dc2d28cf155619fa8c",
+    "k_bits": 1,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 6,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_d5dc2d28cf155619fa8c",
+    "k_bits": 1,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_f538c212516cfd12b0ec",
+    "k_bits": 2,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_f538c212516cfd12b0ec",
+    "k_bits": 2,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_e668b2e2833e5b07321b",
+    "k_bits": 2,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 30,
+    "eligible_count": 32,
+    "ell_bits": 4,
+    "excluded_count": 16,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_e668b2e2833e5b07321b",
+    "k_bits": 2,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 16
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_820c584239e1a6939543",
+    "k_bits": 4,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_820c584239e1a6939543",
+    "k_bits": 4,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_d01671d83c047a29b913",
+    "k_bits": 4,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_d01671d83c047a29b913",
+    "k_bits": 4,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_11ca0621f2b8bc21b78b",
+    "k_bits": 6,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_11ca0621f2b8bc21b78b",
+    "k_bits": 6,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_dfc7d3691a1177faca52",
+    "k_bits": 6,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 7,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_dfc7d3691a1177faca52",
+    "k_bits": 6,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 7,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 6,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_e4b026a13ea6db3cc392",
+    "k_bits": 7,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 6,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_e4b026a13ea6db3cc392",
+    "k_bits": 7,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 6,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_f011a9e2938ebacefc5e",
+    "k_bits": 7,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 7,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 7,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_f011a9e2938ebacefc5e",
+    "k_bits": 7,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 7,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 7,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_e74935a188d435921fbe",
+    "k_bits": 8,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 6,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_e74935a188d435921fbe",
+    "k_bits": 8,
+    "modulus": 61,
+    "problem_parameters": {
+      "case_id": "toy_p61_a2_b5",
+      "curve_a": 2,
+      "curve_b": 5,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        26
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 61,
+      "public_key": [
+        49,
+        12
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 1,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_9ab65c2b802b947bacf4",
+    "k_bits": 1,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 0,
+    "eligible_count": 0,
+    "ell_bits": 1,
+    "excluded_count": 48,
+    "field_bits": 3,
+    "frontier_configuration_count": 0,
+    "frontier_vector_count": 0,
+    "full_width": false,
+    "group_id": "workload_9ab65c2b802b947bacf4",
+    "k_bits": 1,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 1,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 1,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 0
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5fcaad38269faac019c1",
+    "k_bits": 2,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_5fcaad38269faac019c1",
+    "k_bits": 2,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 8
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_895091ca5565052aed68",
+    "k_bits": 2,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_895091ca5565052aed68",
+    "k_bits": 2,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 2,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": true,
+    "group_id": "workload_039974c23ea6a9d78e8c",
+    "k_bits": 3,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": true,
+    "group_id": "workload_039974c23ea6a9d78e8c",
+    "k_bits": 3,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_2975c94bfd760fb72f44",
+    "k_bits": 3,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_2975c94bfd760fb72f44",
+    "k_bits": 3,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 3,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_cd309e6d938eeb851ee7",
+    "k_bits": 4,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 2,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_cd309e6d938eeb851ee7",
+    "k_bits": 4,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 2,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_6b690cedb9ff0d0f0c59",
+    "k_bits": 4,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 3,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_6b690cedb9ff0d0f0c59",
+    "k_bits": 4,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 3,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_1f44800c2c354d44019f",
+    "k_bits": 4,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 46,
+    "eligible_count": 48,
+    "ell_bits": 4,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 2,
+    "frontier_vector_count": 1,
+    "full_width": false,
+    "group_id": "workload_1f44800c2c354d44019f",
+    "k_bits": 4,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 4,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 4,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 42,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 6,
+    "frontier_vector_count": 3,
+    "full_width": false,
+    "group_id": "workload_2d7bc8c696b1dc46bed9",
+    "k_bits": 8,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "single_execution",
+    "unique_objective_vector_count": 24
+  },
+  {
+    "configuration_count": 48,
+    "dominated_configuration_count": 44,
+    "eligible_count": 48,
+    "ell_bits": 8,
+    "excluded_count": 0,
+    "field_bits": 3,
+    "frontier_configuration_count": 4,
+    "frontier_vector_count": 2,
+    "full_width": false,
+    "group_id": "workload_2d7bc8c696b1dc46bed9",
+    "k_bits": 8,
+    "modulus": 7,
+    "problem_parameters": {
+      "case_id": "toy_p7_a2_b1",
+      "curve_a": 2,
+      "curve_b": 1,
+      "ell_bits": 8,
+      "generator": [
+        0,
+        1
+      ],
+      "inversion_schedule": "factorized",
+      "k_bits": 8,
+      "modulus": 7,
+      "public_key": [
+        1,
+        5
+      ],
+      "reference_scalar": 2
+    },
+    "scope": "certified_recovery_99",
+    "unique_objective_vector_count": 24
+  }
+]

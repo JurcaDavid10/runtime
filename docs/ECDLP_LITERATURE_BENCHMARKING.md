@@ -2860,3 +2860,324 @@ from the version-controlled scientific snapshot.
 This milestone completes the verified MLflow integration phase
 and establishes the checkpoint for final scientific validation
 and literature benchmarking closure.
+
+## Milestone 8.7.4G.2 — Deferred source disposition
+
+### Chevignard et al. (2026)
+
+Source ID: chevignard_2026
+
+Publication:
+
+Reducing the Number of Qubits in Quantum Discrete
+Logarithms on Elliptic Curves.
+
+Authors: Clemence Chevignard, Pierre-Alain Fouque
+and Andre Schrottenloher.
+
+Venue: EUROCRYPT 2026.
+
+Registered publisher edition:
+
+https://doi.org/10.1007/978-3-032-25291-3_13
+
+Related preprint:
+
+https://eprint.iacr.org/2026/280
+
+Final source review date: 2026-12-28.
+
+The publication is relevant to logical ECDLP resource
+estimation, alternative arithmetic architectures, logical
+qubit minimization and repeated-execution resource costs.
+
+A supplementary literature review identified discrepancies
+between accessible copies of the article, including differences
+in the reported 256-bit logical qubit and Toffoli estimates.
+
+The exact correspondence between these copies and the
+registered publisher edition was not independently
+established during this review.
+
+Accessible copies consulted:
+
+- https://www.incoherentqubit.com/pdfs/iacr_2026_280_highlighted.pdf
+- https://eprint.iacr.asia/2026/280.pdf
+
+These copies are not substituted for the registered publisher
+edition and their numerical values are not admitted into the
+verified benchmarking dataset.
+
+### Final disposition for the current snapshot
+
+- Publication metadata retained.
+- Registered publisher edition retained.
+- Quantitative review status remains pending.
+- Admitted numerical observations: zero.
+- Source coverage status remains no_observations.
+- No inferred or substituted numerical estimates.
+- No changes to existing scientific datasets or MLflow runs.
+
+The exclusion is an explicit evidence admission decision,
+rather than an assertion that the publication lacks numerical
+resource estimates.
+
+Future quantitative inclusion requires verification of the
+authoritative edition, precise resource definitions,
+per-execution and aggregate recovery scopes, and complete
+observation-level provenance.
+
+Such inclusion would constitute a new scientific snapshot
+and require regeneration and validation of dependent artifacts.
+
+The present literature corpus is a curated and verified
+benchmarking dataset, not an exhaustive systematic review
+of every published ECDLP resource estimation study.
+
+The deferred source review is therefore closed for the
+current benchmarking snapshot, while its quantitative
+evidence remains eligible for future admission.
+
+## Milestone 8.7.4G.3 — Final scientific conclusions
+
+The consolidated scientific audit confirms that the
+benchmarking framework preserves the methodological
+distinction between published evidence, independently
+constructed QARW reference workloads and conditional
+fault-tolerant resource projections.
+
+### Final literature coverage
+
+- Registered literature sources: 9.
+- Sources with admitted numerical observations: 8.
+- Normalized literature observations: 195.
+- Logical observations: 132.
+- Physical observations: 63.
+- Logical resource profiles: 51.
+- Physical resource profiles: 57.
+- Logical pairwise assessments: 1795.
+- Physical pairwise assessments: 1233.
+- Logical architecture variant groups: 12.
+- Logical architecture variant pairs: 18.
+- Logical architecture metric assessments: 63.
+
+### Comparison semantics
+
+All 1795 logical pairwise assessments remain contextual.
+All 63 logical architecture variant metric assessments
+remain contextual.
+
+Of the 1233 physical pairwise assessments:
+
+- 1229 remain contextual.
+- Four authorize source-specific numerical contrasts.
+- Three contrasts isolate maximum runtime constraints.
+- One contrast isolates the physical error rate.
+
+These four contrasts describe relationships between
+approximate published resource estimates under matched
+source-specific assumptions.
+
+They are not independently reproduced hardware measurements,
+universal scaling laws or cross-source performance rankings.
+
+All seven QARW logical source comparisons and all four
+QARW physical source comparisons remain contextual-only.
+
+### QARW reference resource analysis
+
+- Logical configurations: 4128.
+- Logical configurations with finite conservative recovery
+  bounds: 3568.
+- Full-width reference configurations: 432.
+- Full-width physical configurations with finite recovery
+  bounds: 432.
+- Physical recovery target confidence: 99 percent.
+- Physical model: surface_code_serial_scenario_v1.
+
+The physical dataset corresponds to the selected full-width
+logical reference cohort and must not be added to the
+logical configuration count as independent workloads.
+
+The remaining logical configurations without finite
+recovery bounds are not assigned invented recovery costs.
+
+Logical and physical resource ranges retain their respective
+configuration scopes and model assumptions.
+
+### Scientific limitations
+
+The QARW workloads operate on bounded reference prime
+fields of 3 to 9 bits.
+
+No known field-domain overlap is established between the
+QARW reference workloads and admitted published logical
+or physical literature observations.
+
+Shared resource metric labels do not establish numerical
+equivalence.
+
+Logical gate definitions, circuit scopes, resource levels,
+hardware assumptions, amortization, execution counts and
+recovery probabilities must remain explicit.
+
+Conditional recovery bounds do not guarantee successful
+execution on deployed quantum hardware.
+
+The physical resource projections are scenario-model
+outputs, not measured physical hardware performance.
+
+The framework does not establish:
+
+- Numerical superiority of QARW over published algorithms.
+- Cross-source performance rankings.
+- Universal fault-tolerant hardware requirements.
+- Production-scale ECDLP attack resource predictions.
+- Practical cryptocurrency private-key recovery costs.
+- Guaranteed attack execution times.
+
+### Scientific contribution
+
+The principal contribution is a reproducible and
+provenance-preserving framework for constructing,
+profiling, estimating, organizing and comparing quantum
+cryptographic resources under explicit methodological
+and scientific validity restrictions.
+
+The framework supports descriptive analysis of published
+resource trade-offs, controlled source-specific physical
+comparisons and independently constructed QARW reference
+resource studies.
+
+It distinguishes measured circuit properties, constructed
+logical estimates, conditional physical resource models
+and published literature observations.
+
+The resulting scientific snapshot is suitable for supporting
+a dissertation investigation of quantum cryptographic
+resource estimation, provided its stated workload,
+evidence and modeling limitations are preserved.
+
+The scientific audit introduced no changes to the previously
+verified datasets, visualizations, manifests or MLflow
+publication snapshot.
+
+## Milestone 8.7.4G.4 — Final project-wide regression
+
+Final regression validation was performed on
+2026-12-28 using the Apple Silicon macOS development
+environment with Python 3.10.22.
+
+Regression command:
+
+    /usr/bin/time -l python -m pytest -q \
+        --ignore=tests/test_qrisp_autologging.py \
+        --durations=15
+
+### Regression results
+
+- Tests passed: 1932.
+- Subtests passed: 244.
+- Tests skipped: 2.
+- Test failures: 0.
+- Dependency deprecation warnings: 1.
+- Pytest execution time: 5449.05 seconds.
+- Total wall-clock time: 5458.47 seconds.
+- Maximum resident set size: 9812983808 bytes.
+- Reported peak memory footprint: 21067808416 bytes.
+
+The Qrisp autologging test file was explicitly excluded
+because the optional Qrisp dependency is unavailable in
+the current development environment.
+
+The two additional pytest skips are retained in the
+reported test results. Their individual reasons were not
+included in the captured regression summary.
+
+No optimized RCCX test exclusions or test-name
+deselection filters were applied.
+
+The regression included parameterized modular arithmetic,
+reversible elliptic curve point operations, scalar and
+double-scalar multiplication, real ECDLP arithmetic oracles,
+logical and physical resource estimation, literature
+benchmarking, provenance validation and MLflow integration.
+
+The previously verified dedicated literature regression
+suite contained 370 passing tests and 18 passing subtests.
+
+The complete supported project regression finished
+without test failures.
+
+## Milestone 8.7.4G.5 — Final scientific checkpoint
+
+The ECDLP literature benchmarking framework is complete
+within its defined research scope.
+
+### Final verified research inventory
+
+- Nine registered literature sources.
+- Eight numerically represented literature sources.
+- One explicitly deferred quantitative source.
+- 195 normalized published resource observations.
+- 108 logical and physical literature resource profiles.
+- 3028 logical and physical pairwise assessments.
+- Four authorized source-specific physical contrasts.
+- Seven consolidated analytical datasets.
+- Nine scientific visualizations.
+- Six verified scientific manifests.
+- 59 version-controlled research artifacts.
+- 118 verified MLflow runs.
+- 294 verified MLflow run artifacts.
+
+### Reproducibility identities
+
+Consolidated literature snapshot SHA-256:
+
+87f7be3001e34c870be3e69c2c5b3e6a4bb548e13a349afc8eea571e576df521
+
+Logical comparability snapshot SHA-256:
+
+ed9d2bcc0628748676664bc6b726b1c3072e4408232cf38af7e9113547118834
+
+Logical architecture trade-off snapshot SHA-256:
+
+4cbd73d7f445be234858c541210e4b43ca2a1b8ae4b2f041a9828ce1e9376af7
+
+QARW logical comparison snapshot SHA-256:
+
+8575cdc8a37752a57a391c1ae75805c7f1e8fb3d5eee8bdab02fdc62519db94d
+
+Physical comparison snapshot SHA-256:
+
+42a0a96ff9b3b1160d6453f610c0cb4df09d283f192a2e3155a804118a0974ef
+
+Consolidated scientific snapshot SHA-256:
+
+884dd7aa27293977b9556a6cbc9231e8ce962aca259916ef0199018d320a69d7
+
+Deterministic MLflow import plan SHA-256:
+
+306636a6eb27dc331a11ac386a1da084a4753d7ee623d85ccec9048a54c82728
+
+### Final disposition
+
+All seven literature benchmarking phases are complete
+within the documented research and evidence admission scope.
+
+The final validation phase introduces no changes to the
+verified numerical datasets, scientific figures, existing
+manifests or published MLflow snapshot.
+
+The framework preserves explicit distinctions between
+published resource estimates, measured circuit properties,
+logical resource models and conditional physical resource
+projections.
+
+No unsupported cross-source numerical ranking or
+production-scale QARW attack prediction is established.
+
+The completed framework provides a reproducible scientific
+foundation for dissertation analysis of quantum elliptic
+curve cryptographic resource estimation, subject to its
+documented methodological and workload limitations.

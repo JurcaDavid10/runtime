@@ -2750,3 +2750,113 @@ This snapshot completes the consolidated scientific
 reporting and visualization phase and provides the
 verified input checkpoint for the subsequent literature
 benchmarking MLflow integration milestone.
+
+## Milestone 8.7.4F — Verified MLflow integration
+
+The consolidated ECDLP literature benchmarking framework
+is integrated with MLflow through a deterministic,
+provenance-preserving and idempotent publication workflow.
+
+### Implementation
+
+- ecc_ecdlp_literature_mlflow_plan.py
+- import_ecc_ecdlp_literature_mlflow.py
+- tests/test_ecc_ecdlp_literature_mlflow_plan.py
+- tests/test_import_ecc_ecdlp_literature_mlflow.py
+
+The offline publication plan preserves normalized literature
+observations, source coverage, logical and physical resource
+profiles, metric definitions, resource scopes, comparison
+restrictions and scientific provenance.
+
+Inequality bounds and approximate published estimates retain
+their distinct semantics. MLflow publication does not introduce
+cross-source rankings, unsupported numerical comparisons or
+production-scale QARW predictions.
+
+### Experiment coverage
+
+Experiment name:
+
+QARW-ECC-ECDLP-Literature-Benchmarking
+
+Verified local MLflow experiment ID:
+
+687117834620094818
+
+Verified local summary run ID:
+
+e6a48c5bb31e432ab0bc287122169ed1
+
+| Run category | Run count |
+|---|---:|
+| Literature source coverage | 9 |
+| Logical resource profiles | 51 |
+| Physical resource profiles | 57 |
+| Consolidated scientific summary | 1 |
+| Total | 118 |
+
+All 118 published runs have FINISHED status.
+
+### Publication and artifact verification
+
+| Operation | Created | Reused |
+|---|---:|---:|
+| Initial publication | 118 | 0 |
+| Repeated publication | 0 | 118 |
+| Read-only verification | 0 | 118 |
+
+Each verification operation confirmed:
+
+- 118 configuration artifacts.
+- 176 additional artifacts.
+- 294 total verified run artifacts.
+- Identical scientific snapshot identity.
+- Identical deterministic import plan identity.
+- Identical consolidated summary run identity.
+
+Independent MLflow artifact retrieval additionally verified
+all 59 consolidated research artifacts, including all nine
+scientific figures, against their original local SHA-256 hashes.
+
+### Scientific snapshot identity
+
+Verified scientific snapshot SHA-256:
+
+884dd7aa27293977b9556a6cbc9231e8ce962aca259916ef0199018d320a69d7
+
+Verified deterministic import plan SHA-256:
+
+306636a6eb27dc331a11ac386a1da084a4753d7ee623d85ccec9048a54c82728
+
+The local MLflow experiment and run identifiers document the
+verified publication on the development machine. They are not
+required to reproduce the scientific snapshot in another
+MLflow environment.
+
+### Validation
+
+Dedicated MLflow integration tests:
+
+- 20 tests passed.
+
+Complete literature benchmarking regression suite:
+
+- 370 tests passed.
+- 18 subtests passed.
+- Zero failures.
+- One dependency deprecation warning.
+
+Validation covers deterministic publication planning,
+observation preservation, metric semantics, source coverage,
+artifact integrity, tampering detection, path traversal
+rejection, isolated MLflow publication, publication idempotence
+and read-only verification.
+
+Local MLflow publication receipts and tracking storage are
+environment-specific operational artifacts and are excluded
+from the version-controlled scientific snapshot.
+
+This milestone completes the verified MLflow integration phase
+and establishes the checkpoint for final scientific validation
+and literature benchmarking closure.

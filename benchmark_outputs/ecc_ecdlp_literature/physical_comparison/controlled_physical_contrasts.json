@@ -1,0 +1,160 @@
+[
+  {
+    "assumption_differences": {
+      "maximum_runtime_label": {
+        "left_present": true,
+        "left_value": "1 day",
+        "right_present": true,
+        "right_value": "1 hour"
+      },
+      "maximum_runtime_seconds": {
+        "left_present": true,
+        "left_value": "86400",
+        "right_present": true,
+        "right_value": "3600"
+      }
+    },
+    "comparison_dimension": "maximum_runtime_constraint",
+    "left_observation_id": "webber_2022_one_day_p1e3_total_physical_qubits",
+    "left_source_id": "webber_2022",
+    "metric_id": "total_physical_qubits",
+    "numerical_comparison_performed": true,
+    "reported_value_relations": {
+      "left": "approx",
+      "right": "approx"
+    },
+    "restriction": "Descriptive ratio of published estimates only; not an independently verified hardware speedup or cost.",
+    "right_observation_id": "webber_2022_one_hour_p1e3_total_physical_qubits",
+    "right_over_left_reported_ratio": {
+      "denominator": "13",
+      "numerator": "317"
+    },
+    "right_source_id": "webber_2022",
+    "semantic_differences": {
+      "physical_assumption_id": {
+        "left_present": true,
+        "left_value": "webber_2022_one_day_p1e3",
+        "right_present": true,
+        "right_value": "webber_2022_one_hour_p1e3"
+      }
+    },
+    "status": "controlled_source_contrast"
+  },
+  {
+    "assumption_differences": {
+      "maximum_runtime_label": {
+        "left_present": true,
+        "left_value": "1 day",
+        "right_present": true,
+        "right_value": "10 minutes"
+      },
+      "maximum_runtime_seconds": {
+        "left_present": true,
+        "left_value": "86400",
+        "right_present": true,
+        "right_value": "600"
+      }
+    },
+    "comparison_dimension": "maximum_runtime_constraint",
+    "left_observation_id": "webber_2022_one_day_p1e3_total_physical_qubits",
+    "left_source_id": "webber_2022",
+    "metric_id": "total_physical_qubits",
+    "numerical_comparison_performed": true,
+    "reported_value_relations": {
+      "left": "approx",
+      "right": "approx"
+    },
+    "restriction": "Descriptive ratio of published estimates only; not an independently verified hardware speedup or cost.",
+    "right_observation_id": "webber_2022_ten_minutes_p1e3_total_physical_qubits",
+    "right_over_left_reported_ratio": {
+      "denominator": "13",
+      "numerator": "1900"
+    },
+    "right_source_id": "webber_2022",
+    "semantic_differences": {
+      "physical_assumption_id": {
+        "left_present": true,
+        "left_value": "webber_2022_one_day_p1e3",
+        "right_present": true,
+        "right_value": "webber_2022_ten_minutes_p1e3"
+      }
+    },
+    "status": "controlled_source_contrast"
+  },
+  {
+    "assumption_differences": {
+      "physical_error_rate": {
+        "left_present": true,
+        "left_value": "1e-3",
+        "right_present": true,
+        "right_value": "1e-4"
+      }
+    },
+    "comparison_dimension": "physical_error_rate",
+    "left_observation_id": "webber_2022_one_hour_p1e3_total_physical_qubits",
+    "left_source_id": "webber_2022",
+    "metric_id": "total_physical_qubits",
+    "numerical_comparison_performed": true,
+    "reported_value_relations": {
+      "left": "approx",
+      "right": "approx"
+    },
+    "restriction": "Descriptive ratio of published estimates only; not an independently verified hardware speedup or cost.",
+    "right_observation_id": "webber_2022_one_hour_p1e4_total_physical_qubits",
+    "right_over_left_reported_ratio": {
+      "denominator": "317",
+      "numerator": "33"
+    },
+    "right_source_id": "webber_2022",
+    "semantic_differences": {
+      "physical_assumption_id": {
+        "left_present": true,
+        "left_value": "webber_2022_one_hour_p1e3",
+        "right_present": true,
+        "right_value": "webber_2022_one_hour_p1e4"
+      }
+    },
+    "status": "controlled_source_contrast"
+  },
+  {
+    "assumption_differences": {
+      "maximum_runtime_label": {
+        "left_present": true,
+        "left_value": "1 hour",
+        "right_present": true,
+        "right_value": "10 minutes"
+      },
+      "maximum_runtime_seconds": {
+        "left_present": true,
+        "left_value": "3600",
+        "right_present": true,
+        "right_value": "600"
+      }
+    },
+    "comparison_dimension": "maximum_runtime_constraint",
+    "left_observation_id": "webber_2022_one_hour_p1e3_total_physical_qubits",
+    "left_source_id": "webber_2022",
+    "metric_id": "total_physical_qubits",
+    "numerical_comparison_performed": true,
+    "reported_value_relations": {
+      "left": "approx",
+      "right": "approx"
+    },
+    "restriction": "Descriptive ratio of published estimates only; not an independently verified hardware speedup or cost.",
+    "right_observation_id": "webber_2022_ten_minutes_p1e3_total_physical_qubits",
+    "right_over_left_reported_ratio": {
+      "denominator": "317",
+      "numerator": "1900"
+    },
+    "right_source_id": "webber_2022",
+    "semantic_differences": {
+      "physical_assumption_id": {
+        "left_present": true,
+        "left_value": "webber_2022_one_hour_p1e3",
+        "right_present": true,
+        "right_value": "webber_2022_ten_minutes_p1e3"
+      }
+    },
+    "status": "controlled_source_contrast"
+  }
+]

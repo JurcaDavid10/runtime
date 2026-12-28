@@ -2338,3 +2338,214 @@ phase.
 
 No physical literature comparison artifacts are generated
 as part of this milestone.
+
+## 27. Physical resource and hardware comparisons
+
+### 27.1 Purpose
+
+Milestone 8.7.4D extends the literature benchmarking framework
+from logical circuit resources to published physical resource
+estimates and source-specific hardware assumptions.
+
+The implementation preserves distinctions between workload
+domains, physical footprints, execution times, amortized
+resource costs, runtime constraints and conservative
+recovery-adjusted resource bounds.
+
+### 27.2 Physical literature coverage
+
+| Measurement | Count |
+|---|---:|
+| Physical literature sources | 4 |
+| Physical observations | 63 |
+| Source-specific physical profiles | 57 |
+| Runtime observations | 48 |
+| Physical qubit observations | 15 |
+| Amortized-per-result observations | 46 |
+| Single-execution observations | 11 |
+| Batch-execution observations | 6 |
+
+The physical literature dataset covers Babbush, Garn and Kan,
+Litinski, and Webber.
+
+Published physical resource observations retain their original
+source evidence, edition identifiers, resource definitions,
+reported relations and hardware assumptions.
+
+Missing assumptions are distinguished from explicitly
+unknown assumptions.
+
+### 27.3 Physical comparability
+
+The physical comparison engine evaluates all unordered
+same-metric observation pairs.
+
+| Comparison status | Count |
+|---|---:|
+| Total pairwise assessments | 1233 |
+| Contextual-only assessments | 1229 |
+| Controlled within-source numerical contrasts | 4 |
+| Cross-source numerical rankings | 0 |
+| Production-scale predictions | 0 |
+
+Numerical contrasts are authorized only for explicitly
+restricted source-specific comparisons.
+
+Identical metric labels do not establish equivalent
+physical architectures, execution contracts or recovery
+semantics.
+
+### 27.4 Controlled Webber hardware contrasts
+
+The four authorized numerical contrasts use the same
+source-referenced logical resource input from Haner.
+
+The source-specific logical resource reference is:
+
+    haner_2020_p256_low_d
+
+The comparison preserves the source's approximate reported
+point values and calculates descriptive ratios.
+
+| Controlled contrast | Reported physical qubits | Approximate right/left ratio |
+|---|---|---:|
+| One day to one hour at physical error rate 1e-3 | 13M to 317M | 24.38 |
+| One day to ten minutes at physical error rate 1e-3 | 13M to 1.9B | 146.15 |
+| One hour to ten minutes at physical error rate 1e-3 | 317M to 1.9B | 5.99 |
+| Physical error rate 1e-3 to 1e-4 at fixed one-hour constraint | 317M to 33M | 0.104 |
+
+The remaining physical error rate contrast corresponds to
+an approximately 89.6 percent reduction in the reported
+physical footprint under the source-specific assumptions.
+
+These ratios describe published approximate estimates.
+They do not independently establish physical hardware
+performance or measured improvements.
+
+Comparisons that change both the maximum runtime constraint
+and physical error rate remain contextual-only.
+
+### 27.5 QARW physical reference coverage
+
+The independently developed QARW physical resource analysis
+provides 432 full-width reference configurations covering
+nine toy prime-field moduli and field widths from 3 to 9 bits.
+
+The physical model is:
+
+    surface_code_serial_scenario_v1
+
+All 432 selected configurations use the reference scenario:
+
+    magic_1e-12
+
+| Physical resource | Minimum | Maximum |
+|---|---:|---:|
+| Total physical qubits | 200830 | 1129548 |
+| Serial runtime, seconds | 98.791785 | 203065.161604 |
+| Code distance | 23 | 31 |
+| Conditional recovery probability lower bound | 0.078048 | 0.806594 |
+| Shots upper bound at 99 percent confidence | 3 | 57 |
+| Recovery runtime upper bound, seconds | 605.962255 | 10746208.931558 |
+
+All 432 reference configurations possess finite conservative
+recovery resource bounds.
+
+Physical runtime, T-count and qubit-second accounting were
+verified against the associated repeated-execution costs.
+
+The confidence arithmetic was independently checked for
+all 432 finite shot bounds under the adopted conditional
+repeated-execution probability model.
+
+These checks do not establish independent execution
+behavior on physical quantum hardware.
+
+### 27.6 QARW versus published physical resource estimates
+
+| Literature source | Observations | Field domain |
+|---|---:|---|
+| Babbush | 3 | Prime, 256-bit |
+| Garn and Kan | 36 | Binary, 163 to 571-bit |
+| Litinski | 20 | Prime, 256-bit |
+| Webber | 4 | Prime, 256-bit |
+
+All four source comparisons remain contextual-only.
+
+The QARW reference workloads and the published physical
+resource observations have no known shared field domains
+within the selected datasets.
+
+Differences in hardware models, scheduling, physical error
+assumptions, recovery probability semantics, state reuse
+and amortization prevent numerical metric equivalence.
+
+No QARW-to-literature numerical ratios, cross-source rankings
+or cryptographic-scale resource predictions are calculated.
+
+### 27.7 Reproducible physical comparison artifacts
+
+The physical comparison pipeline generates artifacts under:
+
+    benchmark_outputs/ecc_ecdlp_literature/physical_comparison/
+
+Exported datasets:
+
+- physical_profiles.csv
+- physical_profiles.json
+- physical_pairwise_assessments.csv
+- physical_pairwise_assessments.json
+- controlled_physical_contrasts.csv
+- controlled_physical_contrasts.json
+- qarw_physical_source_comparisons.csv
+- qarw_physical_source_comparisons.json
+- qarw_physical_summary.json
+- physical_comparison_summary.json
+- physical_literature_report.md
+- physical_comparison_manifest.json
+
+The manifest records verified parent manifests from the
+literature consolidation, QARW physical resource report
+and previous QARW logical literature comparison.
+
+It also records implementation source hashes, output
+artifact hashes, dataset counts and a snapshot digest.
+
+Generate the physical comparison using:
+
+    python analyze_ecc_ecdlp_literature_physical.py
+
+Verify the snapshot without rewriting artifacts using:
+
+    python analyze_ecc_ecdlp_literature_physical.py --verify-only
+
+### 27.8 Validation
+
+| Validation measurement | Result |
+|---|---:|
+| Dedicated physical literature tests passed | 56 |
+| Complete literature regression tests passed | 325 |
+| Additional subtests passed | 18 |
+| Verified conditional recovery confidence calculations | 432 |
+| Permanent physical comparison artifacts | 12 |
+| Artifacts rewritten during repeat generation | 0 |
+| Artifacts rewritten during read-only verification | 0 |
+
+Validation covers observation identity, metric selection,
+resource scopes, source-specific controlled comparisons,
+approximate point-value semantics, input manifest integrity,
+physical resource accounting, conservative confidence
+arithmetic, deterministic exports, artifact tampering and
+publication idempotence.
+
+The previous logical literature comparison snapshot
+remains unchanged.
+
+Verified physical comparison snapshot SHA-256:
+
+42a0a96ff9b3b1160d6453f610c0cb4df09d283f192a2e3155a804118a0974ef
+
+This snapshot completes the physical resource and hardware
+comparison phase and provides the verified methodological
+input for the consolidated scientific reporting and
+visualization phase.

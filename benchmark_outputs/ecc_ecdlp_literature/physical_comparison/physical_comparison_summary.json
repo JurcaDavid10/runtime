@@ -1,0 +1,49 @@
+{
+  "physical_literature": {
+    "comparison_status_counts": {
+      "contextual_only": 1229,
+      "controlled_source_contrast": 4
+    },
+    "controlled_dimension_counts": {
+      "maximum_runtime_constraint": 3,
+      "physical_error_rate": 1
+    },
+    "cross_source_rankings_calculated": 0,
+    "metric_counts": {
+      "runtime_s": 48,
+      "total_physical_qubits": 15
+    },
+    "numerical_comparison_count": 4,
+    "pairwise_assessment_count": 1233,
+    "physical_observation_count": 63,
+    "physical_profile_count": 57,
+    "physical_source_count": 4,
+    "physical_sources": [
+      "babbush_2026",
+      "garn_kan_2025",
+      "litinski_2023",
+      "webber_2022"
+    ],
+    "production_scale_predictions_calculated": 0,
+    "scope_counts": {
+      "amortized_per_result": 46,
+      "batch_execution": 6,
+      "single_execution": 11
+    }
+  },
+  "qarw_comparison": {
+    "cross_source_rankings_calculated": 0,
+    "known_shared_field_domain_count": 0,
+    "literature_observation_count": 63,
+    "literature_source_count": 4,
+    "numerical_comparisons_calculated": 0,
+    "production_scale_predictions_calculated": 0,
+    "qarw_finite_recovery_bound_count": 432,
+    "qarw_reference_configuration_count": 432,
+    "source_comparison_status_counts": {
+      "contextual_only": 4
+    },
+    "unknown_field_domain_count": 0
+  },
+  "verified_recovery_confidence_records": 432
+}

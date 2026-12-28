@@ -1,0 +1,1222 @@
+[
+  {
+    "assumption": "abstract_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "amortization_basis",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "architecture",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "architecture_variant",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 3,
+    "reported_count": 3,
+    "reported_values": [
+      {
+        "count": 1,
+        "value": "low_gates"
+      },
+      {
+        "count": 1,
+        "value": "low_qubits"
+      },
+      {
+        "count": 1,
+        "value": "shared_two_variant_estimate"
+      }
+    ],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "batch_instance_count",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "code_cycle_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "code_distance",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "connectivity",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 3,
+    "reported_count": 3,
+    "reported_values": [
+      {
+        "count": 3,
+        "value": "planar_degree_four"
+      }
+    ],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "delay_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "error_correction_code",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "factory_count",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "factory_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "hardware_platform",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "maximum_runtime_seconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "model_failure_probability_budget",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "parallelization_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "physical_error_fraction_of_threshold",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "physical_error_rate",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 3,
+    "reported_count": 3,
+    "reported_values": [
+      {
+        "count": 3,
+        "value": "0.001"
+      }
+    ],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "reaction_time_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "recovery_probability",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "reference_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "resource_state_generation_rate",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "result_definition",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "runtime_semantics",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "workload_variant",
+    "explicitly_unknown_count": 0,
+    "missing_count": 3,
+    "observation_count": 3,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "babbush_2026"
+  },
+  {
+    "assumption": "abstract_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "amortization_basis",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 36,
+        "value": "source_average_successful_computation_adjustment"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "architecture",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 16,
+        "value": "active_volume"
+      },
+      {
+        "count": 20,
+        "value": "baseline"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "architecture_variant",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "batch_instance_count",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "code_cycle_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 36,
+    "reported_count": 16,
+    "reported_values": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "1000"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "code_distance",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 2,
+        "value": "21"
+      },
+      {
+        "count": 4,
+        "value": "22"
+      },
+      {
+        "count": 6,
+        "value": "23"
+      },
+      {
+        "count": 5,
+        "value": "24"
+      },
+      {
+        "count": 9,
+        "value": "25"
+      },
+      {
+        "count": 5,
+        "value": "26"
+      },
+      {
+        "count": 5,
+        "value": "28"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "connectivity",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "delay_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 36,
+    "reported_count": 16,
+    "reported_values": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "10"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "error_correction_code",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 36,
+        "value": "surface_code"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "factory_count",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "factory_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "hardware_platform",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "matter_based"
+      },
+      {
+        "count": 16,
+        "value": "photonic"
+      },
+      {
+        "count": 8,
+        "value": "superconducting"
+      },
+      {
+        "count": 8,
+        "value": "trapped_ion_or_neutral_atom"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "maximum_runtime_seconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "model_failure_probability_budget",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 36,
+        "value": "0.05"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "parallelization_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "physical_error_fraction_of_threshold",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 36,
+        "value": "0.1"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "physical_error_rate",
+    "explicitly_unknown_count": 36,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "reaction_time_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "recovery_probability",
+    "explicitly_unknown_count": 36,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "reference_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "resource_state_generation_rate",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "result_definition",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 36,
+    "reported_values": [
+      {
+        "count": 36,
+        "value": "successful_quantum_computation_as_modelled_by_source"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "runtime_semantics",
+    "explicitly_unknown_count": 0,
+    "missing_count": 36,
+    "observation_count": 36,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "workload_variant",
+    "explicitly_unknown_count": 4,
+    "missing_count": 0,
+    "observation_count": 36,
+    "reported_count": 32,
+    "reported_values": [
+      {
+        "count": 16,
+        "value": "full"
+      },
+      {
+        "count": 16,
+        "value": "hybrid"
+      }
+    ],
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "assumption": "abstract_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "amortization_basis",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 20,
+        "value": "average_quantum_time_per_result_with_state_reuse"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "architecture",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 8,
+        "value": "active_parallel4"
+      },
+      {
+        "count": 8,
+        "value": "active_single"
+      },
+      {
+        "count": 4,
+        "value": "baseline"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "architecture_variant",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "batch_instance_count",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 12,
+        "value": "1"
+      },
+      {
+        "count": 8,
+        "value": "4"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "code_cycle_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 8,
+        "value": "1"
+      },
+      {
+        "count": 2,
+        "value": "10"
+      },
+      {
+        "count": 2,
+        "value": "100"
+      },
+      {
+        "count": 8,
+        "value": "1000"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "code_distance",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 16,
+        "value": "24"
+      },
+      {
+        "count": 4,
+        "value": "28"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "connectivity",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 16,
+        "value": "logarithmic_nonlocal"
+      },
+      {
+        "count": 4,
+        "value": "two_dimensional_local"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "delay_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "error_correction_code",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 20,
+        "value": "surface_code"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "factory_count",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "factory_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "hardware_platform",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 8,
+        "value": "photonic"
+      },
+      {
+        "count": 6,
+        "value": "superconducting"
+      },
+      {
+        "count": 6,
+        "value": "trapped_ions"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "maximum_runtime_seconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "model_failure_probability_budget",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "parallelization_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "physical_error_fraction_of_threshold",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 20,
+        "value": "0.1"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "physical_error_rate",
+    "explicitly_unknown_count": 20,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "reaction_time_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "recovery_probability",
+    "explicitly_unknown_count": 20,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "reference_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 20,
+        "value": "10"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "resource_state_generation_rate",
+    "explicitly_unknown_count": 12,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 8,
+    "reported_values": [
+      {
+        "count": 1,
+        "value": "1.4 THz"
+      },
+      {
+        "count": 1,
+        "value": "14 GHz"
+      },
+      {
+        "count": 1,
+        "value": "14 THz"
+      },
+      {
+        "count": 1,
+        "value": "140 GHz"
+      },
+      {
+        "count": 1,
+        "value": "3.5 GHz"
+      },
+      {
+        "count": 1,
+        "value": "3.5 THz"
+      },
+      {
+        "count": 1,
+        "value": "35 GHz"
+      },
+      {
+        "count": 1,
+        "value": "350 GHz"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "result_definition",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 20,
+        "value": "one_valid_ecdlp_key_as_modelled_by_source"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "runtime_semantics",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 20,
+    "reported_count": 20,
+    "reported_values": [
+      {
+        "count": 20,
+        "value": "amortized_quantum_time_per_result"
+      }
+    ],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "workload_variant",
+    "explicitly_unknown_count": 0,
+    "missing_count": 20,
+    "observation_count": 20,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "litinski_2023"
+  },
+  {
+    "assumption": "abstract_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "10"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "amortization_basis",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "architecture",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "architecture_variant",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "batch_instance_count",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "code_cycle_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "1"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "code_distance",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "connectivity",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "delay_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "error_correction_code",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "surface_code"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "factory_count",
+    "explicitly_unknown_count": 4,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "factory_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "autoccz"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "hardware_platform",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "maximum_runtime_seconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 2,
+        "value": "3600"
+      },
+      {
+        "count": 1,
+        "value": "600"
+      },
+      {
+        "count": 1,
+        "value": "86400"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "model_failure_probability_budget",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "parallelization_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "heuristic_autoccz_space_time_tradeoff"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "physical_error_fraction_of_threshold",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "physical_error_rate",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 3,
+        "value": "1e-3"
+      },
+      {
+        "count": 1,
+        "value": "1e-4"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "reaction_time_model",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "code_cycle_time / 4 + 10 microseconds"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "recovery_probability",
+    "explicitly_unknown_count": 4,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "reference_reaction_time_microseconds",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "resource_state_generation_rate",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "result_definition",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "runtime_semantics",
+    "explicitly_unknown_count": 0,
+    "missing_count": 0,
+    "observation_count": 4,
+    "reported_count": 4,
+    "reported_values": [
+      {
+        "count": 4,
+        "value": "maximum_runtime_constraint"
+      }
+    ],
+    "source_id": "webber_2022"
+  },
+  {
+    "assumption": "workload_variant",
+    "explicitly_unknown_count": 0,
+    "missing_count": 4,
+    "observation_count": 4,
+    "reported_count": 0,
+    "reported_values": [],
+    "source_id": "webber_2022"
+  }
+]

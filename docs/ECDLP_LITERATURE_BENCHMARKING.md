@@ -2549,3 +2549,204 @@ This snapshot completes the physical resource and hardware
 comparison phase and provides the verified methodological
 input for the consolidated scientific reporting and
 visualization phase.
+
+## 28. Consolidated scientific reporting and visualizations
+
+### 28.1 Purpose
+
+Milestone 8.7.4E integrates the logical and physical
+literature benchmarking datasets into a consolidated
+scientific reporting and visualization framework.
+
+The implementation verifies five parent research
+manifests and independently checks the consistency of
+source coverage, observation identities, resource
+profiles, pairwise assessments and controlled contrasts.
+
+### 28.2 Consolidated research coverage
+
+| Measurement | Count |
+|---|---:|
+| Registered literature sources | 9 |
+| Represented literature sources | 8 |
+| Total literature observations | 195 |
+| Logical observations | 132 |
+| Physical observations | 63 |
+| Logical resource profiles | 51 |
+| Physical resource profiles | 57 |
+| Logical pairwise assessments | 1795 |
+| Physical pairwise assessments | 1233 |
+| Logical architecture variant pairs | 18 |
+| Logical variant metric assessments | 63 |
+| Controlled numerical physical contrasts | 4 |
+
+The registered Chevignard source remains visible in the
+source coverage inventory without admitted quantitative
+observations.
+
+The consolidated reporting implementation preserves the
+distinction between absent quantitative evidence and
+established resource estimates.
+
+### 28.3 Consolidated QARW reference coverage
+
+| Measurement | Count |
+|---|---:|
+| QARW logical configurations | 4128 |
+| Finite conservative logical recovery bounds | 3568 |
+| Full-width reference configurations | 432 |
+| Finite physical recovery cost bounds | 432 |
+
+Logical and physical reference configuration counts are
+not summed as independent workload configurations.
+
+The physical reference results correspond to the
+selected full-width QARW cohort.
+
+### 28.4 Analytical reporting datasets
+
+Seven deterministic analytical datasets are generated.
+
+| Dataset | Records |
+|---|---:|
+| Scientific source coverage | 9 |
+| Scientific field domain coverage | 33 |
+| Logical reported resources | 132 |
+| Logical variant evidence | 63 |
+| Controlled hardware evidence | 4 |
+| Hardware assumption coverage | 100 |
+| QARW reference field resource ranges | 9 |
+
+All datasets are exported in CSV and JSON formats.
+
+The logical variant evidence preserves reported values,
+resource definitions, source editions, observation
+references and comparison restrictions.
+
+Controlled hardware evidence retains original
+approximate point-value semantics and source-specific
+reported numerical ratios.
+
+### 28.5 Scientific visualizations
+
+Nine scientific visualizations are generated:
+
+- literature_source_coverage.png
+- workload_field_domains.png
+- comparison_restrictions.png
+- logical_variant_evidence.png
+- logical_reported_profiles.png
+- controlled_hardware_contrasts.png
+- qarw_physical_resource_scaling.png
+- qarw_execution_recovery.png
+- hardware_assumption_coverage.png
+
+The visualizations are generated programmatically from
+verified analytical datasets, using Matplotlib.
+
+The field-domain visualization distinguishes the QARW
+toy prime-field reference workloads from published
+prime-field and binary-field workload domains.
+
+The logical architecture plots present descriptive
+reported source-specific resource profiles without
+claiming numerical improvement ratios or dominance.
+
+The physical hardware comparison visualization presents
+the four previously authorized within-source Webber
+contrasts under matched logical resource inputs.
+
+QARW physical scaling plots display medians and
+configuration resource ranges. These ranges are not
+statistical confidence intervals.
+
+The execution and recovery visualization separates
+median single-execution runtime from median conservative
+99 percent confidence recovery runtime cost bounds.
+
+Separate medians are not interpreted as matched
+configuration-level performance ratios.
+
+Hardware assumption coverage preserves the distinction
+between reported, missing and explicitly unknown values
+in the analytical datasets.
+
+### 28.6 Scientific conclusions
+
+The consolidated report establishes the methodological
+relevance of independently developed QARW logical
+and physical resource estimation models.
+
+It does not establish numerical equivalence between
+toy-field reference experiments and published
+cryptographic-scale ECDLP resource predictions.
+
+All QARW-to-literature comparisons remain contextual-only.
+
+No cross-source performance rankings, production-scale
+extrapolations or practical cryptographic attack costs
+are calculated.
+
+The recovery bounds remain conditional on the adopted
+probability and physical resource models.
+
+### 28.7 Reproducible scientific reporting artifacts
+
+The consolidated scientific report and related artifacts
+are generated under:
+
+    benchmark_outputs/ecc_ecdlp_literature/scientific_reports/
+
+The output includes:
+
+- Seven analytical datasets in CSV and JSON formats.
+- One consolidated scientific Markdown report.
+- One scientific report summary.
+- Nine scientific visualizations.
+- One scientific report provenance manifest.
+
+The manifest records parent manifest hashes,
+implementation source hashes, output artifact hashes,
+dataset counts, figure descriptions and rendering
+library versions.
+
+Generate the report using:
+
+    python report_ecc_ecdlp_literature.py
+
+Verify the report snapshot without rewriting artifacts:
+
+    python report_ecc_ecdlp_literature.py --verify-only
+
+### 28.8 Validation
+
+| Validation measurement | Result |
+|---|---:|
+| Dedicated scientific reporting tests passed | 25 |
+| Complete literature regression tests passed | 350 |
+| Additional subtests passed | 18 |
+| Verified parent research manifests | 5 |
+| Exported analytical datasets | 7 |
+| Scientific visualizations | 9 |
+| Permanent scientific report artifacts | 26 |
+| Artifacts rewritten during repeat generation | 0 |
+| Artifacts rewritten during read-only verification | 0 |
+
+The reproducibility checks include deterministic CSV
+and JSON exports, identical PNG visualization payloads,
+manifest integrity, artifact tampering detection,
+publication idempotence and read-only verification.
+
+PNG reproducibility is established for the recorded
+Matplotlib 3.10.9 and NumPy 2.2.6 rendering environment.
+Byte-identical rendering across different operating
+systems and rendering-library versions is not assumed.
+
+Verified scientific report snapshot SHA-256:
+
+884dd7aa27293977b9556a6cbc9231e8ce962aca259916ef0199018d320a69d7
+
+This snapshot completes the consolidated scientific
+reporting and visualization phase and provides the
+verified input checkpoint for the subsequent literature
+benchmarking MLflow integration milestone.

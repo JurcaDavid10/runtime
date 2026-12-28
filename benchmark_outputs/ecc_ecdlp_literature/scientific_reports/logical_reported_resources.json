@@ -1,0 +1,4226 @@
+[
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "secp256k1",
+    "definition_id": "babbush_2026_logical_circuit_width",
+    "edition_identifier": "2603.28846v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2603.28846v2",
+      "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2603.28846v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1450"
+      }
+    ],
+    "observation_id": "babbush_2026_low_gates_logical_qubits",
+    "profile_id": "3ff4fe1d20c243352b5cb44e79406e7a1cc4ef98aba5b3da08faa9c911238055",
+    "relation": "lt",
+    "reported_value": "<1450",
+    "scenario_id": "low_gates",
+    "scope": "single_execution",
+    "source_id": "babbush_2026",
+    "value_kind": "estimated_upper_bound"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "secp256k1",
+    "definition_id": "babbush_2026_reported_toffoli_count",
+    "edition_identifier": "2603.28846v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2603.28846v2",
+      "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2603.28846v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "70000000"
+      }
+    ],
+    "observation_id": "babbush_2026_low_gates_toffoli_count",
+    "profile_id": "3ff4fe1d20c243352b5cb44e79406e7a1cc4ef98aba5b3da08faa9c911238055",
+    "relation": "lt",
+    "reported_value": "<70 million",
+    "scenario_id": "low_gates",
+    "scope": "single_execution",
+    "source_id": "babbush_2026",
+    "value_kind": "estimated_upper_bound"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "secp256k1",
+    "definition_id": "babbush_2026_logical_circuit_width",
+    "edition_identifier": "2603.28846v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2603.28846v2",
+      "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2603.28846v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1200"
+      }
+    ],
+    "observation_id": "babbush_2026_low_qubits_logical_qubits",
+    "profile_id": "2608ff8c722eeacd4a7538acb2e6fc2b8ae0a0c584398fd45591bf856604919f",
+    "relation": "lt",
+    "reported_value": "<1200",
+    "scenario_id": "low_qubits",
+    "scope": "single_execution",
+    "source_id": "babbush_2026",
+    "value_kind": "estimated_upper_bound"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "secp256k1",
+    "definition_id": "babbush_2026_reported_toffoli_count",
+    "edition_identifier": "2603.28846v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2603.28846v2",
+      "locator": "Abstract, p. 1; Section III.B, p. 7; Figure 1, p. 8.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2603.28846v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "90000000"
+      }
+    ],
+    "observation_id": "babbush_2026_low_qubits_toffoli_count",
+    "profile_id": "2608ff8c722eeacd4a7538acb2e6fc2b8ae0a0c584398fd45591bf856604919f",
+    "relation": "lt",
+    "reported_value": "<90 million",
+    "scenario_id": "low_qubits",
+    "scope": "single_execution",
+    "source_id": "babbush_2026",
+    "value_kind": "estimated_upper_bound"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=163; complete_point_addition; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1963"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_complete_point_addition_logical_qubits",
+    "profile_id": "3f62fa649c4b883c36ccb7bee2cafece66c94caee047d91bf346a9722b75a037",
+    "relation": "eq",
+    "reported_value": "1963",
+    "scenario_id": "garn_kan_2025_n163_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=163; complete_point_addition; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "71300"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_complete_point_addition_toffoli_count",
+    "profile_id": "3f62fa649c4b883c36ccb7bee2cafece66c94caee047d91bf346a9722b75a037",
+    "relation": "approx",
+    "reported_value": "7.13 × 10^4",
+    "scenario_id": "garn_kan_2025_n163_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=163; modular_inversion; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1651326"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_modular_inversion_cnot_count",
+    "profile_id": "fa56143e14fa9e5a3be75910dbdc6a7cdc5213630d1f078a921f0b746deffc76",
+    "relation": "eq",
+    "reported_value": "1651326",
+    "scenario_id": "garn_kan_2025_n163_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=163; modular_inversion; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "13986"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_modular_inversion_toffoli_count",
+    "profile_id": "fa56143e14fa9e5a3be75910dbdc6a7cdc5213630d1f078a921f0b746deffc76",
+    "relation": "eq",
+    "reported_value": "13986",
+    "scenario_id": "garn_kan_2025_n163_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=163; modular_multiplication; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "110956"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_modular_multiplication_cnot_count",
+    "profile_id": "bed9267e05ddfc455b669551ba0cc132d03bc55ba60875f985e7b172c1717cd6",
+    "relation": "eq",
+    "reported_value": "110956",
+    "scenario_id": "garn_kan_2025_n163_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=163; modular_multiplication; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "999"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_modular_multiplication_toffoli_count",
+    "profile_id": "bed9267e05ddfc455b669551ba0cc132d03bc55ba60875f985e7b172c1717cd6",
+    "relation": "eq",
+    "reported_value": "999",
+    "scenario_id": "garn_kan_2025_n163_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=163; phase_estimation_full; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2126"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_phase_estimation_full_logical_qubits",
+    "profile_id": "7d850edbf7453c05e610b304240b4a41d00b340fc6bab67593a5607915d8d20f",
+    "relation": "eq",
+    "reported_value": "2126",
+    "scenario_id": "garn_kan_2025_n163_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=163; phase_estimation_full; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2050000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_phase_estimation_full_toffoli_count",
+    "profile_id": "7d850edbf7453c05e610b304240b4a41d00b340fc6bab67593a5607915d8d20f",
+    "relation": "approx",
+    "reported_value": "2.05 × 10^6",
+    "scenario_id": "garn_kan_2025_n163_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=163; phase_estimation_hybrid; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2126"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_phase_estimation_hybrid_logical_qubits",
+    "profile_id": "9d4d23ec02694e8b3f74392a314498afeb9cc1243135b3c6aa654166add350ef",
+    "relation": "eq",
+    "reported_value": "2126",
+    "scenario_id": "garn_kan_2025_n163_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=163; phase_estimation_hybrid; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 163,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1420000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n163_phase_estimation_hybrid_toffoli_count",
+    "profile_id": "9d4d23ec02694e8b3f74392a314498afeb9cc1243135b3c6aa654166add350ef",
+    "relation": "approx",
+    "reported_value": "1.42 × 10^6",
+    "scenario_id": "garn_kan_2025_n163_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=233; complete_point_addition; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2803"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_complete_point_addition_logical_qubits",
+    "profile_id": "e02c26c37c827e4a923664c7e23ae89b6217d36f96542710ea98d182f1f6d68c",
+    "relation": "eq",
+    "reported_value": "2803",
+    "scenario_id": "garn_kan_2025_n233_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=233; complete_point_addition; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "115000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_complete_point_addition_toffoli_count",
+    "profile_id": "e02c26c37c827e4a923664c7e23ae89b6217d36f96542710ea98d182f1f6d68c",
+    "relation": "approx",
+    "reported_value": "1.15 × 10^5",
+    "scenario_id": "garn_kan_2025_n233_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=233; modular_inversion; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3761228"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_modular_inversion_cnot_count",
+    "profile_id": "ea85d7a767e0a277d901a06218508830aa31f63daec6d663237dda5ad5445bbf",
+    "relation": "eq",
+    "reported_value": "3761228",
+    "scenario_id": "garn_kan_2025_n233_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=233; modular_inversion; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "23168"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_modular_inversion_toffoli_count",
+    "profile_id": "ea85d7a767e0a277d901a06218508830aa31f63daec6d663237dda5ad5445bbf",
+    "relation": "eq",
+    "reported_value": "23168",
+    "scenario_id": "garn_kan_2025_n233_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=233; modular_multiplication; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "225402"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_modular_multiplication_cnot_count",
+    "profile_id": "6a3661e2871cd3cfa8c2775054ab3d25ad4b988c200641d5b3cf95bb3a06e120",
+    "relation": "eq",
+    "reported_value": "225402",
+    "scenario_id": "garn_kan_2025_n233_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=233; modular_multiplication; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1448"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_modular_multiplication_toffoli_count",
+    "profile_id": "6a3661e2871cd3cfa8c2775054ab3d25ad4b988c200641d5b3cf95bb3a06e120",
+    "relation": "eq",
+    "reported_value": "1448",
+    "scenario_id": "garn_kan_2025_n233_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=233; phase_estimation_full; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3036"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_phase_estimation_full_logical_qubits",
+    "profile_id": "a5f1f330a7c8569780576e6b16fba1af9d133e3281246c7c2ff75ba186b793e3",
+    "relation": "eq",
+    "reported_value": "3036",
+    "scenario_id": "garn_kan_2025_n233_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=233; phase_estimation_full; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "4420000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_phase_estimation_full_toffoli_count",
+    "profile_id": "a5f1f330a7c8569780576e6b16fba1af9d133e3281246c7c2ff75ba186b793e3",
+    "relation": "approx",
+    "reported_value": "4.42 × 10^6",
+    "scenario_id": "garn_kan_2025_n233_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=233; phase_estimation_hybrid; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3036"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_phase_estimation_hybrid_logical_qubits",
+    "profile_id": "90b4b0fd4bde022ecb49088d5844f35e660c15df9a6cb4c17d61b8d7e05003cc",
+    "relation": "eq",
+    "reported_value": "3036",
+    "scenario_id": "garn_kan_2025_n233_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=233; phase_estimation_hybrid; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 233,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3650000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n233_phase_estimation_hybrid_toffoli_count",
+    "profile_id": "90b4b0fd4bde022ecb49088d5844f35e660c15df9a6cb4c17d61b8d7e05003cc",
+    "relation": "approx",
+    "reported_value": "3.65 × 10^6",
+    "scenario_id": "garn_kan_2025_n233_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=283; complete_point_addition; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3403"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_complete_point_addition_logical_qubits",
+    "profile_id": "46bd5507e361314dd20fae7d1f503664b55cc6ab5c210f5fff7d28e3e55579e5",
+    "relation": "eq",
+    "reported_value": "3403",
+    "scenario_id": "garn_kan_2025_n283_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=283; complete_point_addition; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "155000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_complete_point_addition_toffoli_count",
+    "profile_id": "46bd5507e361314dd20fae7d1f503664b55cc6ab5c210f5fff7d28e3e55579e5",
+    "relation": "approx",
+    "reported_value": "1.55 × 10^5",
+    "scenario_id": "garn_kan_2025_n283_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=283; modular_inversion; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "6254129"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_modular_inversion_cnot_count",
+    "profile_id": "1104483d132a82e3cd030f1aaa60dd0d13766f51e1594101e6475237336bec9c",
+    "relation": "eq",
+    "reported_value": "6254129",
+    "scenario_id": "garn_kan_2025_n283_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=283; modular_inversion; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "31968"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_modular_inversion_toffoli_count",
+    "profile_id": "1104483d132a82e3cd030f1aaa60dd0d13766f51e1594101e6475237336bec9c",
+    "relation": "eq",
+    "reported_value": "31968",
+    "scenario_id": "garn_kan_2025_n283_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=283; modular_multiplication; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "325206"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_modular_multiplication_cnot_count",
+    "profile_id": "0c3adf727a711503198bb840d5c94fa00fda92f10f219c3868a0e6709b0aff17",
+    "relation": "eq",
+    "reported_value": "325206",
+    "scenario_id": "garn_kan_2025_n283_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=283; modular_multiplication; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1776"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_modular_multiplication_toffoli_count",
+    "profile_id": "0c3adf727a711503198bb840d5c94fa00fda92f10f219c3868a0e6709b0aff17",
+    "relation": "eq",
+    "reported_value": "1776",
+    "scenario_id": "garn_kan_2025_n283_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=283; phase_estimation_full; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3686"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_phase_estimation_full_logical_qubits",
+    "profile_id": "40eefb45a100a86556daee6b4e83301f650f3485f8d958d2e2496f6bf85ed11f",
+    "relation": "eq",
+    "reported_value": "3686",
+    "scenario_id": "garn_kan_2025_n283_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=283; phase_estimation_full; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "7090000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_phase_estimation_full_toffoli_count",
+    "profile_id": "40eefb45a100a86556daee6b4e83301f650f3485f8d958d2e2496f6bf85ed11f",
+    "relation": "approx",
+    "reported_value": "7.09 × 10^6",
+    "scenario_id": "garn_kan_2025_n283_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=283; phase_estimation_hybrid; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3686"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_phase_estimation_hybrid_logical_qubits",
+    "profile_id": "6138b6949e305ef108a3da9d4882e6fcde2f64da73ab696bc9b9c3be9c3f6a05",
+    "relation": "eq",
+    "reported_value": "3686",
+    "scenario_id": "garn_kan_2025_n283_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=283; phase_estimation_hybrid; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 283,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "5800000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n283_phase_estimation_hybrid_toffoli_count",
+    "profile_id": "6138b6949e305ef108a3da9d4882e6fcde2f64da73ab696bc9b9c3be9c3f6a05",
+    "relation": "approx",
+    "reported_value": "5.80 × 10^6",
+    "scenario_id": "garn_kan_2025_n283_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=571; complete_point_addition; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "6859"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_complete_point_addition_logical_qubits",
+    "profile_id": "7fd88aac1adcfbc268f60de91c9f54e76fe451141ddd16efd9b95d951eff515f",
+    "relation": "eq",
+    "reported_value": "6859",
+    "scenario_id": "garn_kan_2025_n571_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_complete_point_addition_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table IV, page 9; n=571; complete_point_addition; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "365000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_complete_point_addition_toffoli_count",
+    "profile_id": "7fd88aac1adcfbc268f60de91c9f54e76fe451141ddd16efd9b95d951eff515f",
+    "relation": "approx",
+    "reported_value": "3.65 × 10^5",
+    "scenario_id": "garn_kan_2025_n571_complete_point_addition",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=571; modular_inversion; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "27646645"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_modular_inversion_cnot_count",
+    "profile_id": "20748bf26e710cd75141c7252d877326a73bcf9147930ef2c20735a39c8be116",
+    "relation": "eq",
+    "reported_value": "27646645",
+    "scenario_id": "garn_kan_2025_n571_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_inversion_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table III, page 8; n=571; modular_inversion; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "77200"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_modular_inversion_toffoli_count",
+    "profile_id": "20748bf26e710cd75141c7252d877326a73bcf9147930ef2c20735a39c8be116",
+    "relation": "eq",
+    "reported_value": "77200",
+    "scenario_id": "garn_kan_2025_n571_modular_inversion",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_cnot_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=571; modular_multiplication; cnot_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "cnot_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1287610"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_modular_multiplication_cnot_count",
+    "profile_id": "13e901a64200c81c5b7987ffc1975a653d0bae263a397dfcc61099a7c46c46d4",
+    "relation": "eq",
+    "reported_value": "1287610",
+    "scenario_id": "garn_kan_2025_n571_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_modular_multiplication_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table II, page 8; n=571; modular_multiplication; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3860"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_modular_multiplication_toffoli_count",
+    "profile_id": "13e901a64200c81c5b7987ffc1975a653d0bae263a397dfcc61099a7c46c46d4",
+    "relation": "eq",
+    "reported_value": "3860",
+    "scenario_id": "garn_kan_2025_n571_modular_multiplication",
+    "scope": "component",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=571; phase_estimation_full; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "7430"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_phase_estimation_full_logical_qubits",
+    "profile_id": "540c9f4e91a06b26d6ca431d825ef52f39f752684f7468fa62c4c3247773ceea",
+    "relation": "eq",
+    "reported_value": "7430",
+    "scenario_id": "garn_kan_2025_n571_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_full_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table V, page 9; n=571; phase_estimation_full; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "30900000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_phase_estimation_full_toffoli_count",
+    "profile_id": "540c9f4e91a06b26d6ca431d825ef52f39f752684f7468fa62c4c3247773ceea",
+    "relation": "approx",
+    "reported_value": "3.09 × 10^7",
+    "scenario_id": "garn_kan_2025_n571_phase_estimation_full",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_logical_qubits",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=571; phase_estimation_hybrid; logical_qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "7430"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_phase_estimation_hybrid_logical_qubits",
+    "profile_id": "4f5b818e9e7fd5b22a51d73fb91fc69b75ac0b434edaae03af695c519607e06e",
+    "relation": "eq",
+    "reported_value": "7430",
+    "scenario_id": "garn_kan_2025_n571_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "garn_kan_2025_phase_estimation_hybrid_toffoli_count",
+    "edition_identifier": "2503.02984v2",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2503.02984",
+      "locator": "Section IV, Table VI, page 9; n=571; phase_estimation_hybrid; toffoli_count",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2503.02984v2"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 571,
+    "field_type": "binary",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "27800000"
+      }
+    ],
+    "observation_id": "garn_kan_2025_n571_phase_estimation_hybrid_toffoli_count",
+    "profile_id": "4f5b818e9e7fd5b22a51d73fb91fc69b75ac0b434edaae03af695c519607e06e",
+    "relation": "approx",
+    "reported_value": "2.78 × 10^7",
+    "scenario_id": "garn_kan_2025_n571_phase_estimation_hybrid",
+    "scope": "single_execution",
+    "source_id": "garn_kan_2025",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "5",
+        "numerator": "939524096"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_d_circuit_depth",
+    "profile_id": "2414070c545e552217067cf82d2ee7300353c530cc20496098b7b7008a345a57",
+    "relation": "approx",
+    "reported_value": "1.40 · 2^27",
+    "scenario_id": "haner_2020_p256_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "446676598784"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_d_clifford_count",
+    "profile_id": "2414070c545e552217067cf82d2ee7300353c530cc20496098b7b7008a345a57",
+    "relation": "approx",
+    "reported_value": "1.04 · 2^34",
+    "scenario_id": "haner_2020_p256_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2871"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_d_logical_qubits",
+    "profile_id": "2414070c545e552217067cf82d2ee7300353c530cc20496098b7b7008a345a57",
+    "relation": "eq",
+    "reported_value": "2871",
+    "scenario_id": "haner_2020_p256_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "143881404416"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_d_t_count",
+    "profile_id": "2414070c545e552217067cf82d2ee7300353c530cc20496098b7b7008a345a57",
+    "relation": "approx",
+    "reported_value": "1.34 · 2^32",
+    "scenario_id": "haner_2020_p256_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low D; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "469762048"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_d_t_depth",
+    "profile_id": "2414070c545e552217067cf82d2ee7300353c530cc20496098b7b7008a345a57",
+    "relation": "approx",
+    "reported_value": "1.12 · 2^24",
+    "scenario_id": "haner_2020_p256_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "5",
+        "numerator": "19864223744"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_t_circuit_depth",
+    "profile_id": "8258e477d232f57cac48eb205bde6ae43c1e10618fe211158987dcf863354d7c",
+    "relation": "approx",
+    "reported_value": "1.85 · 2^31",
+    "scenario_id": "haner_2020_p256_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "15032385536"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_t_clifford_count",
+    "profile_id": "8258e477d232f57cac48eb205bde6ae43c1e10618fe211158987dcf863354d7c",
+    "relation": "approx",
+    "reported_value": "1.75 · 2^33",
+    "scenario_id": "haner_2020_p256_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2619"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_t_logical_qubits",
+    "profile_id": "8258e477d232f57cac48eb205bde6ae43c1e10618fe211158987dcf863354d7c",
+    "relation": "eq",
+    "reported_value": "2619",
+    "scenario_id": "haner_2020_p256_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "57982058496"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_t_t_count",
+    "profile_id": "8258e477d232f57cac48eb205bde6ae43c1e10618fe211158987dcf863354d7c",
+    "relation": "approx",
+    "reported_value": "1.08 · 2^31",
+    "scenario_id": "haner_2020_p256_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low T; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "19327352832"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_t_t_depth",
+    "profile_id": "8258e477d232f57cac48eb205bde6ae43c1e10618fe211158987dcf863354d7c",
+    "relation": "approx",
+    "reported_value": "1.44 · 2^29",
+    "scenario_id": "haner_2020_p256_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "202937204736"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_w_circuit_depth",
+    "profile_id": "e4d05df93e225c8e1651ee55bc2094dc6544b483df6f97fb9e1ac4fa8a112eec",
+    "relation": "approx",
+    "reported_value": "1.89 · 2^32",
+    "scenario_id": "haner_2020_p256_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "566935683072"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_w_clifford_count",
+    "profile_id": "e4d05df93e225c8e1651ee55bc2094dc6544b483df6f97fb9e1ac4fa8a112eec",
+    "relation": "approx",
+    "reported_value": "1.32 · 2^34",
+    "scenario_id": "haner_2020_p256_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2124"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_w_logical_qubits",
+    "profile_id": "e4d05df93e225c8e1651ee55bc2094dc6544b483df6f97fb9e1ac4fa8a112eec",
+    "relation": "eq",
+    "reported_value": "2124",
+    "scenario_id": "haner_2020_p256_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "184683593728"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_w_t_count",
+    "profile_id": "e4d05df93e225c8e1651ee55bc2094dc6544b483df6f97fb9e1ac4fa8a112eec",
+    "relation": "approx",
+    "reported_value": "1.72 · 2^32",
+    "scenario_id": "haner_2020_p256_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p256",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 256-bit modulus; Low W; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "53150220288"
+      }
+    ],
+    "observation_id": "haner_2020_p256_low_w_t_depth",
+    "profile_id": "e4d05df93e225c8e1651ee55bc2094dc6544b483df6f97fb9e1ac4fa8a112eec",
+    "relation": "approx",
+    "reported_value": "1.98 · 2^30",
+    "scenario_id": "haner_2020_p256_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "9932111872"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_d_circuit_depth",
+    "profile_id": "dab2459a47884f2ed8a6c3201faa18fe3af05bc9c67941e3f5e29335e03d193a",
+    "relation": "approx",
+    "reported_value": "1.48 · 2^28",
+    "scenario_id": "haner_2020_p384_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "1486058684416"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_d_clifford_count",
+    "profile_id": "dab2459a47884f2ed8a6c3201faa18fe3af05bc9c67941e3f5e29335e03d193a",
+    "relation": "approx",
+    "reported_value": "1.73 · 2^35",
+    "scenario_id": "haner_2020_p384_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "4278"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_d_logical_qubits",
+    "profile_id": "dab2459a47884f2ed8a6c3201faa18fe3af05bc9c67941e3f5e29335e03d193a",
+    "relation": "eq",
+    "reported_value": "4278",
+    "scenario_id": "haner_2020_p384_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "485331304448"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_d_t_count",
+    "profile_id": "dab2459a47884f2ed8a6c3201faa18fe3af05bc9c67941e3f5e29335e03d193a",
+    "relation": "approx",
+    "reported_value": "1.13 · 2^34",
+    "scenario_id": "haner_2020_p384_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low D; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "1031798784"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_d_t_depth",
+    "profile_id": "dab2459a47884f2ed8a6c3201faa18fe3af05bc9c67941e3f5e29335e03d193a",
+    "relation": "approx",
+    "reported_value": "1.23 · 2^25",
+    "scenario_id": "haner_2020_p384_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "281320357888"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_t_circuit_depth",
+    "profile_id": "b6fccc487008f2fc209acc66d28bb97194460cb728cd56cc47b10aa7cc3e291a",
+    "relation": "approx",
+    "reported_value": "1.31 · 2^33",
+    "scenario_id": "haner_2020_p384_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "5",
+        "numerator": "180388626432"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_t_clifford_count",
+    "profile_id": "b6fccc487008f2fc209acc66d28bb97194460cb728cd56cc47b10aa7cc3e291a",
+    "relation": "approx",
+    "reported_value": "1.05 · 2^35",
+    "scenario_id": "haner_2020_p384_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3901"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_t_logical_qubits",
+    "profile_id": "b6fccc487008f2fc209acc66d28bb97194460cb728cd56cc47b10aa7cc3e291a",
+    "relation": "eq",
+    "reported_value": "3901",
+    "scenario_id": "haner_2020_p384_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "186831077376"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_t_t_count",
+    "profile_id": "b6fccc487008f2fc209acc66d28bb97194460cb728cd56cc47b10aa7cc3e291a",
+    "relation": "approx",
+    "reported_value": "1.74 · 2^32",
+    "scenario_id": "haner_2020_p384_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low T; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "64961380352"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_t_t_depth",
+    "profile_id": "b6fccc487008f2fc209acc66d28bb97194460cb728cd56cc47b10aa7cc3e291a",
+    "relation": "approx",
+    "reported_value": "1.21 · 2^31",
+    "scenario_id": "haner_2020_p384_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "760209211392"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_w_circuit_depth",
+    "profile_id": "ffb4b22a99289c677497da98c9e1422f8ce331d97c5a6c2b289c80bf386fb293",
+    "relation": "approx",
+    "reported_value": "1.77 · 2^34",
+    "scenario_id": "haner_2020_p384_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "2508260900864"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_w_clifford_count",
+    "profile_id": "ffb4b22a99289c677497da98c9e1422f8ce331d97c5a6c2b289c80bf386fb293",
+    "relation": "approx",
+    "reported_value": "1.46 · 2^36",
+    "scenario_id": "haner_2020_p384_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3151"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_w_logical_qubits",
+    "profile_id": "ffb4b22a99289c677497da98c9e1422f8ce331d97c5a6c2b289c80bf386fb293",
+    "relation": "eq",
+    "reported_value": "3151",
+    "scenario_id": "haner_2020_p384_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "648540061696"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_w_t_count",
+    "profile_id": "ffb4b22a99289c677497da98c9e1422f8ce331d97c5a6c2b289c80bf386fb293",
+    "relation": "approx",
+    "reported_value": "1.51 · 2^34",
+    "scenario_id": "haner_2020_p384_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p384",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 384-bit modulus; Low W; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "180388626432"
+      }
+    ],
+    "observation_id": "haner_2020_p384_low_w_t_depth",
+    "profile_id": "ffb4b22a99289c677497da98c9e1422f8ce331d97c5a6c2b289c80bf386fb293",
+    "relation": "approx",
+    "reported_value": "1.68 · 2^32",
+    "scenario_id": "haner_2020_p384_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "17045651456"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_d_circuit_depth",
+    "profile_id": "2ffe1675be24081665ba3dae953dac84a7f302e62cdb986255b630c6fdfb4780",
+    "relation": "approx",
+    "reported_value": "1.27 · 2^29",
+    "scenario_id": "haner_2020_p521_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "5",
+        "numerator": "755914244096"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_d_clifford_count",
+    "profile_id": "2ffe1675be24081665ba3dae953dac84a7f302e62cdb986255b630c6fdfb4780",
+    "relation": "approx",
+    "reported_value": "1.10 · 2^37",
+    "scenario_id": "haner_2020_p521_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "5789"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_d_logical_qubits",
+    "profile_id": "2ffe1675be24081665ba3dae953dac84a7f302e62cdb986255b630c6fdfb4780",
+    "relation": "eq",
+    "reported_value": "5789",
+    "scenario_id": "haner_2020_p521_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "1228360646656"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_d_t_count",
+    "profile_id": "2ffe1675be24081665ba3dae953dac84a7f302e62cdb986255b630c6fdfb4780",
+    "relation": "approx",
+    "reported_value": "1.43 · 2^35",
+    "scenario_id": "haner_2020_p521_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low D; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "1895825408"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_d_t_depth",
+    "profile_id": "2ffe1675be24081665ba3dae953dac84a7f302e62cdb986255b630c6fdfb4780",
+    "relation": "approx",
+    "reported_value": "1.13 · 2^26",
+    "scenario_id": "haner_2020_p521_low_d",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "661424963584"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_t_circuit_depth",
+    "profile_id": "744434c8fd443dffce1304218fb7cea5aa0774bd2478f7288cec885b05d9afc7",
+    "relation": "approx",
+    "reported_value": "1.54 · 2^34",
+    "scenario_id": "haner_2020_p521_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "5",
+        "numerator": "249108103168"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_t_clifford_count",
+    "profile_id": "744434c8fd443dffce1304218fb7cea5aa0774bd2478f7288cec885b05d9afc7",
+    "relation": "approx",
+    "reported_value": "1.45 · 2^35",
+    "scenario_id": "haner_2020_p521_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "5273"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_t_logical_qubits",
+    "profile_id": "744434c8fd443dffce1304218fb7cea5aa0774bd2478f7288cec885b05d9afc7",
+    "relation": "eq",
+    "reported_value": "5273",
+    "scenario_id": "haner_2020_p521_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "17179869184"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_t_t_count",
+    "profile_id": "744434c8fd443dffce1304218fb7cea5aa0774bd2478f7288cec885b05d9afc7",
+    "relation": "approx",
+    "reported_value": "1.00 · 2^34",
+    "scenario_id": "haner_2020_p521_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low T; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "5",
+        "numerator": "30064771072"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_t_t_depth",
+    "profile_id": "744434c8fd443dffce1304218fb7cea5aa0774bd2478f7288cec885b05d9afc7",
+    "relation": "approx",
+    "reported_value": "1.40 · 2^32",
+    "scenario_id": "haner_2020_p521_low_t",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_circuit_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Depth / All gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "circuit_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "1872605741056"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_w_circuit_depth",
+    "profile_id": "e7836f51e4066bd1342400b38bf45caf90971ce8629e2a3e975ebfe43111fb42",
+    "relation": "approx",
+    "reported_value": "1.09 · 2^36",
+    "scenario_id": "haner_2020_p521_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_clifford_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Gates / Cliffords",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "clifford_count",
+    "normalized_values": [
+      {
+        "denominator": "5",
+        "numerator": "1271310319616"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_w_clifford_count",
+    "profile_id": "e7836f51e4066bd1342400b38bf45caf90971ce8629e2a3e975ebfe43111fb42",
+    "relation": "approx",
+    "reported_value": "1.85 · 2^37",
+    "scenario_id": "haner_2020_p521_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_logical_qubits",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Width / Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "4258"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_w_logical_qubits",
+    "profile_id": "e7836f51e4066bd1342400b38bf45caf90971ce8629e2a3e975ebfe43111fb42",
+    "relation": "eq",
+    "reported_value": "4258",
+    "scenario_id": "haner_2020_p521_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_t_count",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Gates / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "t_count",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "1563368095744"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_w_t_count",
+    "profile_id": "e7836f51e4066bd1342400b38bf45caf90971ce8629e2a3e975ebfe43111fb42",
+    "relation": "approx",
+    "reported_value": "1.82 · 2^35",
+    "scenario_id": "haner_2020_p521_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": "nist_p521",
+    "definition_id": "haner_2020_t_depth",
+    "edition_identifier": "2001.09580v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2001.09580",
+      "locator": "Section 6, Table 1, page 12; 521-bit modulus; Low W; Depth / T",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2001.09580v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "t_depth",
+    "normalized_values": [
+      {
+        "denominator": "25",
+        "numerator": "427349245952"
+      }
+    ],
+    "observation_id": "haner_2020_p521_low_w_t_depth",
+    "profile_id": "e7836f51e4066bd1342400b38bf45caf90971ce8629e2a3e975ebfe43111fb42",
+    "relation": "approx",
+    "reported_value": "1.99 · 2^33",
+    "scenario_id": "haner_2020_p521_low_w",
+    "scope": "single_execution",
+    "source_id": "haner_2020",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "litinski_2023_total_logical_device_capacity",
+    "edition_identifier": "2306.08585v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2306.08585",
+      "locator": "Figure 1, page 2; Figure 2, page 3; active_parallel4 architecture",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2306.08585v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "24000"
+      }
+    ],
+    "observation_id": "litinski_2023_active_parallel4_logical_logical_qubits",
+    "profile_id": "1157b79206c47af8984807dc186f0493fec2d00d9217d1371cbbac65a835716d",
+    "relation": "eq",
+    "reported_value": "24000",
+    "scenario_id": "litinski_2023_active_parallel4_logical",
+    "scope": "batch_execution",
+    "source_id": "litinski_2023",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "litinski_2023_total_logical_device_capacity",
+    "edition_identifier": "2306.08585v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2306.08585",
+      "locator": "Figure 1, page 2; Figure 2, page 3; active_single architecture",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2306.08585v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "6000"
+      }
+    ],
+    "observation_id": "litinski_2023_active_single_logical_logical_qubits",
+    "profile_id": "dc872a878426223a3b2b3e7712c27eb20e947f96809fe705470cf51a19bcd6e4",
+    "relation": "eq",
+    "reported_value": "6000",
+    "scenario_id": "litinski_2023_active_single_logical",
+    "scope": "batch_execution",
+    "source_id": "litinski_2023",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "litinski_2023_total_logical_device_capacity",
+    "edition_identifier": "2306.08585v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2306.08585",
+      "locator": "Figure 1, page 2; Figure 2, page 3; baseline architecture",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2306.08585v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "6000"
+      }
+    ],
+    "observation_id": "litinski_2023_baseline_logical_logical_qubits",
+    "profile_id": "58c653a2751556700059e5143ba2fe5c99ef2e8db07e13257ed138b32869d638",
+    "relation": "eq",
+    "reported_value": "6000",
+    "scenario_id": "litinski_2023_baseline_logical",
+    "scope": "batch_execution",
+    "source_id": "litinski_2023",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "litinski_2023_unadjusted_toffoli_count_per_key",
+    "edition_identifier": "2306.08585v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2306.08585",
+      "locator": "Section 2.1, page 10",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2306.08585v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "109000000"
+      }
+    ],
+    "observation_id": "litinski_2023_baseline_logical_toffoli_count",
+    "profile_id": "4e3361c70161f6f8c30c6a4c8877180324bb8aff7d14b872e329edb5d4c17dc1",
+    "relation": "approx",
+    "reported_value": "109 million",
+    "scenario_id": "litinski_2023_baseline_logical",
+    "scope": "amortized_per_result",
+    "source_id": "litinski_2023",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "secp256k1",
+    "definition_id": "luo_2026_reported_logical_width",
+    "edition_identifier": "2607.13816v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2607.13816",
+      "locator": "Table 2, p. 5, This work row; Sections 6.1, 6.3 and 6.4.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2607.13816v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "835"
+      }
+    ],
+    "observation_id": "luo_2026_secp256k1_space_optimized_logical_qubits",
+    "profile_id": "8e0357f0516fed4b9a3be41705229cc9a1722ef4fd0d79537937c948c26a44bc",
+    "relation": "eq",
+    "reported_value": "835",
+    "scenario_id": "secp256k1_space_optimized",
+    "scope": "single_execution",
+    "source_id": "luo_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "secp256k1",
+    "definition_id": "luo_2026_reported_full_ecdlp_toffoli_count",
+    "edition_identifier": "2607.13816v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2607.13816",
+      "locator": "Table 2, p. 5, This work row; Sections 6.1, 6.3 and 6.4.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2607.13816v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1980000000"
+      }
+    ],
+    "observation_id": "luo_2026_secp256k1_space_optimized_toffoli_count",
+    "profile_id": "8e0357f0516fed4b9a3be41705229cc9a1722ef4fd0d79537937c948c26a44bc",
+    "relation": "approx",
+    "reported_value": "2^30.88",
+    "scenario_id": "secp256k1_space_optimized",
+    "scope": "single_execution",
+    "source_id": "luo_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_logical_circuit_width",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 110 bits; column #Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 110,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1014"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n110_logical_qubits",
+    "profile_id": "a70be34160c817f41069f180d69c224d68bf1107840ca2c33461547f469de33c",
+    "relation": "eq",
+    "reported_value": "1014",
+    "scenario_id": "roetteler_2017_table2_n110",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_count",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 110 bits; column #Toffoli gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 110,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "9440000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n110_toffoli_count",
+    "profile_id": "a70be34160c817f41069f180d69c224d68bf1107840ca2c33461547f469de33c",
+    "relation": "approx",
+    "reported_value": "9.44 · 10^9",
+    "scenario_id": "roetteler_2017_table2_n110",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_only_depth",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 110 bits; column Toffoli depth",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 110,
+    "field_type": "prime",
+    "metric_id": "toffoli_depth",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "8660000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n110_toffoli_depth",
+    "profile_id": "a70be34160c817f41069f180d69c224d68bf1107840ca2c33461547f469de33c",
+    "relation": "approx",
+    "reported_value": "8.66 · 10^9",
+    "scenario_id": "roetteler_2017_table2_n110",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_logical_circuit_width",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 160 bits; column #Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 160,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1466"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n160_logical_qubits",
+    "profile_id": "afb8577a38b16a058d8b8b2747328727437201b7021dfdb4500d720171d1a850",
+    "relation": "eq",
+    "reported_value": "1466",
+    "scenario_id": "roetteler_2017_table2_n160",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_count",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 160 bits; column #Toffoli gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 160,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "29700000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n160_toffoli_count",
+    "profile_id": "afb8577a38b16a058d8b8b2747328727437201b7021dfdb4500d720171d1a850",
+    "relation": "approx",
+    "reported_value": "2.97 · 10^10",
+    "scenario_id": "roetteler_2017_table2_n160",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_only_depth",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 160 bits; column Toffoli depth",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 160,
+    "field_type": "prime",
+    "metric_id": "toffoli_depth",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "27300000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n160_toffoli_depth",
+    "profile_id": "afb8577a38b16a058d8b8b2747328727437201b7021dfdb4500d720171d1a850",
+    "relation": "approx",
+    "reported_value": "2.73 · 10^10",
+    "scenario_id": "roetteler_2017_table2_n160",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_logical_circuit_width",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 192 bits; column #Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 192,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1754"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n192_logical_qubits",
+    "profile_id": "ba4f06e041a2b088699259209d3b8a15104c8f3bd964db9e5560fb7bf437ab36",
+    "relation": "eq",
+    "reported_value": "1754",
+    "scenario_id": "roetteler_2017_table2_n192",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_count",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 192 bits; column #Toffoli gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 192,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "53000000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n192_toffoli_count",
+    "profile_id": "ba4f06e041a2b088699259209d3b8a15104c8f3bd964db9e5560fb7bf437ab36",
+    "relation": "approx",
+    "reported_value": "5.30 · 10^10",
+    "scenario_id": "roetteler_2017_table2_n192",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_only_depth",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 192 bits; column Toffoli depth",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 192,
+    "field_type": "prime",
+    "metric_id": "toffoli_depth",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "48600000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n192_toffoli_depth",
+    "profile_id": "ba4f06e041a2b088699259209d3b8a15104c8f3bd964db9e5560fb7bf437ab36",
+    "relation": "approx",
+    "reported_value": "4.86 · 10^10",
+    "scenario_id": "roetteler_2017_table2_n192",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_logical_circuit_width",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 224 bits; column #Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 224,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2042"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n224_logical_qubits",
+    "profile_id": "414d41cc9092c2d0177a3524c53a2b50c3f325e1f8b0639f616c10dc4551d99e",
+    "relation": "eq",
+    "reported_value": "2042",
+    "scenario_id": "roetteler_2017_table2_n224",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_count",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 224 bits; column #Toffoli gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 224,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "84300000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n224_toffoli_count",
+    "profile_id": "414d41cc9092c2d0177a3524c53a2b50c3f325e1f8b0639f616c10dc4551d99e",
+    "relation": "approx",
+    "reported_value": "8.43 · 10^10",
+    "scenario_id": "roetteler_2017_table2_n224",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_only_depth",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 224 bits; column Toffoli depth",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 224,
+    "field_type": "prime",
+    "metric_id": "toffoli_depth",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "77300000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n224_toffoli_depth",
+    "profile_id": "414d41cc9092c2d0177a3524c53a2b50c3f325e1f8b0639f616c10dc4551d99e",
+    "relation": "approx",
+    "reported_value": "7.73 · 10^10",
+    "scenario_id": "roetteler_2017_table2_n224",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_logical_circuit_width",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 256 bits; column #Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2330"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n256_logical_qubits",
+    "profile_id": "403761e1b57d9854d680801497add7ee4d27275edaab84cb654584d300468f8c",
+    "relation": "eq",
+    "reported_value": "2330",
+    "scenario_id": "roetteler_2017_table2_n256",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_count",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 256 bits; column #Toffoli gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "126000000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n256_toffoli_count",
+    "profile_id": "403761e1b57d9854d680801497add7ee4d27275edaab84cb654584d300468f8c",
+    "relation": "approx",
+    "reported_value": "1.26 · 10^11",
+    "scenario_id": "roetteler_2017_table2_n256",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_only_depth",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 256 bits; column Toffoli depth",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_depth",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "116000000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n256_toffoli_depth",
+    "profile_id": "403761e1b57d9854d680801497add7ee4d27275edaab84cb654584d300468f8c",
+    "relation": "approx",
+    "reported_value": "1.16 · 10^11",
+    "scenario_id": "roetteler_2017_table2_n256",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_logical_circuit_width",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 384 bits; column #Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3484"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n384_logical_qubits",
+    "profile_id": "4117985cb43fce98579a072a654990335dee554d6d4c6d83db6f76b1874c9cde",
+    "relation": "eq",
+    "reported_value": "3484",
+    "scenario_id": "roetteler_2017_table2_n384",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_count",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 384 bits; column #Toffoli gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "452000000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n384_toffoli_count",
+    "profile_id": "4117985cb43fce98579a072a654990335dee554d6d4c6d83db6f76b1874c9cde",
+    "relation": "approx",
+    "reported_value": "4.52 · 10^11",
+    "scenario_id": "roetteler_2017_table2_n384",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_only_depth",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 384 bits; column Toffoli depth",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 384,
+    "field_type": "prime",
+    "metric_id": "toffoli_depth",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "415000000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n384_toffoli_depth",
+    "profile_id": "4117985cb43fce98579a072a654990335dee554d6d4c6d83db6f76b1874c9cde",
+    "relation": "approx",
+    "reported_value": "4.15 · 10^11",
+    "scenario_id": "roetteler_2017_table2_n384",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_logical_circuit_width",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 521 bits; column #Qubits",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "4719"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n521_logical_qubits",
+    "profile_id": "aba4461f218c0f4807f1bdf5bcd636a39d6ef3ed1fd5c779383dd311cd0c2e68",
+    "relation": "eq",
+    "reported_value": "4719",
+    "scenario_id": "roetteler_2017_table2_n521",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "exact"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_count",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 521 bits; column #Toffoli gates",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1140000000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n521_toffoli_count",
+    "profile_id": "aba4461f218c0f4807f1bdf5bcd636a39d6ef3ed1fd5c779383dd311cd0c2e68",
+    "relation": "approx",
+    "reported_value": "1.14 · 10^12",
+    "scenario_id": "roetteler_2017_table2_n521",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "layers",
+    "curve_id": null,
+    "definition_id": "roetteler_2017_toffoli_only_depth",
+    "edition_identifier": "1706.06752v3",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/1706.06752",
+      "locator": "Section 5, Table 2, printed page 21; ECDLP row 521 bits; column Toffoli depth",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1706.06752v3"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 521,
+    "field_type": "prime",
+    "metric_id": "toffoli_depth",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1050000000000"
+      }
+    ],
+    "observation_id": "roetteler_2017_table2_n521_toffoli_depth",
+    "profile_id": "aba4461f218c0f4807f1bdf5bcd636a39d6ef3ed1fd5c779383dd311cd0c2e68",
+    "relation": "approx",
+    "reported_value": "1.05 · 10^12",
+    "scenario_id": "roetteler_2017_table2_n521",
+    "scope": "single_execution",
+    "source_id": "roetteler_2017",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1462"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_gates_full_ecdlp_logical_qubits",
+    "profile_id": "35e9b913cc255ee391518bb7ebc5dfa067ca0395bb4a12f6746af2bdb348ba8e",
+    "relation": "eq",
+    "reported_value": "1462",
+    "scenario_id": "generic_prime_low_gates_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "84400000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_gates_full_ecdlp_toffoli_count",
+    "profile_id": "35e9b913cc255ee391518bb7ebc5dfa067ca0395bb4a12f6746af2bdb348ba8e",
+    "relation": "approx",
+    "reported_value": "2^26.33",
+    "scenario_id": "generic_prime_low_gates_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1446"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_gates_point_addition_logical_qubits",
+    "profile_id": "6ce67b867dd88c3ed3beb34934946079bb628df1506d78e1c7c1cd167aa7341b",
+    "relation": "eq",
+    "reported_value": "1446",
+    "scenario_id": "generic_prime_low_gates_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2810000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_gates_point_addition_toffoli_count",
+    "profile_id": "6ce67b867dd88c3ed3beb34934946079bb628df1506d78e1c7c1cd167aa7341b",
+    "relation": "approx",
+    "reported_value": "2^21.42",
+    "scenario_id": "generic_prime_low_gates_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1208"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_qubits_full_ecdlp_logical_qubits",
+    "profile_id": "e3c00ea9b3776fde36e0c75eb1755419b35972af1daa8a74a5f455367bd1c2f8",
+    "relation": "eq",
+    "reported_value": "1208",
+    "scenario_id": "generic_prime_low_qubits_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "106000000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_qubits_full_ecdlp_toffoli_count",
+    "profile_id": "e3c00ea9b3776fde36e0c75eb1755419b35972af1daa8a74a5f455367bd1c2f8",
+    "relation": "approx",
+    "reported_value": "2^26.66",
+    "scenario_id": "generic_prime_low_qubits_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1192"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_qubits_point_addition_logical_qubits",
+    "profile_id": "f790b0aae30bff2bd18c9302177cb9246746e96359fd3351fc782a8d14d05d49",
+    "relation": "eq",
+    "reported_value": "1192",
+    "scenario_id": "generic_prime_low_qubits_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": null,
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": null,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "3600000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_generic_prime_low_qubits_point_addition_toffoli_count",
+    "profile_id": "f790b0aae30bff2bd18c9302177cb9246746e96359fd3351fc782a8d14d05d49",
+    "relation": "approx",
+    "reported_value": "2^21.78",
+    "scenario_id": "generic_prime_low_qubits_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1462"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_gates_full_ecdlp_logical_qubits",
+    "profile_id": "d631899669f00696a877b7dec3f34b5dd3debd8e9b0ef535d32bf8aca9532571",
+    "relation": "eq",
+    "reported_value": "1462",
+    "scenario_id": "secp256k1_low_gates_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "57600000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_gates_full_ecdlp_toffoli_count",
+    "profile_id": "d631899669f00696a877b7dec3f34b5dd3debd8e9b0ef535d32bf8aca9532571",
+    "relation": "approx",
+    "reported_value": "2^25.78",
+    "scenario_id": "secp256k1_low_gates_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1446"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_gates_point_addition_logical_qubits",
+    "profile_id": "fe4073cdd3783b5a973d00616f32c8cb6577e1ce36965fb1d1185b2d9fe0eeff",
+    "relation": "eq",
+    "reported_value": "1446",
+    "scenario_id": "secp256k1_low_gates_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1860000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_gates_point_addition_toffoli_count",
+    "profile_id": "fe4073cdd3783b5a973d00616f32c8cb6577e1ce36965fb1d1185b2d9fe0eeff",
+    "relation": "approx",
+    "reported_value": "2^20.83",
+    "scenario_id": "secp256k1_low_gates_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1208"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_qubits_full_ecdlp_logical_qubits",
+    "profile_id": "dd1a87bf3d82149de1229f73427ca3d0da9b55c140e6f91f3ffbce747c90f7b2",
+    "relation": "eq",
+    "reported_value": "1208",
+    "scenario_id": "secp256k1_low_qubits_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 2, p. 4, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "72400000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_qubits_full_ecdlp_toffoli_count",
+    "profile_id": "dd1a87bf3d82149de1229f73427ca3d0da9b55c140e6f91f3ffbce747c90f7b2",
+    "relation": "approx",
+    "reported_value": "2^26.11",
+    "scenario_id": "secp256k1_low_qubits_full_ecdlp",
+    "scope": "single_execution",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "qubits",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_logical_width",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "logical_qubits",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "1192"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_qubits_point_addition_logical_qubits",
+    "profile_id": "4471bd71448ee99315f69d53e32c0b935a678f45f2f0f9f29b78b654cacaab67",
+    "relation": "eq",
+    "reported_value": "1192",
+    "scenario_id": "secp256k1_low_qubits_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  },
+  {
+    "canonical_unit": "gates",
+    "curve_id": "secp256k1",
+    "definition_id": "schrottenloher_2026_reported_ccx_ccz_and_count",
+    "edition_identifier": "2606.02235v1",
+    "evidence": {
+      "document_sha256": null,
+      "document_url": "https://arxiv.org/pdf/2606.02235",
+      "locator": "Table 1, p. 3, original author rows.",
+      "review_status": "source_reviewed",
+      "reviewed_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2606.02235v1"
+    },
+    "execution_equivalence_established": false,
+    "field_bits": 256,
+    "field_type": "prime",
+    "metric_id": "toffoli_count",
+    "normalized_values": [
+      {
+        "denominator": "1",
+        "numerator": "2390000"
+      }
+    ],
+    "observation_id": "schrottenloher_2026_secp256k1_low_qubits_point_addition_toffoli_count",
+    "profile_id": "4471bd71448ee99315f69d53e32c0b935a678f45f2f0f9f29b78b654cacaab67",
+    "relation": "approx",
+    "reported_value": "2^21.19",
+    "scenario_id": "secp256k1_low_qubits_point_addition",
+    "scope": "component",
+    "source_id": "schrottenloher_2026",
+    "value_kind": "estimate"
+  }
+]

@@ -1,0 +1,299 @@
+[
+  {
+    "count": 4,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "babbush_2026"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "babbush_2026"
+  },
+  {
+    "count": 10,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 163,
+    "field_type": "binary",
+    "resource_level": "logical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 10,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 233,
+    "field_type": "binary",
+    "resource_level": "logical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 10,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 283,
+    "field_type": "binary",
+    "resource_level": "logical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 10,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 571,
+    "field_type": "binary",
+    "resource_level": "logical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 9,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 163,
+    "field_type": "binary",
+    "resource_level": "physical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 9,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 233,
+    "field_type": "binary",
+    "resource_level": "physical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 9,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 283,
+    "field_type": "binary",
+    "resource_level": "physical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 9,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 571,
+    "field_type": "binary",
+    "resource_level": "physical",
+    "source_id": "garn_kan_2025"
+  },
+  {
+    "count": 15,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "haner_2020"
+  },
+  {
+    "count": 15,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 384,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "haner_2020"
+  },
+  {
+    "count": 15,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 521,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "haner_2020"
+  },
+  {
+    "count": 4,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "litinski_2023"
+  },
+  {
+    "count": 20,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "litinski_2023"
+  },
+  {
+    "count": 2,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "luo_2026"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 110,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "roetteler_2017"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 160,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "roetteler_2017"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 192,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "roetteler_2017"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 224,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "roetteler_2017"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "roetteler_2017"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 384,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "roetteler_2017"
+  },
+  {
+    "count": 3,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 521,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "roetteler_2017"
+  },
+  {
+    "count": 8,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "schrottenloher_2026"
+  },
+  {
+    "count": 8,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": null,
+    "field_type": "prime",
+    "resource_level": "logical",
+    "source_id": "schrottenloher_2026"
+  },
+  {
+    "count": 4,
+    "count_unit": "observations",
+    "evidence_origin": "published_literature",
+    "field_bits": 256,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "webber_2022"
+  },
+  {
+    "count": 96,
+    "count_unit": "reference_configurations",
+    "evidence_origin": "qarw_generated",
+    "field_bits": 3,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "qarw_reference"
+  },
+  {
+    "count": 48,
+    "count_unit": "reference_configurations",
+    "evidence_origin": "qarw_generated",
+    "field_bits": 4,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "qarw_reference"
+  },
+  {
+    "count": 96,
+    "count_unit": "reference_configurations",
+    "evidence_origin": "qarw_generated",
+    "field_bits": 5,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "qarw_reference"
+  },
+  {
+    "count": 48,
+    "count_unit": "reference_configurations",
+    "evidence_origin": "qarw_generated",
+    "field_bits": 6,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "qarw_reference"
+  },
+  {
+    "count": 48,
+    "count_unit": "reference_configurations",
+    "evidence_origin": "qarw_generated",
+    "field_bits": 7,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "qarw_reference"
+  },
+  {
+    "count": 48,
+    "count_unit": "reference_configurations",
+    "evidence_origin": "qarw_generated",
+    "field_bits": 8,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "qarw_reference"
+  },
+  {
+    "count": 48,
+    "count_unit": "reference_configurations",
+    "evidence_origin": "qarw_generated",
+    "field_bits": 9,
+    "field_type": "prime",
+    "resource_level": "physical",
+    "source_id": "qarw_reference"
+  }
+]

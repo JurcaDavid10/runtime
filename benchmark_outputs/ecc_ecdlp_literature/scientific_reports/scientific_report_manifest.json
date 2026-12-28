@@ -1,0 +1,162 @@
+{
+  "matplotlib_version": "3.10.9",
+  "numpy_version": "2.2.6",
+  "output_sha256": {
+    "comparison_restrictions.png": "c3d9d1f4910d0e08e44b8d9a165691daa4b5e1029e0d1583388195bbc2f00f47",
+    "consolidated_scientific_report.md": "dcd67853dfc2b07705247409156954ca48534ef2e3c5509a11d5eb8603ac2bdc",
+    "controlled_hardware_contrasts.png": "2ea72948d7fcd7d8ac8c0ca26f299063a065b96ef5a69707b1b2b26a03e8eadd",
+    "controlled_hardware_evidence.csv": "10de92b1bd7dc3751e28bb1e006e405f428e57f8955093bf2ae4c5f652eb24ba",
+    "controlled_hardware_evidence.json": "428f4ed725574ab8253babd1d268c9caa9b5d6975e556a10873a5d0cf94ead22",
+    "hardware_assumption_coverage.csv": "d8c4aa34359599869cdbf03937d20cb3d51b6698258eabe66b153fa68c52149c",
+    "hardware_assumption_coverage.json": "cb9896eabef9a984aab691ca3f0793942109a27d370cef85519148daabdc2ce9",
+    "hardware_assumption_coverage.png": "046be7cc74ce7665076790922e3ea70c410003e685969222fe466ab0063e6596",
+    "literature_source_coverage.png": "f6d16a5894efd9006328e651769768882c55bbea3adb3256c0ef85fa61e3d4e8",
+    "logical_reported_profiles.png": "13e48a0a6a03ce4e136c15f3c2f0e41ddd6fb7d3c33f0fd3fc46bf6b0836c3c3",
+    "logical_reported_resources.csv": "2f7e18c53cf86c72116314c3e011ba0f83845ce844180cb1d769e0462ab9bcf8",
+    "logical_reported_resources.json": "76e7b7d50a3fb02b583e3fc2a89bac5c3bf67514012864b7fcd25b5989917445",
+    "logical_variant_evidence.csv": "ba7132486c4744a7f8495c99a1cf55d23155c41e5175be78e61163716cc965e1",
+    "logical_variant_evidence.json": "abccd7ff20752186bec63ca3e54d34665bfa656b866132478b7d99c2169765df",
+    "logical_variant_evidence.png": "1661f36ea4386da499cfc93f38e755d715347765939a79a56373e5149da8d254",
+    "qarw_execution_recovery.png": "ad47ad616e2e38b6b919a0df69a7247813ef5aa3e619588f6ca6f7a1cee5e293",
+    "qarw_physical_resource_scaling.png": "987d1c831fe0ddda65997b2823c5b3ad33dc70d6a749e919fc3f8ef703876846",
+    "qarw_reference_field_ranges.csv": "42a6c9e698c5cd191e4e70c968bd6a6781cf70728a71336b2916bd16d520a497",
+    "qarw_reference_field_ranges.json": "fb66ed6743319afa0f278436387495e8cbe6c852752954b1de0ab5c086ab4190",
+    "scientific_field_domain_coverage.csv": "afa6805e2b7e93ffc077326979ea99b4894b5d10be005facc3db11484d0128fd",
+    "scientific_field_domain_coverage.json": "9bb294d54a8443e3be5857b506c86fed0015b41e14408d066c760fa536460b23",
+    "scientific_report_summary.json": "53fa7de5a88e93d8862418828e61dbae31af36dac427b53b5c43e20ba383929e",
+    "scientific_source_coverage.csv": "56470b98641a941741ea40c0d0e301cb1c669629baa658889e94847abcebb89d",
+    "scientific_source_coverage.json": "09264fac4c4279cf80e2f7baeb4a86de2bd6f03c391ee9cbb013eded1703b029",
+    "workload_field_domains.png": "e5443457ee2fd7c1f810c99001d0d55b4e3ecbc9b3dff0bfa9e4f7482e20714b"
+  },
+  "parent_manifests": {
+    "consolidated": {
+      "manifest_path": "consolidation_manifest.json",
+      "manifest_sha256": "e60f33bc21d841de48963395e43084d64f71b533da70ab86035d461777f8a5eb",
+      "verified_output_sha256": {
+        "normalized_observations.csv": "696dfc33289b9e680ac96f90ff65a15ceec23036f598a9cc486b83cbb790ee86",
+        "normalized_observations.json": "0885b1dcbc2761afb66c9b8799e5be2d9380f32abc09ddb3f365fdfeed5bd8b5",
+        "source_coverage.csv": "8bf28c14d418849684c3c78f538fcec59c5a99c53021589086f61a0ad9174584",
+        "source_coverage.json": "05d5f240ad58cf6c13e046f19281ba9eae4ba356b429edb68a0b36c3c49144f7",
+        "summary_metrics.json": "31d5604738bfa577d2964f9f9ef9bb5f9854a59567d862baf17eaf10a91a5c05"
+      }
+    },
+    "logical_comparability": {
+      "manifest_path": "comparability_manifest.json",
+      "manifest_sha256": "3a43b27a26b34f8df66eab1176610226ed3652497fe935220c3536dc7425d9f8",
+      "verified_output_sha256": {
+        "comparability_summary.json": "26c8d6b1e5c994903f6f5d73570174b6dc90b59d814b17324e99ac5c7ea38b7b",
+        "pairwise_assessments.csv": "929c8e4a98c9eda3aa06cb7e723c49f2cb42fbda39ddf73e50319c00825ac3f5",
+        "pairwise_assessments.json": "42d6e3b128ad6716e3fabaccf0ec3dd625edaf62e7d2e3e26ddbdcfc41942c6d"
+      }
+    },
+    "logical_tradeoffs": {
+      "manifest_path": "tradeoff_manifest.json",
+      "manifest_sha256": "a3a065f2a6461dd21bc640679b9416eb97faf24cc551c83eb17cddc0635f679d",
+      "verified_output_sha256": {
+        "resource_profiles.csv": "f9a7678fa88dc76529d758e75fbd7fed1ad5cafeb2307bd26fbe25c67498a2f4",
+        "resource_profiles.json": "dcb89f782f9c7700a514ba59a6841d49e0059e1439b7b95612fc34dc60528b2a",
+        "tradeoff_summary.json": "074cddd3945f5703ec96d7cc01d450846d83aee31fd6a8af157354254f2db5f0",
+        "variant_comparisons.csv": "e9b251aec036830633e8608b315f9069889076c73f19282d1e1926517ab14b48",
+        "variant_comparisons.json": "0386716c97e55fa39235193c8b4caf9867b237b3c435f254190a9964d7f76824"
+      }
+    },
+    "physical_comparison": {
+      "manifest_path": "physical_comparison_manifest.json",
+      "manifest_sha256": "2f4bc941a4199032516757db4fb09f73f08270ec021da3e9dba48159626e9c4c",
+      "verified_output_sha256": {
+        "controlled_physical_contrasts.csv": "10af6a69429bd3538a39c37c97099f21cff1288e3733a1b6a54863fed9779b94",
+        "controlled_physical_contrasts.json": "346befb7aab478c30a2d559fb78ad5d22d8f72011504e63c8b9586f2e495b330",
+        "physical_comparison_summary.json": "6d4a43c301a51d6037b0c45405a6be8ea677222280f91763a1c7b73a6850d5be",
+        "physical_literature_report.md": "5e6bea7fca4d15cfcd4e3154eb80db1995acd621470721d471fdeb9c227c09c7",
+        "physical_pairwise_assessments.csv": "4bfc72c15de25ad092a1e263de0bca3cf4c742d6d1376e0ef3b49b064ea98407",
+        "physical_pairwise_assessments.json": "c9caeb0936b96520724ff2d5f32bdc829ad346d18705c534f827853c12f2cb78",
+        "physical_profiles.csv": "a26810b1eb85c2fcf797fa0bdfc075f26decfc0ddeaa286ed75f4c7da02f8eb5",
+        "physical_profiles.json": "4122da089d304380f28d5ed04f4465f31697b612ddfe9607dbe61699801fbad3",
+        "qarw_physical_source_comparisons.csv": "dba9280e7a60aa77b29fd46c08a4198859e66e723dec19fb52db240fc59a6907",
+        "qarw_physical_source_comparisons.json": "caea4346dd8a028fe66c674b1e2becd7494e2a6ad4275da0ddf38c0d4fb14ff3",
+        "qarw_physical_summary.json": "27389509475ffa21963f3b26d1877c322c97331d20d9b987d149c3afd4046871"
+      }
+    },
+    "qarw_comparison": {
+      "manifest_path": "comparison_manifest.json",
+      "manifest_sha256": "6dd4cece8d02f1fe30a8908c39a304b78a690eb5a232fd50880cf9a62aa6c4ed",
+      "verified_output_sha256": {
+        "comparison_summary.json": "cbf3b1424ae1521f9b83ce356510058bc6dd43f326c950ad7a3063626a101450",
+        "methodology_comparison.csv": "3ef44ebf447437ad4d059933ed8e31ff1ce1cfbfe5a97441ac5404b125232846",
+        "methodology_comparison.json": "dd974da43713983bbaa34797158b7c394e407ef1e46f494ca1621769bd38e50f",
+        "qarw_literature_comparison_report.md": "06a41d395e710904ede08c939b92a3b20c03b178409cadd8d0ffb2b813859e88"
+      }
+    }
+  },
+  "report_kind": "consolidated_ecdlp_literature_benchmarking",
+  "schema_version": 1,
+  "snapshot_sha256": "884dd7aa27293977b9556a6cbc9231e8ce962aca259916ef0199018d320a69d7",
+  "source_sha256": {
+    "analyze_ecc_ecdlp_literature_physical.py": "0c3975de9c8cb47ad7732cdcbaced3ef17c0837d4fc48297845290d4647efd92",
+    "compare_qarw_ecdlp_literature.py": "4e74c42c7ed2f0a6d68ce239acd3b22b267e9cc24a830df9256a24daf586c1a3",
+    "consolidate_ecc_ecdlp_literature.py": "fa2c6d9e21e4fa4a0677bd99d6f692fd8b19d78cfd4c8e6d8427a94d81130895",
+    "ecc_ecdlp_literature_reporting.py": "8f53bd8cd80d4ba3203281a9ca48eb3e790efef0c705eecd30b52d8390b3e7df",
+    "ecc_ecdlp_literature_visualizations.py": "3085008bf1b8c30a23bd8830fe3155a2075536e975152bc49f7c2fd59ec6a93d",
+    "report_ecc_ecdlp_literature.py": "1de9e74f2a5dc23e4322ec891c829bfdc2a680e39579776ddff44dacf2bd3268"
+  },
+  "summary": {
+    "controlled_physical_contrast_count": 4,
+    "cross_source_rankings_calculated": 0,
+    "dataset_counts": {
+      "controlled_hardware_evidence": 4,
+      "hardware_assumption_coverage": 100,
+      "logical_reported_resources": 132,
+      "logical_variant_evidence": 63,
+      "qarw_reference_field_ranges": 9,
+      "scientific_field_domain_coverage": 33,
+      "scientific_source_coverage": 9
+    },
+    "logical_observations": 132,
+    "logical_pair_status_counts": {
+      "comparable": 0,
+      "contextual_only": 1795,
+      "incompatible": 0
+    },
+    "logical_pairwise_assessment_count": 1795,
+    "logical_profile_count": 51,
+    "logical_variant_metric_assessment_count": 63,
+    "logical_variant_pair_count": 18,
+    "logical_variant_status_counts": {
+      "comparable": 0,
+      "contextual_only": 63,
+      "incompatible": 0
+    },
+    "physical_observations": 63,
+    "physical_pair_status_counts": {
+      "contextual_only": 1229,
+      "controlled_source_contrast": 4
+    },
+    "physical_pairwise_assessment_count": 1233,
+    "physical_profile_count": 57,
+    "production_scale_predictions_calculated": 0,
+    "qarw_full_width_reference_count": 432,
+    "qarw_logical_configuration_count": 4128,
+    "qarw_logical_finite_bound_count": 3568,
+    "qarw_logical_source_comparison_status_counts": {
+      "contextual_only": 7
+    },
+    "qarw_physical_finite_bound_count": 432,
+    "qarw_physical_source_comparison_status_counts": {
+      "contextual_only": 4
+    },
+    "registered_literature_sources": 9,
+    "represented_literature_sources": 8,
+    "total_literature_observations": 195
+  },
+  "visualizations": {
+    "comparison_restrictions.png": "Logical and physical comparison decisions under their respective semantic policies.",
+    "controlled_hardware_contrasts.png": "Webber published approximate resource estimates under explicitly matched logical circuit inputs.",
+    "hardware_assumption_coverage.png": "Reported hardware assumption coverage. Missing and explicitly unknown values remain distinct in the dataset.",
+    "literature_source_coverage.png": "Published observation coverage by registered source. Counts represent evidence availability, not performance.",
+    "logical_reported_profiles.png": "Descriptive reported Häner 256-bit resource profiles. No numerical improvement ratio or dominance conclusion.",
+    "logical_variant_evidence.png": "Source-linked logical architecture variant coverage. All metric assessments remain contextual.",
+    "qarw_execution_recovery.png": "Separate median single-execution and 99 percent confidence recovery runtime estimates. The medians are not paired ratios.",
+    "qarw_physical_resource_scaling.png": "Modeled QARW physical resource medians and configuration ranges for the full-width reference cohort.",
+    "workload_field_domains.png": "Known field domains only. QARW reference configurations and literature observations are distinct evidence units."
+  }
+}

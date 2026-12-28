@@ -25,6 +25,9 @@ classifiers = [
 
 dependencies = ["mlflow-skinny", "dataclasses-json"]
 
+[project.scripts]
+qarw = "q8s.runtime.qarw.cli:main"
+
 [project.optional-dependencies]
 matplotlib = ["matplotlib"]
 

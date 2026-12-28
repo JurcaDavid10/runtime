@@ -13,6 +13,15 @@ from .study import (
     profile_configurations,
 )
 
+from .inputs import CircuitInput, load_circuit
+from .requests import (
+    ProfilingRequest,
+    parse_compilation_configuration,
+    parse_profiling_request,
+    load_profiling_request,
+    run_profiling_request,
+)
+
 __all__ = [
     "CompilationConfig",
     "CouplingTopology",
@@ -23,4 +32,11 @@ __all__ = [
     "compilation_configuration_id",
     "profile_configurations",
     "analyze_profiling_study",
+    "CircuitInput",
+    "load_circuit",
+    "ProfilingRequest",
+    "parse_compilation_configuration",
+    "parse_profiling_request",
+    "load_profiling_request",
+    "run_profiling_request",
 ]

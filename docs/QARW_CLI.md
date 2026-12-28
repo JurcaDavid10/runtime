@@ -3,11 +3,13 @@
 ## 1. Overview
 
 QARW provides a unified command-line interface for
-profiling supported Qiskit quantum circuits and performing
-controlled compiler configuration studies.
+profiling supported Qiskit quantum circuits, performing
+controlled compiler configuration studies and estimating
+logical and conditional physical resources.
 
 The interface reuses the existing QARW compiler profiling,
-provenance and matched comparison implementations.
+provenance, matched comparison and resource estimation
+implementations.
 
 ## 2. Installation
 
@@ -167,7 +169,57 @@ Initial layouts explicitly map the input logical qubits.
 Studies can specify individual configurations instead
 of a Cartesian matrix by using the configurations field.
 
-## 8. Output semantics
+## 8. Resource estimation workflows
+
+The resources command performs logical resource
+estimation and optional physical surface-code scenarios
+without compiler profiling.
+
+Create resources.json:
+
+    {
+      "schema_version": 1,
+      "kind": "resources",
+      "resources": {
+        "logical": {
+          "max_decomposition_levels": 32
+        },
+        "physical_scenarios": [
+          {"factories": 1},
+          {"factories": 4},
+          {"factories": 0}
+        ]
+      }
+    }
+
+Execute:
+
+    qarw resources \
+        --circuit example.qasm \
+        --config resources.json \
+        --output resources_result.json
+
+An empty resources object requests logical estimation
+with default settings.
+
+The same resources object can be included in an
+existing profile or study request.
+
+Combined workflows estimate logical resources once
+from the provided circuit, independently of compiler
+configurations.
+
+Valid infeasible physical scenarios retain diagnostics
+and do not constitute operational failures.
+
+The resources command performs no transpilation or
+quantum execution.
+
+Detailed configuration fields, methodological
+limitations and validation results are documented in
+[Unified QARW Resource Estimation](QARW_UNIFIED_RESOURCES.md).
+
+## 9. Output semantics
 
 The CLI supports JSON output to standard output:
 
@@ -192,13 +244,16 @@ supporting hard-link creation.
 JSON results preserve:
 
 - Source circuit file provenance.
-- Normalized profiling request.
+- Normalized workflow request.
 - Compiler configurations.
 - QProv records.
 - Input and output circuit metrics.
 - Compiler pass metrics and timing.
 - Matched comparison statistics for studies.
 - Configuration and plan identities.
+- Optional logical resource estimates.
+- Optional conditional physical resource scenarios.
+- Resource report and physical scenario identities.
 
 The normalized request is retained, rather than a
 digest of the original JSON configuration file.
@@ -206,7 +261,7 @@ digest of the original JSON configuration file.
 Measured compiler timing, timestamps and unique record
 identifiers are not inherently deterministic.
 
-## 9. Error handling
+## 10. Error handling
 
 Exit codes:
 
@@ -226,7 +281,7 @@ invented resource observations.
 The CLI returns code 3 when recorded configuration
 failures occur.
 
-## 10. Scientific limitations
+## 11. Scientific limitations
 
 The current CLI provides compiler profiling and
 comparative analysis without requesting quantum
@@ -240,10 +295,24 @@ existing comparison policy.
 
 Timing improvement comparisons are not performed.
 
-The logical and physical resource estimation
-capabilities will be integrated in the next milestone.
+Logical estimation requires supported exact
+Clifford+T primitives or recursively expandable
+definitions.
 
-## 11. Validation
+Physical resource results are conditional surface-code
+model projections, not measured hardware performance.
+
+The CLI does not perform arbitrary rotation synthesis.
+
+Validation does not recursively establish logical
+gate admissibility or evaluate physical feasibility.
+
+See [Unified QARW Resource Estimation](QARW_UNIFIED_RESOURCES.md)
+for the complete methodology and limitations.
+
+## 12. Validation
+
+### Milestone 9.3 checkpoint
 
 Dedicated integration validation:
 
@@ -275,3 +344,29 @@ Previously verified scientific experiments and
 literature benchmarking datasets remain unchanged.
 
 Milestone 9.3 is complete within this defined scope.
+
+
+### Milestone 9.4 checkpoint
+
+- 324 dedicated unified QARW integration tests passed.
+- 35 additional compatibility tests passed.
+- 25 subtests passed.
+- Zero failures.
+- One existing dependency deprecation warning.
+
+The installed wheel was verified with 14 QARW modules.
+
+Standalone resource estimation, combined profiling,
+combined studies, QPY and OpenQASM resource agreement,
+deterministic resource output, source file provenance
+and physical scenario identity were independently
+verified.
+
+Previously validated research artifacts remain unchanged.
+
+The standalone resource command and optional combined
+resource configuration are complete within the
+documented methodological scope.
+
+Milestone 9.4 detailed validation is recorded in
+[Unified QARW Resource Estimation](QARW_UNIFIED_RESOURCES.md).

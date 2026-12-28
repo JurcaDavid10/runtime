@@ -232,18 +232,26 @@ No test failures.
 
 One existing dependency deprecation warning.
 
-## 10. Current limitations and subsequent integration
+## 10. Scope of the original profiling milestone
 
-The current integration phase supports compatible
-Qiskit circuits and compiler profiling configurations.
+Milestone 9.2 established compatible Qiskit circuit
+profiling and controlled compiler configuration studies.
 
-Logical fault-tolerant and physical resource estimation
-remain separate research capabilities pending
-integration into the unified workflow.
+The unified command-line interface was subsequently
+introduced in Milestone 9.3.
 
-Unified CLI configuration, report publication and
-explicit MLflow study publication will be introduced
-in subsequent milestones.
+Logical fault-tolerant resource estimation and
+conditional physical resource estimation were
+integrated in Milestone 9.4.
+
+See:
+
+- [QARW command-line interface](QARW_CLI.md)
+- [Unified resource estimation](QARW_UNIFIED_RESOURCES.md)
+
+Consolidated report publication and explicit MLflow
+study publication remain subsequent integration
+milestones.
 
 Previously verified scientific experiments and
 literature benchmarking datasets remain independent

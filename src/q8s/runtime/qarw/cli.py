@@ -11,9 +11,11 @@ from pathlib import Path
 
 from .comparisons import analyze_profiling_study
 from .inputs import load_circuit
-from .requests import (
-    load_profiling_request,
-    run_profiling_request,
+from .requests import run_profiling_request
+
+from .workflow import (
+    load_workflow_request,
+    run_workflow_request,
 )
 
 
@@ -41,13 +43,16 @@ def build_parser():
 
     descriptions = {
         "validate": (
-            "Validate circuit and profiling configuration"
+            "Validate circuit and workflow configuration"
         ),
         "profile": (
             "Run a single compiler profiling configuration"
         ),
         "study": (
             "Run and analyze a compiler configuration study"
+        ),
+        "resources": (
+            "Estimate logical and physical resources"
         ),
     }
 
@@ -69,7 +74,7 @@ def build_parser():
             "--config",
             required=True,
             type=Path,
-            help="Versioned JSON profiling request",
+            help="Versioned JSON workflow request",
         )
 
         command.add_argument(
@@ -196,7 +201,7 @@ def _validate_circuit_compatibility(
                 ),
             })
 
-    return {
+    validation = {
         "configuration_count": len(
             request.configurations
         ),
@@ -208,13 +213,39 @@ def _validate_circuit_compatibility(
         "compatibility_issues": issues,
     }
 
+    if request.resources is not None:
+        validation.update({
+            "validation_scope": (
+                "file_loading_configuration_and_basic_"
+                "topology_and_resource_compatibility"
+            ),
+            "resource_configuration_present": True,
+            "resource_estimation_performed": False,
+            "logical_gate_compatibility_checked": False,
+            "physical_scenario_count": len(
+                request.resources.physical_scenarios
+            ),
+        })
+
+        if circuit.num_qubits < 1:
+            issues.append({
+                "configuration_index": None,
+                "reason": "logical_qubit_count_zero",
+                "message": (
+                    "Resource estimation requires "
+                    "at least one qubit"
+                ),
+            })
+
+    return validation
+
 
 def _execute_command(args):
     """Execute one CLI operation and construct its result."""
 
     _validate_output_path(args.output)
 
-    request = load_profiling_request(
+    request = load_workflow_request(
         args.config
     )
 
@@ -259,10 +290,28 @@ def _execute_command(args):
 
         return payload, 0
 
-    result = run_profiling_request(
-        source.circuit,
-        request,
-    )
+    if request.resources is not None:
+        workflow = run_workflow_request(
+            source.circuit,
+            request,
+        )
+
+        resources = workflow.resources.to_dict()
+
+        if args.command == "resources":
+            payload["result"] = resources
+            payload["status"] = "completed"
+
+            return payload, 0
+
+        payload["resources"] = resources
+        result = workflow.profiling
+
+    else:
+        result = run_profiling_request(
+            source.circuit,
+            request.profiling,
+        )
 
     payload["result"] = result.to_dict()
 

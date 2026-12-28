@@ -22,7 +22,52 @@ from .requests import (
     run_profiling_request,
 )
 
+from .logical_resources import (
+    LogicalResourceConfig,
+    LogicalResourceResult,
+    estimate_logical_resources,
+)
+
+from .physical_resources import (
+    SurfaceCodeAssumptions,
+    PhysicalResourceResult,
+    PhysicalResourceStudyResult,
+    estimate_physical_resources,
+    estimate_physical_scenarios,
+)
+
+from .workflow import (
+    ResourceEstimationRequest,
+    ResourceEstimationResult,
+    WorkflowRequest,
+    WorkflowResult,
+    parse_surface_code_assumptions,
+    parse_resource_estimation_request,
+    parse_workflow_request,
+    load_workflow_request,
+    run_resource_estimation_request,
+    run_workflow_request,
+)
+
 __all__ = [
+    "ResourceEstimationRequest",
+    "ResourceEstimationResult",
+    "WorkflowRequest",
+    "WorkflowResult",
+    "parse_surface_code_assumptions",
+    "parse_resource_estimation_request",
+    "parse_workflow_request",
+    "load_workflow_request",
+    "run_resource_estimation_request",
+    "run_workflow_request",
+    "SurfaceCodeAssumptions",
+    "PhysicalResourceResult",
+    "PhysicalResourceStudyResult",
+    "estimate_physical_resources",
+    "estimate_physical_scenarios",
+    "LogicalResourceConfig",
+    "LogicalResourceResult",
+    "estimate_logical_resources",
     "CompilationConfig",
     "CouplingTopology",
     "ProfilingResult",

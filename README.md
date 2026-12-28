@@ -26,11 +26,13 @@ Multiple integrations can be installed together:
 pip install "q8s.runtime[qiskit,qrisp,ucc]"
 ```
 
-## Unified QARW compiler profiling
+## Unified QARW profiling and resource estimation
 
 The QARW research extension provides a reusable Python
 API and command-line interface for profiling supported
-Qiskit quantum circuits and multi-configuration studies.
+Qiskit quantum circuits, performing multi-configuration
+studies and estimating logical and conditional physical
+resources.
 
 From the development repository, install the required
 optional integrations:
@@ -42,10 +44,13 @@ python -m pip install -e ".[qiskit,matplotlib]"
 The command-line interface provides:
 
 - Quantum circuit input through OpenQASM 2 and QPY.
-- Validated JSON profiling configurations.
+- Validated JSON workflow configurations.
 - Single-circuit compiler profiling.
 - Topology-aware multi-configuration studies.
 - Controlled multi-seed comparisons.
+- Logical Clifford+T resource estimation.
+- Conditional physical surface-code resource estimation.
+- Standalone and combined resource estimation workflows.
 - Structured JSON results and compiler provenance.
 
 ```bash
@@ -53,6 +58,7 @@ qarw --help
 qarw validate --help
 qarw profile --help
 qarw study --help
+qarw resources --help
 ```
 
 See the documentation for usage, configuration schemas
@@ -60,6 +66,7 @@ and methodological limitations:
 
 - [Unified QARW profiling API](docs/QARW_UNIFIED_PROFILING.md)
 - [QARW command-line interface](docs/QARW_CLI.md)
+- [Unified resource estimation](docs/QARW_UNIFIED_RESOURCES.md)
 
 ## Integrations
 

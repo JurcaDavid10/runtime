@@ -19,6 +19,13 @@ from .workflow import (
 )
 
 
+from .report_cli import (
+    REPORTING_COMMANDS,
+    add_reporting_commands,
+    execute_reporting_command,
+)
+
+
 def build_parser():
     """Construct the QARW argument parser."""
 
@@ -86,6 +93,8 @@ def build_parser():
                 "are never overwritten"
             ),
         )
+
+    add_reporting_commands(commands)
 
     return parser
 
@@ -244,6 +253,9 @@ def _execute_command(args):
     """Execute one CLI operation and construct its result."""
 
     _validate_output_path(args.output)
+
+    if args.command in REPORTING_COMMANDS:
+        return execute_reporting_command(args)
 
     request = load_workflow_request(
         args.config

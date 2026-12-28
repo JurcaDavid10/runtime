@@ -370,3 +370,61 @@ documented methodological scope.
 
 Milestone 9.4 detailed validation is recorded in
 [Unified QARW Resource Estimation](QARW_UNIFIED_RESOURCES.md).
+
+## Scientific reporting and publication — Milestone 9.5
+
+The unified CLI additionally supports scientific report
+generation, report verification and explicit verified
+MLflow publication.
+
+Generate a report from an existing workflow result:
+
+    qarw report \
+        --result workflow_result.json \
+        --source workload.qpy \
+        --report-dir scientific_report \
+        --figures
+
+Verify its contents:
+
+    qarw verify-report \
+        --report-dir scientific_report \
+        --source workload.qpy
+
+Generate an offline publication plan:
+
+    qarw mlflow \
+        --report-dir scientific_report \
+        --plan-only
+
+Explicitly publish the report:
+
+    qarw mlflow \
+        --report-dir scientific_report \
+        --tracking-uri http://127.0.0.1:5002 \
+        --publish
+
+Verify the existing publication without modifying it:
+
+    qarw mlflow \
+        --report-dir scientific_report \
+        --tracking-uri http://127.0.0.1:5002 \
+        --verify-only
+
+These commands preserve the original workflow snapshot
+and do not repeat compiler profiling or execute quantum
+circuits.
+
+A reviewed publication plan can be pinned with the
+optional expected-plan-sha256 argument.
+
+Scientific report directories are immutable outputs.
+Existing report directories and JSON output files
+are not overwritten.
+
+Operational JSON outputs must be outside the
+scientific report directory.
+
+For complete methodological definitions, publication
+semantics, reproducibility guarantees and limitations,
+see [Scientific Reporting and Verified MLflow Publication](QARW_REPORTING_MLFLOW.md).

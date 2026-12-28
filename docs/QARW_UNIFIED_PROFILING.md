@@ -249,9 +249,11 @@ See:
 - [QARW command-line interface](QARW_CLI.md)
 - [Unified resource estimation](QARW_UNIFIED_RESOURCES.md)
 
-Consolidated report publication and explicit MLflow
-study publication remain subsequent integration
-milestones.
+Consolidated scientific reporting and explicit,
+verified MLflow study publication are integrated
+in Milestone 9.5.
+
+See [Scientific Reporting and Verified MLflow Publication](QARW_REPORTING_MLFLOW.md).
 
 Previously verified scientific experiments and
 literature benchmarking datasets remain independent

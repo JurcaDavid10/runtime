@@ -53,12 +53,20 @@ The command-line interface provides:
 - Standalone and combined resource estimation workflows.
 - Structured JSON results and compiler provenance.
 
+The scientific reporting workflow also provides verified
+JSON and CSV research artifacts, publication-quality
+figures, deterministic report manifests and explicit,
+idempotent MLflow publication.
+
 ```bash
 qarw --help
 qarw validate --help
 qarw profile --help
 qarw study --help
 qarw resources --help
+qarw report --help
+qarw verify-report --help
+qarw mlflow --help
 ```
 
 See the documentation for usage, configuration schemas
@@ -67,6 +75,7 @@ and methodological limitations:
 - [Unified QARW profiling API](docs/QARW_UNIFIED_PROFILING.md)
 - [QARW command-line interface](docs/QARW_CLI.md)
 - [Unified resource estimation](docs/QARW_UNIFIED_RESOURCES.md)
+- [Scientific reporting and verified MLflow publication](docs/QARW_REPORTING_MLFLOW.md)
 
 ## Integrations
 

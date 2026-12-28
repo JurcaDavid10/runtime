@@ -49,7 +49,61 @@ from .workflow import (
     run_workflow_request,
 )
 
+from .workflow_analysis import (
+    verify_logical_report,
+    verify_physical_study,
+    analyze_physical_study,
+    analyze_workflow_result,
+)
+
+from .snapshots import (
+    VerifiedWorkflowSnapshot,
+    verify_workflow_snapshot,
+    load_workflow_snapshot,
+)
+
+from .reporting import (
+    ScientificReportBundle,
+    build_scientific_report_artifacts,
+    export_scientific_report,
+    verify_scientific_report,
+)
+
+from .scientific_figures import build_scientific_figures
+
+from .mlflow_plan import (
+    DEFAULT_EXPERIMENT_NAME,
+    build_mlflow_publication_plan,
+    verify_mlflow_publication_plan,
+    prepare_mlflow_publication,
+    summarize_mlflow_publication_plan,
+)
+
+from .mlflow_publication import (
+    publish_mlflow_plan,
+    verify_published_mlflow_plan,
+)
+
 __all__ = [
+    "publish_mlflow_plan",
+    "verify_published_mlflow_plan",
+    "DEFAULT_EXPERIMENT_NAME",
+    "build_mlflow_publication_plan",
+    "verify_mlflow_publication_plan",
+    "prepare_mlflow_publication",
+    "summarize_mlflow_publication_plan",
+    "build_scientific_figures",
+    "ScientificReportBundle",
+    "build_scientific_report_artifacts",
+    "export_scientific_report",
+    "verify_scientific_report",
+    "VerifiedWorkflowSnapshot",
+    "verify_workflow_snapshot",
+    "load_workflow_snapshot",
+    "verify_logical_report",
+    "verify_physical_study",
+    "analyze_physical_study",
+    "analyze_workflow_result",
     "ResourceEstimationRequest",
     "ResourceEstimationResult",
     "WorkflowRequest",

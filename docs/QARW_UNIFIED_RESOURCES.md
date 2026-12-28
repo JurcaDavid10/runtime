@@ -409,3 +409,21 @@ unchanged and contains 118 runs and 59 research
 artifacts.
 
 Milestone 9.4 is complete within this documented scope.
+
+## Scientific reporting and publication integration
+
+Milestone 9.5 integrates the verified logical and
+physical resource results with deterministic scientific
+reporting, controlled physical scenario comparisons,
+scientific visualizations and explicit MLflow publication.
+
+The unified reporting workflow preserves the distinction
+between compiler observations, logical resource estimates
+and conditional physical resource projections.
+
+Infeasible physical scenarios retain their original
+diagnostic information and do not receive fabricated
+numerical resource values.
+
+See [Scientific Reporting and Verified MLflow Publication](QARW_REPORTING_MLFLOW.md)
+for the current integrated report and publication workflow.

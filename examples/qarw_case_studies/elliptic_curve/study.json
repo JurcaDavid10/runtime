@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "study",
+  "matrix": {
+    "optimization_levels": [
+      0,
+      3
+    ],
+    "basis_gate_sets": [
+      [
+        "u",
+        "cx"
+      ],
+      [
+        "rz",
+        "sx",
+        "x",
+        "cx"
+      ]
+    ],
+    "seeds": [
+      42,
+      101
+    ]
+  },
+  "max_configurations": 64,
+  "on_error": "raise",
+  "resources": {
+    "logical": {
+      "max_decomposition_levels": 32
+    },
+    "physical_scenarios": [
+      {
+        "physical_error_rate": 0.001,
+        "factories": 1
+      },
+      {
+        "physical_error_rate": 0.001,
+        "factories": 4
+      },
+      {
+        "physical_error_rate": 0.0001,
+        "factories": 4
+      },
+      {
+        "physical_error_rate": 0.001,
+        "factories": 0
+      }
+    ],
+    "max_scenarios": 64
+  }
+}

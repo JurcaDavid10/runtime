@@ -58,6 +58,13 @@ JSON and CSV research artifacts, publication-quality
 figures, deterministic report manifests and explicit,
 idempotent MLflow publication.
 
+Reproducible end-to-end research case studies demonstrate
+the unified workflow for generic quantum circuits,
+reversible modular arithmetic and toy elliptic-curve
+arithmetic workloads.
+
+See [QARW Research Case Studies](docs/QARW_CASE_STUDIES.md).
+
 ```bash
 qarw --help
 qarw validate --help

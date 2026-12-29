@@ -111,8 +111,10 @@ def _patch_qiskit(
         *args,
         **kwargs,
     ):
-        if disable:
-            return original(*args, **kwargs)
+        # Autologging must not interfere with ordinary offline
+        # compilation or with a caller's profiling callback.
+        if disable or mlflow.active_run() is None:
+            return original(instance, *args, **kwargs)
 
         logger.info(
             "Qiskit autologging integration is enabled for StagedPassManager.run."
@@ -120,7 +122,10 @@ def _patch_qiskit(
 
         start = time.perf_counter()
 
-        circuit: QuantumCircuit = args[0][0] if isinstance(args[0], list) else args[0]
+        circuits = args[0] if args else kwargs["circuits"]
+        circuit: QuantumCircuit = (
+            circuits[0] if isinstance(circuits, list) else circuits
+        )
 
         ctx = _current_context.get()
         if ctx is None or not isinstance(ctx, QProvRecord):
@@ -147,7 +152,23 @@ def _patch_qiskit(
         if not silent:
             logger.info("Logging Qiskit transpilation run to MLflow.")
 
-        kwargs["callback"] = callback
+        # Preserve the compiler callback supplied by the caller.
+        # Qiskit accepts callback as either a positional or keyword argument.
+        caller_callback = (
+            args[2] if len(args) > 2 else kwargs.get("callback")
+        )
+
+        if caller_callback is None:
+            combined_callback = callback
+        else:
+            def combined_callback(*callback_args, **callback_kwargs):
+                callback(*callback_args, **callback_kwargs)
+                return caller_callback(*callback_args, **callback_kwargs)
+
+        if len(args) > 2:
+            args = (*args[:2], combined_callback, *args[3:])
+        else:
+            kwargs["callback"] = combined_callback
 
         ctx.compilation.metadata["stages_pass_info"] = process_staged_pass_manager(
             instance
@@ -178,18 +199,13 @@ def _patch_qiskit(
         """Patch the generate_preset_pass_manager function to log the backend
         information to the QProvRecord."""
 
+        # Creating a pass manager must also work outside MLflow.
+        if disable or mlflow.active_run() is None:
+            return original(*args, **kwargs)
+
         logger.info(
             "Qiskit autologging integration is enabled for generate_preset_pass_manager."
         )
-
-        run = mlflow.active_run()
-
-        if run is None:
-            # noqa: E501
-            raise RuntimeError(
-                """No active MLflow run. `generate_preset_pass_manager` must be
-                called within an active MLflow run."""
-            )
 
         ctx = _current_context.get()
 

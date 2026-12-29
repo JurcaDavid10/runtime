@@ -336,10 +336,13 @@ class TestPatchQiskit(unittest.TestCase):
     def test_disabled_pass_manager_skips_provenance(self):
         self.install(disable=True)
         original = Mock()
+        manager = Mock()
         result = self.patches[utils.StagedPassManager, "run"](
-            original, Mock(), "circuit", callback="callback"
+            original, manager, "circuit", callback="callback"
         )
-        original.assert_called_once_with("circuit", callback="callback")
+        original.assert_called_once_with(
+            manager, "circuit", callback="callback"
+        )
         self.assertIs(result, original.return_value)
         self.assertIsNone(self.record.circuit)
 
@@ -375,14 +378,36 @@ class TestPatchQiskit(unittest.TestCase):
         self.log_param.assert_not_called()
         self.assertIsNone(self.record.quantum_computer)
 
-    def test_preset_manager_requires_active_run(self):
+    def test_preset_manager_without_active_run_delegates(self):
         self.active_run.return_value = None
         original = Mock()
-        with self.assertRaisesRegex(RuntimeError, "No active MLflow run"):
-            self.patches[utils.qiskit.transpiler, "generate_preset_pass_manager"](
-                original
-            )
-        original.assert_not_called()
+
+        result = self.patches[
+            utils.qiskit.transpiler, "generate_preset_pass_manager"
+        ](original, optimization_level=0)
+
+        original.assert_called_once_with(optimization_level=0)
+        self.assertIs(result, original.return_value)
+        self.log_param.assert_not_called()
+
+    def test_pass_manager_without_active_run_preserves_callback(self):
+        self.active_run.return_value = None
+
+        manager = Mock()
+        original = Mock()
+        caller_callback = Mock()
+
+        result = self.patches[utils.StagedPassManager, "run"](
+            original, manager, "circuit", callback=caller_callback
+        )
+
+        original.assert_called_once_with(
+            manager, "circuit", callback=caller_callback
+        )
+
+        self.assertIs(result, original.return_value)
+        self.assertIsNone(self.record.circuit)
+        self.assertEqual(self.record.compilation.passes, [])
 
     def test_preset_manager_and_run_exit_reject_invalid_context(self):
         for context in (None, object()):

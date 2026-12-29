@@ -22,7 +22,9 @@ def test_compilations_do_not_accumulate_passes(
         # Use temporary MLflow storage for this test.
         tracking_dir = tmp_path / "mlruns"
         mlflow.set_tracking_uri(tracking_dir.as_uri())
-        mlflow.set_experiment("pass-isolation-test")
+        experiment_id = MlflowClient().create_experiment(
+            "pass-isolation-test"
+        )
 
         autolog()
 
@@ -43,6 +45,7 @@ def test_compilations_do_not_accumulate_passes(
             circuit.cx(1, 2)
 
             with mlflow.start_run(
+                experiment_id=experiment_id,
                 run_name=f"isolation-{run_number}"
             ) as run:
 
@@ -85,4 +88,7 @@ def test_compilations_do_not_accumulate_passes(
         assert recorded_counts[0] == recorded_counts[1]
 
     finally:
-        mlflow.set_tracking_uri(previous_uri)
+        try:
+            autolog(disable=True)
+        finally:
+            mlflow.set_tracking_uri(previous_uri)

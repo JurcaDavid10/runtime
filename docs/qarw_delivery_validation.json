@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "validation_date": "2026-12-29",
+  "project": "QARW",
+  "package_version": "0.3.0",
+  "git_branch": "feature/crypto-resource-profiler",
+  "environment": {
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "python": "3.10.22",
+    "qiskit": "2.1.2",
+    "qiskit_aer": "0.17.2",
+    "mlflow": "3.17.2",
+    "matplotlib": "3.10.9",
+    "numpy": "2.2.6",
+    "pytest": "9.1.1"
+  },
+  "original_checkpoint": {
+    "git_commit": "66c01ef68894a757d372d9a2693c967ff59c234e",
+    "wheel_sha256": "0eed1337cf5bd05aeadc1ee72f79fc8081e254fdb3efe37cf679bbaef15c29de",
+    "collected_tests": 2443,
+    "passed": 1994,
+    "failed": 1,
+    "skipped": 2,
+    "unexecuted": 446,
+    "passed_subtests": 225,
+    "duration_seconds": 5571.57,
+    "regression_log_sha256": "993b381dc336a51f22ed27f5b049ad2628ae24fab5675bd5026e7f4823475049"
+  },
+  "corrected_checkpoint": {
+    "git_commit": "7139c670e498988e1427ae420f99f3622db0d463",
+    "wheel_sha256": "87a6224ce1a975b2f7893140e90e77bce21c82a9e69366f0223b1e6b39f7479b",
+    "collected_tests": 2448,
+    "selected_tests": 761,
+    "passed": 761,
+    "failed": 0,
+    "passed_subtests": 19,
+    "duration_seconds": 102.14,
+    "not_rerun_at_corrected_checkpoint": 1687,
+    "regression_log_sha256": "39a59a0caa304b2b459748cc2dccf5c4e9c7c0f245fbaaa221b3199180f865ad",
+    "selection_sha256": "813835937eb43426b9cdee62935cbeb2f2c9141aab9c99f1c8e2f8639d77ce4c",
+    "full_corrected_suite_executed": false,
+    "development_repeat": {
+      "environment": "development_editable_installation",
+      "selected_tests": 761,
+      "passed": 761,
+      "failed": 0,
+      "passed_subtests": 19,
+      "duration_seconds": 100.62
+    }
+  },
+  "scientific_reproduction": {
+    "workflows": 4,
+    "compiler_configurations": 32,
+    "physical_scenarios": 16,
+    "feasible_physical_scenarios": 12,
+    "infeasible_physical_scenarios": 4,
+    "verified_tables": 24,
+    "verified_rows": 528,
+    "scientific_figures": 24,
+    "planned_mlflow_runs": 56,
+    "duration_seconds": 40.06,
+    "excluded_nondeterministic_fields": [
+      "compilation_wall_time_s",
+      "recorded_pass_time_s"
+    ],
+    "mlflow_publication_performed": false,
+    "logical_profiles": {
+      "generic": {
+        "clifford_count": 17,
+        "logical_qubits": 5,
+        "magic_states": 9,
+        "t_count": 9,
+        "t_depth": 4
+      },
+      "arithmetic_exact_ccx_chain": {
+        "clifford_count": 3588,
+        "logical_qubits": 19,
+        "magic_states": 3010,
+        "t_count": 3010,
+        "t_depth": 1514
+      },
+      "arithmetic_clean_rccx": {
+        "clifford_count": 2568,
+        "logical_qubits": 19,
+        "magic_states": 1990,
+        "t_count": 1990,
+        "t_depth": 1194
+      },
+      "elliptic_curve": {
+        "clifford_count": 371,
+        "logical_qubits": 18,
+        "magic_states": 263,
+        "t_count": 263,
+        "t_depth": 156
+      }
+    }
+  },
+  "historical_integrity": {
+    "verified_files": 915,
+    "verified_bytes": 596554573,
+    "byte_identical": true
+  },
+  "mlflow_publication_verification": {
+    "experiment_id": "901886872282844704",
+    "verified_snapshots": 5,
+    "verified_runs": 66,
+    "verified_metrics": 709,
+    "verified_artifacts": 227,
+    "created_runs": 0,
+    "experiment_run_count_before": 66,
+    "experiment_run_count_after": 66,
+    "cases": [
+      {
+        "case": "historical_reference",
+        "plan_sha256": "c8b573e88c875fdcff18592bce0d1759a8556cc24144a96e80d51b2efb56c72a",
+        "summary_run_id": "aa9390224df04fb090f19b2d9e607ed3",
+        "verified_runs": 10,
+        "verified_metrics": 113,
+        "verified_artifacts": 39,
+        "created_runs": 0
+      },
+      {
+        "case": "generic",
+        "plan_sha256": "23ee0355d8f58a8d27b54bc8f5de5cb73dc72d1c535f267f8ba5a7129e8eb705",
+        "summary_run_id": "39c0e96da0654c17a8a74dab9f2b4a3e",
+        "verified_runs": 14,
+        "verified_metrics": 149,
+        "verified_artifacts": 47,
+        "created_runs": 0
+      },
+      {
+        "case": "arithmetic_exact_ccx_chain",
+        "plan_sha256": "bd7ab8dd660c131b645be265a9fe6a5084cac5f924d6128ef28ee5b148e7c339",
+        "summary_run_id": "45a453a44ddd4a6889462b5c02ded74a",
+        "verified_runs": 14,
+        "verified_metrics": 149,
+        "verified_artifacts": 47,
+        "created_runs": 0
+      },
+      {
+        "case": "arithmetic_clean_rccx",
+        "plan_sha256": "d2085b2cdbeeedfec517eddb906051fda0ea2faedf6eefa001df1a3c0d2a9616",
+        "summary_run_id": "d6910695dc354e2fba79c6094f713516",
+        "verified_runs": 14,
+        "verified_metrics": 149,
+        "verified_artifacts": 47,
+        "created_runs": 0
+      },
+      {
+        "case": "elliptic_curve",
+        "plan_sha256": "ab99336e12fb144686bb558e215af7dce75f088b5c2209b337ffcbb5719f6bc3",
+        "summary_run_id": "2401177af0d9445e8f6d39957d269e7f",
+        "verified_runs": 14,
+        "verified_metrics": 149,
+        "verified_artifacts": 47,
+        "created_runs": 0
+      }
+    ]
+  },
+  "limitations": [
+    "Validation performed on macOS ARM64 with Python 3.10.22.",
+    "Optional Qrisp tests excluded from broad collection.",
+    "Regression coverage spans the original and corrected commits.",
+    "1687 tests were not rerun at the corrected checkpoint.",
+    "One non-blocking OpenTelemetry deprecation warning was observed.",
+    "Regenerated execution identities and timing values may differ.",
+    "Physical resource estimates are conditional model projections.",
+    "Toy ECC examples do not demonstrate attacks on production cryptographic systems."
+  ]
+}

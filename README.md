@@ -65,6 +65,11 @@ arithmetic workloads.
 
 See [QARW Research Case Studies](docs/QARW_CASE_STUDIES.md).
 
+For installation, reproducible research workflows,
+validated dependency constraints and final software
+delivery evidence, see the
+[QARW Final Software Delivery Guide](docs/QARW_FINAL_DELIVERY.md).
+
 ```bash
 qarw --help
 qarw validate --help

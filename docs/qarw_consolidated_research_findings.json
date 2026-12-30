@@ -1,0 +1,1042 @@
+{
+  "schema_version": 1,
+  "project": "QARW",
+  "milestone": "10.1.2",
+  "source_commit": "3bfd99941331251e8d7fa104d3e7b647bba89c1d",
+  "research_baseline_commit": "e8662b89b5884550d4aa9292575c9da040c9cb95",
+  "inventory_sha256": "6cb8c8992bf9b3bb419a937673a3c24e167b9693fc45611ee25a835894586c15",
+  "finding_count": 20,
+  "verified_source_count": 19,
+  "verified_sources": {
+    "benchmark_outputs/compiler_bottlenecks/multiseed_baseline/compiler_comparison.csv": "c6d44116ad055f7d44f17cbdfde9dc22048ca6e35ba6cab5f0770556cfc4b04e",
+    "benchmark_outputs/cryptographic_arithmetic/arithmetic_summary.csv": "55381bab590a3ad1d4022c68d9ec3a751d89c7f86f47aabd03253349595904f6",
+    "benchmark_outputs/cryptographic_inversion/inversion_summary.csv": "135bcc85996bedd59b18e5bf3a6fa3464a7c02090314666d06588b7d3a63c582",
+    "benchmark_outputs/cryptographic_multiplication/multiplication_logical_resources.csv": "5a9b7bf00fef421f5351b25fc1cd17239cab90e306fd481a7b1610f037c18489",
+    "benchmark_outputs/cryptographic_multiplication/multiplication_summary.csv": "a19cf26c8745436314abee9731f2d4ddced53c0516eca79cba851529afba9638",
+    "benchmark_outputs/cryptographic_squaring/squaring_summary.csv": "73e9fff2846e64d082d7568c214240f4d984b3315b0e7c58a622f474a8274ab6",
+    "benchmark_outputs/ecc_complete_addition/full/complete_addition_logical_resources.csv": "311cec8cbf89715720d86b297d31a9c404175d6f8e0a53a0817f1b922e789201",
+    "benchmark_outputs/ecc_complete_addition/full/complete_addition_summary.csv": "2981c6f98426d20b3dec4183b3d62558f4353634fbcde0c209c22b2336a365c8",
+    "benchmark_outputs/ecc_double_scalar_multiplication/comparison_reports/summary_metrics.json": "660595a637220a22aea38b98f832718fd4dbddb101782af94cdfee39a5aeaf1f",
+    "benchmark_outputs/ecc_ecdlp/comparison_reports/summary_metrics.json": "ff6198459a7a4cd20648e0ec9f54bc669f756e1e4af312e58342860cf0e60501",
+    "benchmark_outputs/ecc_ecdlp/physical_resources/comparison_reports/summary_metrics.json": "b74a5fda668207712c1042dd7833b39b1043df9204799b6fc62188f8d463687a",
+    "benchmark_outputs/ecc_parameterized_arithmetic/comparison_reports/summary_metrics.json": "8613c4f855f41098a82ec526fb2a3d618d8c8863fa0be9e755026b0c069a9a02",
+    "benchmark_outputs/ecc_parameterized_complete_addition/construction_comparison/construction_summary.json": "18548da0ff298a3cc61115b670fb060c8616fe9b10c95c05b3d66d53cb4f9f9e",
+    "benchmark_outputs/ecc_parameterized_ecdlp_fourier/comparison_reports/summary_metrics.json": "5a23254c3a5307578f36a2e3d2a8fe8cd35cef1a6b023a7edaf0fa56b5695705",
+    "benchmark_outputs/ecc_parameterized_ecdlp_logical/comparison_reports/summary_metrics.json": "4c38a5607681421bfae2c9205f2944ac402ae5d3076c34cc351171a772a27139",
+    "benchmark_outputs/ecc_parameterized_ecdlp_physical/comparison_reports/factory_choice_summary.json": "72aefb5c36854064716b68985e3cc3d1df0c1b01e34b040a91f01be26e5d6beb",
+    "benchmark_outputs/ecc_parameterized_ecdlp_physical/comparison_reports/summary_metrics.json": "6c9bdbb86cbdec400e8ce1e300e5c9925b4709a0e48713000007a904a6067768",
+    "benchmark_outputs/ecc_scalar_multiplication/comparison_reports/summary_metrics.json": "cc24e8833cd9431a73701fbc477e8c8c2d686639886ff74ce21b319fbd08f811",
+    "benchmark_outputs/hardware_aware/hardware_aware_summary.csv": "d4c76c1d5e0322c3d0da8903c735ae2e28d48cc4a3aba706c2d0ed435c2627fe"
+  },
+  "findings": [
+    {
+      "id": "QARW-F01",
+      "title": "Modular addition",
+      "resource_level": "compiled",
+      "source": {
+        "path": "benchmark_outputs/cryptographic_arithmetic/arithmetic_summary.csv",
+        "sha256": "55381bab590a3ad1d4022c68d9ec3a751d89c7f86f47aabd03253349595904f6",
+        "selection": {
+          "baseline": {
+            "operation": "addition",
+            "architecture": "baseline",
+            "optimization_level": 3
+          },
+          "alternative": {
+            "operation": "addition",
+            "architecture": "optimized_rccx",
+            "optimization_level": 3
+          }
+        }
+      },
+      "context": "Toy field F17; optimization level 3; five seeds.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Circuit qubits",
+          10,
+          13,
+          -30.0
+        ],
+        [
+          "Compiled depth",
+          3307,
+          1664,
+          49.682492
+        ],
+        [
+          "CX count",
+          1794,
+          1050,
+          41.471572
+        ],
+        [
+          "Two-qubit depth",
+          1725,
+          911,
+          47.188406
+        ]
+      ],
+      "interpretation": "The optimized architecture reduces compiled resources while using additional circuit qubits."
+    },
+    {
+      "id": "QARW-F02",
+      "title": "Modular subtraction",
+      "resource_level": "compiled",
+      "source": {
+        "path": "benchmark_outputs/cryptographic_arithmetic/arithmetic_summary.csv",
+        "sha256": "55381bab590a3ad1d4022c68d9ec3a751d89c7f86f47aabd03253349595904f6",
+        "selection": {
+          "baseline": {
+            "operation": "subtraction",
+            "architecture": "baseline",
+            "optimization_level": 3
+          },
+          "alternative": {
+            "operation": "subtraction",
+            "architecture": "optimized_rccx",
+            "optimization_level": 3
+          }
+        }
+      },
+      "context": "Toy field F17; optimization level 3; five seeds.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Circuit qubits",
+          10,
+          13,
+          -30.0
+        ],
+        [
+          "Compiled depth",
+          3035,
+          1645,
+          45.799012
+        ],
+        [
+          "CX count",
+          1764,
+          1050,
+          40.47619
+        ],
+        [
+          "Two-qubit depth",
+          1567,
+          894,
+          42.948309
+        ]
+      ],
+      "interpretation": "The optimized architecture reduces compiled resources while using additional circuit qubits."
+    },
+    {
+      "id": "QARW-F03",
+      "title": "Modular multiplication",
+      "resource_level": "compiled",
+      "source": {
+        "path": "benchmark_outputs/cryptographic_multiplication/multiplication_summary.csv",
+        "sha256": "a19cf26c8745436314abee9731f2d4ddced53c0516eca79cba851529afba9638",
+        "selection": {
+          "baseline": {
+            "architecture": "baseline",
+            "optimization_level": 3
+          },
+          "alternative": {
+            "architecture": "optimized_rccx",
+            "optimization_level": 3
+          }
+        }
+      },
+      "context": "Toy field F17; optimization level 3; five seeds.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Circuit qubits",
+          20,
+          23,
+          -15.0
+        ],
+        [
+          "Compiled depth",
+          34479,
+          25065,
+          27.303576
+        ],
+        [
+          "CX count",
+          18445,
+          14194,
+          23.046896
+        ],
+        [
+          "Two-qubit depth",
+          17983,
+          13300,
+          26.041261
+        ]
+      ],
+      "interpretation": "Arithmetic-level architecture improvements depend on the workload."
+    },
+    {
+      "id": "QARW-F04",
+      "title": "Dedicated modular squaring",
+      "resource_level": "compiled",
+      "source": {
+        "path": "benchmark_outputs/cryptographic_squaring/squaring_summary.csv",
+        "sha256": "73e9fff2846e64d082d7568c214240f4d984b3315b0e7c58a622f474a8274ab6",
+        "selection": {
+          "baseline": {
+            "architecture": "multiplier_rccx",
+            "optimization_level": 3
+          },
+          "alternative": {
+            "architecture": "dedicated_rccx",
+            "optimization_level": 3
+          }
+        }
+      },
+      "context": "F17; multiplier-based versus dedicated lookup squaring; matched RCCX variant and level 3.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Circuit qubits",
+          23,
+          18,
+          21.73913
+        ],
+        [
+          "Compiled depth",
+          26110,
+          4174,
+          84.013788
+        ],
+        [
+          "CX count",
+          14712,
+          2394,
+          83.727569
+        ],
+        [
+          "Two-qubit depth",
+          13830,
+          2213,
+          83.998554
+        ]
+      ],
+      "interpretation": "The dedicated toy-field implementation reduces depth, CX count and circuit qubits. The result does not establish large-field scalability."
+    },
+    {
+      "id": "QARW-F05",
+      "title": "Dedicated modular inversion",
+      "resource_level": "compiled",
+      "source": {
+        "path": "benchmark_outputs/cryptographic_inversion/inversion_summary.csv",
+        "sha256": "135bcc85996bedd59b18e5bf3a6fa3464a7c02090314666d06588b7d3a63c582",
+        "selection": {
+          "baseline": {
+            "architecture": "arithmetic_baseline",
+            "optimization_level": 3
+          },
+          "alternative": {
+            "architecture": "dedicated_baseline",
+            "optimization_level": 3
+          }
+        }
+      },
+      "context": "F17; arithmetic exponentiation versus dedicated reversible lookup; baseline variants at level 3.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Circuit qubits",
+          35,
+          15,
+          57.142857
+        ],
+        [
+          "Compiled depth",
+          142656,
+          6295,
+          95.587287
+        ],
+        [
+          "CX count",
+          77064,
+          3365,
+          95.633499
+        ],
+        [
+          "Two-qubit depth",
+          74117,
+          3277,
+          95.578612
+        ]
+      ],
+      "interpretation": "The dedicated lookup has substantially smaller resources for this small field. No asymptotic advantage is claimed."
+    },
+    {
+      "id": "QARW-F06",
+      "title": "Multiplication under a matched logical decomposition",
+      "resource_level": "logical",
+      "source": {
+        "path": "benchmark_outputs/cryptographic_multiplication/multiplication_logical_resources.csv",
+        "sha256": "5a9b7bf00fef421f5351b25fc1cd17239cab90e306fd481a7b1610f037c18489",
+        "selection": {
+          "baseline": {
+            "architecture": "baseline",
+            "mcx_policy": "rccx_chain"
+          },
+          "alternative": {
+            "architecture": "optimized_rccx",
+            "mcx_policy": "rccx_chain"
+          }
+        }
+      },
+      "context": "F17; exact recursive gate definitions; matched RCCX-chain lowering policy.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Logical qubits",
+          23,
+          25,
+          -8.695652
+        ],
+        [
+          "T-count",
+          17006,
+          17006,
+          0.0
+        ],
+        [
+          "T-depth",
+          10622,
+          10606,
+          0.150631
+        ]
+      ],
+      "interpretation": "Compiled gate improvements do not necessarily translate into T-count reductions."
+    },
+    {
+      "id": "QARW-F07",
+      "title": "Hardware-aware architecture comparison",
+      "resource_level": "compiled",
+      "source": {
+        "path": "benchmark_outputs/hardware_aware/hardware_aware_summary.csv",
+        "sha256": "d4c76c1d5e0322c3d0da8903c735ae2e28d48cc4a3aba706c2d0ed435c2627fe",
+        "selection": {
+          "group_by": "topology",
+          "metric": "cx_count_mean"
+        }
+      },
+      "context": "Matched topology; five runs per architecture.",
+      "columns": [
+        "Topology",
+        "Baseline CX",
+        "Optimized CX",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "grid_4x4",
+          3314.4,
+          2305,
+          30.454984
+        ],
+        [
+          "heavy_hex_19",
+          4576.6,
+          2532.4,
+          44.666346
+        ],
+        [
+          "linear_16",
+          5100.2,
+          3088.2,
+          39.449433
+        ],
+        [
+          "unrestricted",
+          1824,
+          1050,
+          42.434211
+        ]
+      ],
+      "interpretation": "Connectivity changes compilation overhead. The optimized architecture retains an absolute CX-count advantage across the tested topologies."
+    },
+    {
+      "id": "QARW-F08",
+      "title": "Compiler bottleneck changes",
+      "resource_level": "compiler_profiling",
+      "source": {
+        "path": "benchmark_outputs/compiler_bottlenecks/multiseed_baseline/compiler_comparison.csv",
+        "sha256": "c6d44116ad055f7d44f17cbdfde9dc22048ca6e35ba6cab5f0770556cfc4b04e",
+        "selection": {
+          "group_by": [
+            "topology",
+            "basis"
+          ]
+        }
+      },
+      "context": "Baseline circuit; 30 profiling runs across two connectivity configurations and three gate bases.",
+      "columns": [
+        "Topology",
+        "Basis",
+        "Runs",
+        "Mean depth",
+        "Slowest pass",
+        "Dominant stage"
+      ],
+      "rows": [
+        [
+          "linear_16",
+          "CX",
+          5,
+          6028,
+          "SabreLayout: 5",
+          "layout: 5"
+        ],
+        [
+          "linear_16",
+          "CZ",
+          5,
+          7876.8,
+          "SabreLayout: 5",
+          "layout: 5"
+        ],
+        [
+          "linear_16",
+          "ECR",
+          5,
+          8280.2,
+          "SabreLayout: 5",
+          "layout: 5"
+        ],
+        [
+          "unrestricted",
+          "CX",
+          5,
+          3375,
+          "MinimumPoint: 5",
+          "optimization: 5"
+        ],
+        [
+          "unrestricted",
+          "CZ",
+          5,
+          3375,
+          "MinimumPoint: 5",
+          "optimization: 5"
+        ],
+        [
+          "unrestricted",
+          "ECR",
+          5,
+          3519,
+          "MinimumPoint: 5",
+          "optimization: 5"
+        ]
+      ],
+      "interpretation": "Optimization dominates the unrestricted cases, whereas layout dominates the linear-topology cases. Circuit metrics alone do not reveal these bottlenecks."
+    },
+    {
+      "id": "QARW-F09",
+      "title": "Complete elliptic-curve point addition",
+      "resource_level": "compiled",
+      "source": {
+        "path": "benchmark_outputs/ecc_complete_addition/full/complete_addition_summary.csv",
+        "sha256": "2981c6f98426d20b3dec4183b3d62558f4353634fbcde0c209c22b2336a365c8",
+        "selection": {
+          "baseline": {
+            "architecture": "baseline",
+            "optimization_level": 3
+          },
+          "alternative": {
+            "architecture": "optimized_rccx",
+            "optimization_level": 3
+          }
+        }
+      },
+      "context": "Toy curve over F17; level 3; five seeds.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Circuit qubits",
+          74,
+          77,
+          -4.054054
+        ],
+        [
+          "Compiled depth",
+          1192484,
+          790362,
+          33.721375
+        ],
+        [
+          "CX count",
+          652982,
+          477056,
+          26.941937
+        ],
+        [
+          "Two-qubit depth",
+          618492,
+          419713,
+          32.1393
+        ]
+      ],
+      "interpretation": "Arithmetic optimization benefits propagate to complete point addition under the tested compiler settings."
+    },
+    {
+      "id": "QARW-F10",
+      "title": "Complete point addition with matched lowering",
+      "resource_level": "logical",
+      "source": {
+        "path": "benchmark_outputs/ecc_complete_addition/full/complete_addition_logical_resources.csv",
+        "sha256": "311cec8cbf89715720d86b297d31a9c404175d6f8e0a53a0817f1b922e789201",
+        "selection": {
+          "baseline": {
+            "architecture": "baseline",
+            "mcx_policy": "rccx_chain"
+          },
+          "alternative": {
+            "architecture": "optimized_rccx",
+            "mcx_policy": "rccx_chain"
+          }
+        }
+      },
+      "context": "Matched RCCX-chain lowering of complete point addition.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "Logical qubits",
+          77,
+          80,
+          -3.896104
+        ],
+        [
+          "T-count",
+          607628,
+          607628,
+          0.0
+        ],
+        [
+          "T-depth",
+          376267,
+          363622,
+          3.360645
+        ]
+      ],
+      "interpretation": "The T-count is identical despite different compiled depth, logical width and T-depth."
+    },
+    {
+      "id": "QARW-F11",
+      "title": "Scalar multiplication coverage",
+      "resource_level": "benchmark_coverage",
+      "source": {
+        "path": "benchmark_outputs/ecc_scalar_multiplication/comparison_reports/summary_metrics.json",
+        "sha256": "cc24e8833cd9431a73701fbc477e8c8c2d686639886ff74ce21b319fbd08f811",
+        "selection": {
+          "field": "coverage"
+        }
+      },
+      "context": "Fixed toy curve; documented classical memory guards and benchmark execution policies.",
+      "columns": [
+        "Stage",
+        "Planned",
+        "Measured",
+        "Coverage (%)"
+      ],
+      "rows": [
+        [
+          "construction",
+          10,
+          10,
+          100.0
+        ],
+        [
+          "compiler",
+          20,
+          16,
+          80.0
+        ],
+        [
+          "logical",
+          20,
+          20,
+          100.0
+        ]
+      ],
+      "interpretation": "Compilation becomes increasingly constrained. Missing compiler configurations are not treated as measured results."
+    },
+    {
+      "id": "QARW-F12",
+      "title": "Double-scalar multiplication coverage",
+      "resource_level": "benchmark_coverage",
+      "source": {
+        "path": "benchmark_outputs/ecc_double_scalar_multiplication/comparison_reports/summary_metrics.json",
+        "sha256": "660595a637220a22aea38b98f832718fd4dbddb101782af94cdfee39a5aeaf1f",
+        "selection": {
+          "field": "coverage"
+        }
+      },
+      "context": "Fixed toy curve; documented classical memory guards and benchmark execution policies.",
+      "columns": [
+        "Stage",
+        "Planned",
+        "Measured",
+        "Coverage (%)"
+      ],
+      "rows": [
+        [
+          "construction",
+          10,
+          10,
+          100.0
+        ],
+        [
+          "compiler",
+          20,
+          6,
+          30.0
+        ],
+        [
+          "logical",
+          20,
+          20,
+          100.0
+        ]
+      ],
+      "interpretation": "Compilation becomes increasingly constrained. Missing compiler configurations are not treated as measured results."
+    },
+    {
+      "id": "QARW-F13",
+      "title": "Full-width toy ECDLP logical comparison",
+      "resource_level": "logical",
+      "source": {
+        "path": "benchmark_outputs/ecc_ecdlp/comparison_reports/summary_metrics.json",
+        "sha256": "ff6198459a7a4cd20648e0ec9f54bc669f756e1e4af312e58342860cf0e60501",
+        "selection": {
+          "epsilon_per_rotation": 0.001,
+          "baseline_policy": "ccx_chain",
+          "alternative_policy": "rccx_chain"
+        }
+      },
+      "context": "F17 toy curve; full-width registers; combined architecture and lowering-policy comparison.",
+      "columns": [
+        "Metric",
+        "Baseline",
+        "Alternative",
+        "Reduction (%)"
+      ],
+      "rows": [
+        [
+          "logical_qubits",
+          87,
+          90,
+          -3.448276
+        ],
+        [
+          "t_count",
+          18510714,
+          12268794,
+          33.720579
+        ],
+        [
+          "t_depth_lower_bound",
+          9428150,
+          7284130,
+          22.740622
+        ],
+        [
+          "t_depth_upper_bound",
+          9457862,
+          7313842,
+          22.669183
+        ],
+        [
+          "clifford_count",
+          23376231,
+          17134311,
+          26.701995
+        ]
+      ],
+      "interpretation": "Combined architecture and decomposition choices reduce estimated T-count and T-depth bounds, with an increase in logical qubits."
+    },
+    {
+      "id": "QARW-F14",
+      "title": "Parameterized complete-addition composition",
+      "resource_level": "source_resource_accounting",
+      "source": {
+        "path": "benchmark_outputs/ecc_parameterized_complete_addition/construction_comparison/construction_summary.json",
+        "sha256": "18548da0ff298a3cc61115b670fb060c8616fe9b10c95c05b3d66d53cb4f9f9e",
+        "selection": {
+          "field": "construction_summary"
+        }
+      },
+      "context": "Separate compact-construction verification and composition comparison results.",
+      "columns": [
+        "Metric",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Compact workers completed",
+          20
+        ],
+        [
+          "Composition comparisons",
+          20
+        ],
+        [
+          "Verified identical records",
+          17
+        ],
+        [
+          "Qubit savings range",
+          [
+            7,
+            19
+          ]
+        ],
+        [
+          "Source operation reduction range (%)",
+          [
+            49.42258,
+            49.996193
+          ]
+        ]
+      ],
+      "interpretation": "Compact construction supports bounded resource accounting. Source-level counts are not compiled or physical resource measurements."
+    },
+    {
+      "id": "QARW-F15",
+      "title": "Fourier register-width recovery trade-off",
+      "resource_level": "ideal_reference_and_source_resources",
+      "source": {
+        "path": "benchmark_outputs/ecc_parameterized_ecdlp_fourier/comparison_reports/summary_metrics.json",
+        "sha256": "5a23254c3a5307578f36a2e3d2a8fe8cd35cef1a6b023a7edaf0fa56b5695705",
+        "selection": {
+          "field": "best_expected_cost_tradeoff"
+        }
+      },
+      "context": "Selected toy case toy_p251_a2_b34; ideal reference probabilities and modeled source costs.",
+      "columns": [
+        "Metric",
+        "Full width",
+        "Extended width"
+      ],
+      "rows": [
+        [
+          "Qubits",
+          222,
+          224
+        ],
+        [
+          "Verified probability",
+          0.6388829708608934,
+          0.8118910606501332
+        ],
+        [
+          "Source operations per run",
+          11152265,
+          12546295
+        ],
+        [
+          "Modeled shots at 99% confidence",
+          5,
+          3
+        ],
+        [
+          "Modeled source operations at 99% confidence",
+          55761325,
+          37638885
+        ]
+      ],
+      "interpretation": "Increasing per-run resource cost can reduce modeled aggregate cost under a fixed recovery objective. This is a selected scenario, not a universal result."
+    },
+    {
+      "id": "QARW-F16",
+      "title": "Parameterized arithmetic resource coverage",
+      "resource_level": "logical",
+      "source": {
+        "path": "benchmark_outputs/ecc_parameterized_arithmetic/comparison_reports/summary_metrics.json",
+        "sha256": "8613c4f855f41098a82ec526fb2a3d618d8c8863fa0be9e755026b0c069a9a02",
+        "selection": {
+          "fields": [
+            "source_configurations",
+            "logical_configurations"
+          ]
+        }
+      },
+      "context": "Parameterized toy-field arithmetic dataset.",
+      "columns": [
+        "Metric",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Source configurations",
+          90
+        ],
+        [
+          "Logical configurations",
+          180
+        ],
+        [
+          "Matched RCCX-chain architecture comparisons",
+          45
+        ],
+        [
+          "Matched comparisons with equal T-count",
+          45
+        ]
+      ],
+      "interpretation": "Equal T-counts under matched lowering demonstrate that architecture and decomposition must be analyzed jointly."
+    },
+    {
+      "id": "QARW-F17",
+      "title": "Parameterized ECDLP logical coverage",
+      "resource_level": "logical",
+      "source": {
+        "path": "benchmark_outputs/ecc_parameterized_ecdlp_logical/comparison_reports/summary_metrics.json",
+        "sha256": "4c38a5607681421bfae2c9205f2944ac402ae5d3076c34cc351171a772a27139",
+        "selection": {
+          "fields": [
+            "logical_configuration_count",
+            "moduli",
+            "dataset_counts"
+          ]
+        }
+      },
+      "context": "Parameterized toy prime-field ECDLP studies.",
+      "columns": [
+        "Metric",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Logical configurations",
+          4128
+        ],
+        [
+          "Field moduli",
+          [
+            5,
+            7,
+            11,
+            17,
+            31,
+            61,
+            127,
+            251,
+            257
+          ]
+        ],
+        [
+          "Matched comparisons",
+          8256
+        ]
+      ],
+      "interpretation": "The dataset enables controlled comparisons across toy field sizes, architectures and synthesis policies. It does not establish production-size resource scaling."
+    },
+    {
+      "id": "QARW-F18",
+      "title": "Surface-code cycle-time sensitivity",
+      "resource_level": "conditional_physical_projection",
+      "source": {
+        "path": "benchmark_outputs/ecc_ecdlp/physical_resources/comparison_reports/summary_metrics.json",
+        "sha256": "b74a5fda668207712c1042dd7833b39b1043df9204799b6fc62188f8d463687a",
+        "selection": {
+          "architecture": "baseline",
+          "cycle_times_us": [
+            0.1,
+            10.0
+          ]
+        }
+      },
+      "context": "Matched baseline cycle-time scenarios on the F17 toy curve; epsilon per rotation 0.001.",
+      "columns": [
+        "Metric",
+        "Fast cycle",
+        "Slow cycle"
+      ],
+      "rows": [
+        [
+          "Cycle time (microseconds)",
+          0.1,
+          10.0
+        ],
+        [
+          "Code distance",
+          25,
+          25
+        ],
+        [
+          "Physical qubits",
+          277278,
+          277278
+        ],
+        [
+          "Modeled serial runtime (seconds)",
+          231.978535,
+          23197.853499999997
+        ]
+      ],
+      "interpretation": "Hardware timing assumptions change conditional runtime projections, without necessarily changing physical-qubit requirements."
+    },
+    {
+      "id": "QARW-F19",
+      "title": "Physical-recovery scenario classification",
+      "resource_level": "conditional_physical_projection",
+      "source": {
+        "path": "benchmark_outputs/ecc_parameterized_ecdlp_physical/comparison_reports/summary_metrics.json",
+        "sha256": "6c9bdbb86cbdec400e8ce1e300e5c9925b4709a0e48713000007a904a6067768",
+        "selection": {
+          "field": "recovery_status_counts"
+        }
+      },
+      "context": "Model-dependent integrated physical-recovery scenarios.",
+      "columns": [
+        "Status",
+        "Configurations",
+        "Share (%)"
+      ],
+      "rows": [
+        [
+          "CERTIFIED",
+          24004,
+          68.787254
+        ],
+        [
+          "NO_LOGICAL_CERTIFICATE",
+          1910,
+          5.473407
+        ],
+        [
+          "PHYSICALLY_INFEASIBLE",
+          8982,
+          25.73934
+        ]
+      ],
+      "interpretation": "Certification and feasibility statuses describe the modeled assumptions, not demonstrated quantum hardware feasibility."
+    },
+    {
+      "id": "QARW-F20",
+      "title": "Objective-dependent magic-state factory choices",
+      "resource_level": "conditional_physical_projection",
+      "source": {
+        "path": "benchmark_outputs/ecc_parameterized_ecdlp_physical/comparison_reports/factory_choice_summary.json",
+        "sha256": "72aefb5c36854064716b68985e3cc3d1df0c1b01e34b040a91f01be26e5d6beb",
+        "selection": {
+          "field": "all_summary_records"
+        }
+      },
+      "context": "Factory choices among the tested modeled configurations.",
+      "columns": [
+        "Objective",
+        "Selected factory counts",
+        "Configurations"
+      ],
+      "rows": [
+        [
+          "physical_qubit_seconds_99_percent_upper_bound",
+          [
+            8
+          ],
+          240
+        ],
+        [
+          "physical_qubit_seconds_99_percent_upper_bound",
+          [
+            16
+          ],
+          192
+        ],
+        [
+          "physical_runtime_s_99_percent_upper_bound",
+          [
+            16
+          ],
+          6
+        ],
+        [
+          "physical_runtime_s_99_percent_upper_bound",
+          [
+            32
+          ],
+          426
+        ],
+        [
+          "total_physical_qubits",
+          [
+            1
+          ],
+          252
+        ],
+        [
+          "total_physical_qubits",
+          [
+            2
+          ],
+          120
+        ],
+        [
+          "total_physical_qubits",
+          [
+            4
+          ],
+          60
+        ]
+      ],
+      "interpretation": "Factory selection depends on the objective. Minimum qubits, runtime and physical qubit-seconds need not select the same configuration."
+    }
+  ],
+  "limitations": [
+    "Results are representative selections, not an exhaustive republication of all historical benchmark results.",
+    "Source counts, compiled circuit metrics, logical estimates and physical projections have different semantics.",
+    "A positive resource reduction means fewer resources. A negative reduction means an increase.",
+    "Specialized lookup results over small fields do not establish large-field asymptotic advantages.",
+    "Compiler coverage limitations and memory-guard aborts must not be treated as successful measurements.",
+    "Conditional sampling and recovery models do not demonstrate execution on real quantum hardware.",
+    "Physical projections depend on error-correction, hardware timing, factory and error-budget assumptions."
+  ]
+}

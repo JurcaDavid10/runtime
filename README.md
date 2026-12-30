@@ -28,66 +28,211 @@ pip install "q8s.runtime[qiskit,qrisp,ucc]"
 
 ## Unified QARW profiling and resource estimation
 
-The QARW research extension provides a reusable Python
-API and command-line interface for profiling supported
-Qiskit quantum circuits, performing multi-configuration
-studies and estimating logical and conditional physical
-resources.
+QARW is a reusable quantum circuit and compiler resource
+analysis workflow developed as a research extension of the
+[Qubernetes runtime](https://github.com/qubernetes-dev/runtime).
 
-From the development repository, install the required
-optional integrations:
+It helps researchers investigate how circuit construction,
+compiler configurations, hardware connectivity, logical
+decomposition policies and physical modeling assumptions
+influence quantum resource requirements.
 
-```bash
-python -m pip install -e ".[qiskit,matplotlib]"
-```
+QARW combines a general-purpose analysis framework with
+specialized reversible cryptographic workloads and verified
+scientific research evidence.
 
-The command-line interface provides:
+### What QARW provides
 
-- Quantum circuit input through OpenQASM 2 and QPY.
+- Analysis of compatible user-provided Qiskit quantum circuits.
+- OpenQASM 2 and trusted QPY circuit input.
 - Validated JSON workflow configurations.
-- Single-circuit compiler profiling.
-- Topology-aware multi-configuration studies.
-- Controlled multi-seed comparisons.
+- Single-configuration compiler profiling.
+- Controlled multi-configuration and multi-seed studies.
+- Hardware-aware compilation and compiler bottleneck analysis.
 - Logical Clifford+T resource estimation.
 - Conditional physical surface-code resource estimation.
-- Standalone and combined resource estimation workflows.
-- Structured JSON results and compiler provenance.
+- Structured resource comparisons and provenance.
+- Verified scientific reports, CSV and JSON artifacts,
+  and automatically generated scientific figures.
+- Deterministic MLflow publication planning, publication
+  and verification.
 
-The scientific reporting workflow also provides verified
-JSON and CSV research artifacts, publication-quality
-figures, deterministic report manifests and explicit,
-idempotent MLflow publication.
+The specialized research workloads include modular arithmetic,
+elliptic-curve arithmetic, scalar multiplication,
+toy elliptic-curve discrete logarithm circuits and
+fault-tolerant resource estimation.
 
-Reproducible end-to-end research case studies demonstrate
-the unified workflow for generic quantum circuits,
-reversible modular arithmetic and toy elliptic-curve
-arithmetic workloads.
+### Getting started
 
-See [QARW Research Case Studies](docs/QARW_CASE_STUDIES.md).
+The QARW research implementation is maintained on the
+`feature/crypto-resource-profiler` branch of the
+[development repository](https://github.com/JurcaDavid10/runtime).
 
-For installation, reproducible research workflows,
-validated dependency constraints and final software
-delivery evidence, see the
-[QARW Final Software Delivery Guide](docs/QARW_FINAL_DELIVERY.md).
+The following installation follows the dependency configuration
+used by the independently validated quick-start workflow:
 
 ```bash
+git clone --branch feature/crypto-resource-profiler --single-branch https://github.com/JurcaDavid10/runtime.git
+cd runtime
+
+python3.10 -m venv .venv
+source .venv/bin/activate
+
+python -m pip install ".[qiskit,matplotlib]" "qiskit==2.1.2"
+python -m pip check
+
+qarw --version
 qarw --help
-qarw validate --help
-qarw profile --help
-qarw study --help
-qarw resources --help
-qarw report --help
-qarw verify-report --help
-qarw mlflow --help
 ```
 
-See the documentation for usage, configuration schemas
-and methodological limitations:
+The current implementation uses the inherited runtime package
+version `0.3.0`.
 
-- [Unified QARW profiling API](docs/QARW_UNIFIED_PROFILING.md)
-- [QARW command-line interface](docs/QARW_CLI.md)
-- [Unified resource estimation](docs/QARW_UNIFIED_RESOURCES.md)
-- [Scientific reporting and verified MLflow publication](docs/QARW_REPORTING_MLFLOW.md)
+For the validated installation environment, complete execution
+instructions and troubleshooting, see the
+[QARW Quick-start Guide](docs/QARW_QUICKSTART.md).
+
+### Command-line interface
+
+| Command | Purpose |
+| --- | --- |
+| `qarw validate` | Validate a circuit and workflow request |
+| `qarw profile` | Profile a single compilation configuration |
+| `qarw study` | Execute a controlled multi-configuration study |
+| `qarw resources` | Estimate logical and conditional physical resources |
+| `qarw report` | Generate a verified scientific report and figures |
+| `qarw verify-report` | Verify an existing scientific report |
+| `qarw mlflow` | Plan, publish or verify an MLflow research snapshot |
+
+Each command provides its own `--help` interface.
+
+See the [QARW CLI Reference](docs/QARW_CLI.md) for
+supported configuration schemas and command options.
+
+### Example: analyzing a generic quantum circuit
+
+The repository includes a general-purpose example that executes
+a combined compiler and resource estimation study.
+
+```bash
+qarw study \
+    --circuit examples/qarw_case_studies/generic_circuit/workload.qasm \
+    --config examples/qarw_case_studies/generic_circuit/study.json \
+    --output qarw-generic-study.json
+```
+
+The output filename must not already exist.
+
+The validated example evaluates eight compiler configurations,
+one logical resource profile and four physical modeling scenarios.
+
+Its subsequent reporting workflow produces structured scientific
+tables and six figures. An offline MLflow publication plan can
+also be generated without connecting to a tracking server.
+
+See the
+[Results Interpretation Guide](docs/QARW_RESULTS_INTERPRETATION.md)
+for the numerical results, scientific figures and their interpretation.
+
+Additional reproducible workloads are described in the
+[QARW Research Case Studies](docs/QARW_CASE_STUDIES.md).
+
+### Representative scientific findings
+
+QARW preserves research evidence across 25 benchmark families.
+The consolidated research documentation identifies 20 representative
+scientific findings supported by verified source artifacts.
+
+| Research comparison | Representative result |
+| --- | --- |
+| Optimized modular addition over F17 | Compiled depth reduced from 3,307 to 1,664 (49.68%) |
+| Optimized modular addition over F17 | CX count reduced from 1,794 to 1,050 (41.47%) |
+| Dedicated modular squaring over F17 | Compiled depth reduced from 26,110 to 4,174 (84.01%) |
+| Modular multiplication under matched logical lowering | Both architectures require 17,006 T gates despite differences in compiled resources |
+
+The modular addition comparison uses optimization level 3
+and five transpiler seeds. Its optimized architecture increases
+circuit width from 10 to 13 qubits.
+
+The squaring comparison concerns a dedicated small-field
+lookup implementation with matched RCCX variants at
+optimization level 3. It does not establish large-field
+scalability.
+
+These findings demonstrate that resource improvements depend
+on the workload, comparison conditions and selected resource
+metric. Lower compiled gate counts do not necessarily imply
+lower logical or physical resource requirements.
+
+See the
+[Consolidated Research Findings](docs/QARW_CONSOLIDATED_RESEARCH_FINDINGS.md)
+for the full numerical evidence and comparison conditions.
+
+### Scope and limitations
+
+QARW is a resource analysis workflow rather than a universal
+quantum optimizer or a physical quantum execution platform.
+
+The current implementation does not establish:
+
+- Compatibility with arbitrary quantum circuit operations.
+- Support for every quantum circuit format.
+- Automatic optimization of arbitrary algorithms.
+- Unrestricted scalability under limited classical memory.
+- Production-scale elliptic-curve discrete logarithm feasibility.
+- Actual quantum hardware execution performance.
+- Universal superiority of a particular circuit architecture.
+
+Physical resource estimates are conditional model projections,
+not measured results from fault-tolerant quantum hardware.
+
+See
+[Limitations and Threats to Validity](docs/QARW_LIMITATIONS_AND_VALIDITY.md)
+for the scientific and implementation boundaries.
+
+### Documentation
+
+#### Start here
+
+| Document | Purpose |
+| --- | --- |
+| [Quick-start Guide](docs/QARW_QUICKSTART.md) | Installation and a tested end-to-end workflow |
+| [Capabilities](docs/QARW_CAPABILITIES.md) | Supported analysis workflows and input requirements |
+| [Results Interpretation](docs/QARW_RESULTS_INTERPRETATION.md) | Understanding generated metrics, comparisons and figures |
+| [Research Case Studies](docs/QARW_CASE_STUDIES.md) | Reproducible generic and cryptographic examples |
+
+#### Technical documentation
+
+| Document | Purpose |
+| --- | --- |
+| [Project Architecture](docs/QARW_ARCHITECTURE.md) | Software components and their relationships |
+| [CLI Reference](docs/QARW_CLI.md) | Command usage and configuration |
+| [Unified Profiling API](docs/QARW_UNIFIED_PROFILING.md) | Compiler profiling and controlled studies |
+| [Unified Resource Estimation](docs/QARW_UNIFIED_RESOURCES.md) | Logical and physical resource estimation |
+| [Reporting and MLflow](docs/QARW_REPORTING_MLFLOW.md) | Scientific reports and verified experiment publication |
+
+#### Scientific documentation
+
+| Document | Purpose |
+| --- | --- |
+| [Research Inventory](docs/QARW_RESEARCH_INVENTORY.md) | Historical benchmark evidence and integrity indexing |
+| [Consolidated Research Findings](docs/QARW_CONSOLIDATED_RESEARCH_FINDINGS.md) | Verified numerical findings and trade-offs |
+| [Scientific Contributions](docs/QARW_SCIENTIFIC_CONTRIBUTIONS.md) | Research contributions and literature positioning |
+| [Limitations and Threats to Validity](docs/QARW_LIMITATIONS_AND_VALIDITY.md) | Scientific interpretation boundaries |
+| [Scientific Conclusions](docs/QARW_SCIENTIFIC_CONCLUSIONS.md) | Consolidated conclusions from the research |
+| [Parameterized ECDLP Results](docs/PARAMETERIZED_ECDLP_RESEARCH_RESULTS.md) | Parameterized cryptographic resource analysis |
+| [ECDLP Literature Benchmarking](docs/ECDLP_LITERATURE_BENCHMARKING.md) | Literature evidence and methodological comparability |
+
+#### Software delivery
+
+The
+[QARW Final Software Delivery Guide](docs/QARW_FINAL_DELIVERY.md)
+documents the validated software distribution, reproducibility
+methodology, dependency environment, regression testing,
+historical research integrity and MLflow verification.
+
+The current QARW delivery constitutes a documented and validated
+standalone research software checkpoint within its stated scope.
 
 ## Integrations
 

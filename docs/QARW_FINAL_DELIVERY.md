@@ -663,3 +663,56 @@ computing research projects.
 
 Such extensions remain separate from the acceptance of the
 current QARW academic delivery.
+
+## 20. Final academic delivery verification
+
+The final QARW repository and research evidence audit
+completed successfully on 30 December 2026.
+
+Audited checkpoint:
+
+`dd8c297da8727cefb45790d20a7ab6cde3066c6d`
+
+| Verification component | Result |
+| --- | ---: |
+| Historical research artifacts verified | 915 |
+| Benchmark families preserved | 25 |
+| Historical evidence bytes verified | 596,554,573 |
+| Original Git blob matches | 915 |
+| SHA-256 inventory digest matches | 915 |
+| Previous scientific validation records verified | 4 |
+| Original scientific figures verified | 6 |
+| Principal documentation files audited | 18 |
+| Local documentation links resolved | 296/296 |
+| Public Python API exports verified | 53 |
+| CLI commands verified | 7 |
+| CLI option references verified | 28 |
+| Non-documentation differences from research baseline | 0 |
+| Documentation audit issues | 0 |
+
+The installed package reported version `0.3.0`, and
+the dependency inspection reported no broken requirements.
+
+The historical artifact verification established original
+path-associated Git blob identity and SHA-256 digest
+coverage in the research inventory.
+
+The final audit did not repeat the historical scientific
+experiments, regression suite or MLflow publication
+operations. Their previously validated evidence was preserved.
+
+External URLs and GitHub-specific rendering were not
+exhaustively independently verified by the final audit.
+
+The complete audit results are preserved in the
+[finalization validation record](qarw_finalization_validation.json).
+
+The subsequent delivery checkpoint preserves the audited
+implementation and adds the final audit record and this
+concluding documentation section.
+
+This concludes the standalone QARW academic delivery
+within the documented implementation and scientific scope.
+
+The project remains available for continued research,
+additional functionality and future dissertation development.

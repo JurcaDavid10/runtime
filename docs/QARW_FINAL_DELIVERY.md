@@ -2,6 +2,14 @@
 
 Validated on 29 December 2026.
 
+Research and documentation consolidation updated on
+30 December 2026.
+
+Sections 1–14 preserve the original software delivery audit.
+Sections 15 onward describe the subsequent research
+consolidation, independent quick-start validation and
+documentation finalization for the standalone QARW project.
+
 ## 1. Project overview
 
 QARW is a quantum circuit and compiler resource analysis
@@ -437,3 +445,221 @@ evidence and model-dependent research conclusions.
 
 Milestone 9.7 closes the software development and delivery
 audit within the documented validation scope.
+
+## 15. Research and documentation consolidation
+
+Following the original software delivery audit, QARW underwent
+a documentation and scientific evidence consolidation phase.
+
+This phase did not introduce new circuit implementations,
+modify the resource estimation methodology or replace the
+historical scientific benchmark results.
+
+The validated research baseline is:
+
+`e8662b89b5884550d4aa9292575c9da040c9cb95`
+
+The documentation consolidation organizes the existing
+implementation and evidence into a coherent research
+software delivery.
+
+| Consolidation component | Verified coverage |
+| --- | ---: |
+| Historical benchmark families | 25 |
+| Indexed historical research artifacts | 915 |
+| Readable benchmark JSON manifests | 79 |
+| Consolidated representative findings | 20 |
+| Verified sources for consolidated findings | 19 |
+| Documented scientific contributions | 7 |
+
+The research documentation distinguishes direct benchmark
+measurements, logical resource estimates, compositional
+resource bounds and conditional physical model projections.
+
+The numerical findings retain their original comparison
+conditions, workload boundaries and methodological limitations.
+
+See:
+
+- [Research inventory](QARW_RESEARCH_INVENTORY.md)
+- [Machine-readable research inventory](qarw_research_inventory.json)
+- [Consolidated research findings](QARW_CONSOLIDATED_RESEARCH_FINDINGS.md)
+- [Machine-readable research findings](qarw_consolidated_research_findings.json)
+- [Scientific contributions](QARW_SCIENTIFIC_CONTRIBUTIONS.md)
+- [Scientific conclusions](QARW_SCIENTIFIC_CONCLUSIONS.md)
+- [Limitations and threats to validity](QARW_LIMITATIONS_AND_VALIDITY.md)
+
+## 16. Independently validated user quick-start
+
+A separate installation and representative end-to-end
+user workflow were independently validated on
+30 December 2026.
+
+Tested Git checkpoint:
+
+`31f0948ebcdb3071af4538f4fc92c39023bb6920`
+
+This validation used an independent clone of the GitHub
+development repository, a separate virtual environment
+and a non-editable package installation.
+
+The tested environment was:
+
+| Component | Version |
+| --- | --- |
+| Python | 3.10.22 |
+| QARW / q8s.runtime | 0.3.0 |
+| Qiskit | 2.1.2 |
+| Qiskit Aer | 0.17.2 |
+| Matplotlib | 3.10.9 |
+| MLflow Skinny | 3.18.2 |
+
+This environment is distinct from the original constrained
+distribution-validation environment documented in Section 2.
+
+The installed Python package and command-line interface
+were verified independently of the original development
+environment.
+
+The representative generic circuit workflow completed:
+
+- Circuit and request validation.
+- Combined compiler and resource estimation.
+- Scientific report generation.
+- Scientific report verification.
+- Offline MLflow publication planning.
+
+| Validation result | Observed value |
+| --- | ---: |
+| Public Python API exports | 53 |
+| Compiler configurations | 8 |
+| Logical resource profiles | 1 |
+| Logical resource metric rows | 5 |
+| Physical resource scenarios | 4 |
+| Scientific report files | 19 |
+| Scientific PNG figures | 6 |
+| Generated evidence artifacts indexed | 24 |
+| Planned MLflow runs | 14 |
+
+The five logical resource metric rows describe a single
+logical resource profile, not five independent experiments.
+
+The MLflow plan-only workflow did not access a tracking
+server or publish new experiment runs.
+
+The publication plan identity was:
+
+`5ed2eb4bdcd957b3e0ac3eb110f0a79b8c593b0736135b4274e86d19dbd4167d`
+
+The original development repository and environment were
+preserved during this validation.
+
+The independent quick-start demonstrates a representative
+user workflow. It does not constitute a complete rerun of
+every historical benchmark or establish cross-platform
+compatibility.
+
+See:
+
+- [Tested quick-start guide](QARW_QUICKSTART.md)
+- [Quick-start validation record](qarw_quickstart_validation.json)
+- [Results interpretation guide](QARW_RESULTS_INTERPRETATION.md)
+
+## 17. Technical and user documentation
+
+The completed documentation separates the principal
+questions a researcher may ask about QARW.
+
+| Question | Principal documentation |
+| --- | --- |
+| What is QARW? | [Repository README](../README.md) |
+| What can QARW analyze? | [Capabilities](QARW_CAPABILITIES.md) |
+| How does the software work? | [Architecture](QARW_ARCHITECTURE.md) |
+| How do I install and use it? | [Quick-start](QARW_QUICKSTART.md) |
+| How do I configure analyses? | [CLI reference](QARW_CLI.md) |
+| How do I use the profiling API? | [Unified profiling](QARW_UNIFIED_PROFILING.md) |
+| How are resources estimated? | [Unified resources](QARW_UNIFIED_RESOURCES.md) |
+| How are results published? | [Reporting and MLflow](QARW_REPORTING_MLFLOW.md) |
+| What research workloads exist? | [Case studies](QARW_CASE_STUDIES.md) |
+| How do I interpret the results? | [Results interpretation](QARW_RESULTS_INTERPRETATION.md) |
+| What improvements were demonstrated? | [Consolidated findings](QARW_CONSOLIDATED_RESEARCH_FINDINGS.md) |
+| What are the research contributions? | [Scientific contributions](QARW_SCIENTIFIC_CONTRIBUTIONS.md) |
+| What are the limitations? | [Limitations and validity](QARW_LIMITATIONS_AND_VALIDITY.md) |
+| Where is the original research evidence? | [Research inventory](QARW_RESEARCH_INVENTORY.md) |
+
+The GitHub README provides the central entry point for
+this documentation.
+
+The results interpretation guide preserves six original
+scientific figures generated by the independently validated
+quick-start workflow.
+
+These figures illustrate compiler observations, controlled
+compiler contrasts, logical resources, conditional physical
+scenarios and physical comparison decisions.
+
+## 18. Documentation consistency and preservation
+
+A read-only automated documentation audit was performed
+at checkpoint:
+
+`9db28994f20f554fcf8d1f8cf15d2209f1780394`
+
+The audit reported:
+
+| Audit component | Result |
+| --- | ---: |
+| Documentation files inspected | 18 |
+| Local documentation link occurrences | 255 |
+| Resolved local link occurrences | 255 |
+| Scientific JSON validation records inspected | 4 |
+| Original scientific figures verified | 6 |
+| CLI commands verified | 7 |
+| CLI option references verified | 28 |
+| Non-documentation changes from research baseline | 0 |
+| Audit issues | 0 |
+
+The original scientific figures were checked against their
+recorded SHA-256 digests.
+
+The audit did not independently verify every external URL
+or GitHub-specific rendering behavior. Selected rendered
+documentation, architecture diagrams and figures were
+subsequently reviewed visually.
+
+The repository README was then finalized at checkpoint:
+
+`0659c0a`
+
+A final delivery verification will confirm documentation
+consistency and historical research preservation at the
+completed academic delivery checkpoint.
+
+## 19. Standalone QARW delivery scope
+
+The current QARW academic delivery comprises:
+
+- The implemented reusable quantum resource analysis software.
+- Its public Python API and command-line interface.
+- Validated reversible cryptographic research workloads.
+- Historical benchmark evidence and scientific comparisons.
+- Logical and conditional physical resource estimation.
+- Scientific reporting and verified experiment publication.
+- Independently validated software distribution and usage.
+- Consolidated technical and scientific documentation.
+
+Completion of this delivery concerns the defined standalone
+QARW project scope.
+
+It does not establish that all possible research directions,
+optimization strategies, circuit sizes, resource models or
+external integrations have been exhausted.
+
+The preserved research baseline provides a foundation for
+future extensions, including larger-scale resource studies,
+additional analysis methodologies, broader circuit support
+and possible integration with complementary quantum
+computing research projects.
+
+Such extensions remain separate from the acceptance of the
+current QARW academic delivery.

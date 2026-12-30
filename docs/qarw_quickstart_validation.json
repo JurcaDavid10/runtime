@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "project": "QARW",
+  "validation_date": "2026-12-30",
+  "tested_git_commit": "31f0948ebcdb3071af4538f4fc92c39023bb6920",
+  "git_branch": "feature/crypto-resource-profiler",
+  "installation": {
+    "method": "non_editable",
+    "isolated_virtual_environment": true,
+    "dependency_check_passed": true,
+    "extras": [
+      "qiskit",
+      "matplotlib"
+    ],
+    "qiskit_constraint": "qiskit==2.1.2"
+  },
+  "environment": {
+    "python": "3.10.22",
+    "platform": "macOS-27.3.1-arm64-arm-64bit",
+    "architecture": "arm64",
+    "q8s.runtime": "0.3.0",
+    "qiskit": "2.1.2",
+    "qiskit-aer": "0.17.2",
+    "matplotlib": "3.10.9",
+    "mlflow-skinny": "3.18.2",
+    "public_api_exports": 53
+  },
+  "validation_scope": {
+    "independent_remote_clone": true,
+    "python_api_import": true,
+    "cli_available": true,
+    "generic_workflow_execution": true,
+    "scientific_report_generated": true,
+    "scientific_report_verified": true,
+    "offline_mlflow_plan_generated": true,
+    "live_mlflow_publication_performed": false
+  },
+  "resource_and_artifact_counts": {
+    "compiler_configurations": 8,
+    "logical_profiles": 1,
+    "logical_resource_csv_rows": 5,
+    "physical_scenarios": 4,
+    "report_files": 19,
+    "png_figures": 6
+  },
+  "count_semantics": {
+    "logical_profiles": "Logical profile run count from the verified MLflow publication plan.",
+    "logical_resource_csv_rows": "Number of exported resource records in logical_resources.csv, not independent profiles."
+  },
+  "publication_plan": {
+    "experiment_name": "QARW-Quickstart-Validation",
+    "omitted_metric_count": 0,
+    "plan_sha256": "5ed2eb4bdcd957b3e0ac3eb110f0a79b8c593b0736135b4274e86d19dbd4167d",
+    "report_artifact_count": 18,
+    "report_file_count": 19,
+    "report_sha256": "8b8fdd7e0c22bb32ec7c7ac65aa495e22239de4e0f69b620f28717cede718c88",
+    "run_count": 14,
+    "run_kind_counts": {
+      "compiler_configuration": 8,
+      "logical_profile": 1,
+      "physical_scenario": 4,
+      "report_summary": 1
+    },
+    "schema_version": 1,
+    "total_run_artifact_count": 47,
+    "workflow_snapshot_sha256": "8ebbd8158889a1dc9c8c7a94544b1ee0e7c69223243a251436eef3b258d400bc"
+  },
+  "receipt_metadata": {
+    "validation.json": {
+      "command": "validate",
+      "execution_performed": false,
+      "status": "validated"
+    },
+    "workflow.json": {
+      "command": "study",
+      "execution_performed": false,
+      "status": "completed"
+    },
+    "report_receipt.json": {
+      "command": "report",
+      "compiler_execution_repeated": false,
+      "execution_performed": false,
+      "status": "completed"
+    },
+    "verification.json": {
+      "command": "verify-report",
+      "compiler_execution_repeated": false,
+      "execution_performed": false,
+      "status": "verified"
+    },
+    "mlflow_plan.json": {
+      "command": "mlflow",
+      "compiler_execution_repeated": false,
+      "execution_performed": false,
+      "mode": "plan_only",
+      "publication_requested": false,
+      "status": "planned",
+      "tracking_accessed": false
+    }
+  },
+  "evidence_artifacts": {
+    "validation.json": {
+      "bytes": 4493,
+      "sha256": "049f4e18f8c763f86da761c30f583d1cbb17e20326a6e7032537447dc69bdf78"
+    },
+    "workflow.json": {
+      "bytes": 326884,
+      "sha256": "98b57b02d78abbb53a51da77e83304a02167b7b3bc004e6027f1f9cf0347007a"
+    },
+    "report_receipt.json": {
+      "bytes": 558,
+      "sha256": "5256b0c27f8e86762c96d23cc823398138c1e985735310c61b5dc50dad9e7759"
+    },
+    "verification.json": {
+      "bytes": 564,
+      "sha256": "1bf951589d51e6e47a06d241ffec09d297e6f40c7644787fdc5930a584d4dba8"
+    },
+    "mlflow_plan.json": {
+      "bytes": 904,
+      "sha256": "647dd7acd663585d9dacadebce1ed521182bb7aacdba9c462c6a088e9a921916"
+    },
+    "report/compiler_comparisons.csv": {
+      "bytes": 13151,
+      "sha256": "ebd894a5640dd330795562dc79d93fca6879e271c9404c65b1a648f7cfcd4257"
+    },
+    "report/compiler_controlled_contrasts.png": {
+      "bytes": 38952,
+      "sha256": "d839b6c8e9e300368c51e9f68cad7aad7ed73e1972b021e1f167ffc46839785c"
+    },
+    "report/compiler_runs.csv": {
+      "bytes": 1665,
+      "sha256": "e77ca1bc4e9269726d2e86b6f298a1aa115535f99d6ec32e43f52498b0d9b04b"
+    },
+    "report/compiler_structural_profile.png": {
+      "bytes": 38501,
+      "sha256": "3d15f42c1e2070a10d39dd1eaeeb6fbd1d40afe2e67aa930f9ffdf71ace8f99d"
+    },
+    "report/figure_metadata.json": {
+      "bytes": 2115,
+      "sha256": "01320e398d107d04668c1e491a098d92a5f3921639a038541a76675b6f78ce24"
+    },
+    "report/logical_gate_counts.csv": {
+      "bytes": 35,
+      "sha256": "1b442159c98cc5889b4a1c70827ebc098defde15ec28af9acb2046dda4ba981a"
+    },
+    "report/logical_resource_profile.png": {
+      "bytes": 48407,
+      "sha256": "406700e4ec9e071e5525281dabed6eee19b6f0513121ee4b001623d4665a9251"
+    },
+    "report/logical_resources.csv": {
+      "bytes": 138,
+      "sha256": "2bfcfa981093b8e95a090d80f9b9a25a33fce915f46b818489d0c4c1328da025"
+    },
+    "report/physical_comparison_coverage.png": {
+      "bytes": 20940,
+      "sha256": "267bc13834d20b9ea30002806225b001fe8f736c21feefc40c796bd1fda2541a"
+    },
+    "report/physical_comparisons.csv": {
+      "bytes": 19075,
+      "sha256": "888dab0d4785db7e8c1857bc1c4d742024e88401856c72745f2c754686cbab49"
+    },
+    "report/physical_controlled_contrasts.png": {
+      "bytes": 34919,
+      "sha256": "4dbd6c0fd5d4709a8cc78b0ea91e76f3612ec4402acedb926da3b496af432c21"
+    },
+    "report/physical_resource_scenarios.png": {
+      "bytes": 31540,
+      "sha256": "7015d9cef07a4bb482998073ef77367bdef8723d4cbac5aedd489e8dcbd99db7"
+    },
+    "report/physical_scenarios.csv": {
+      "bytes": 1810,
+      "sha256": "f504ee6ed3ba296983daeeb3b871b58b9b7362b3af5fe64b98093bdb36d3814b"
+    },
+    "report/report_manifest.json": {
+      "bytes": 3027,
+      "sha256": "3348887e0b88c0dc5a96841257f436d9e2e817317b1d2823a8827b05be37a394"
+    },
+    "report/scientific_report.md": {
+      "bytes": 3934,
+      "sha256": "27edafd7c0df30b3831c3498581ec47b593e4c5c09b449789a16dda4d1e4b9ec"
+    },
+    "report/snapshot_verification.json": {
+      "bytes": 327,
+      "sha256": "5ecbc17ede639659ad70d6de249a5ebf0e6e1b5eb8b182972c5e6dfcf98b9a81"
+    },
+    "report/summary.json": {
+      "bytes": 2016,
+      "sha256": "cf4b20efb4bb0802a6bed55275505f6e208dfdb114c6b1189604f0a7b6406ffb"
+    },
+    "report/workflow_analysis.json": {
+      "bytes": 59794,
+      "sha256": "c57c8d6921739603178f05aac1649d8144211b2134a734c8db4c2d388b919980"
+    },
+    "report/workflow_result.json": {
+      "bytes": 326884,
+      "sha256": "98b57b02d78abbb53a51da77e83304a02167b7b3bc004e6027f1f9cf0347007a"
+    }
+  },
+  "evidence_storage": "Digests identify artifacts generated during the isolated local validation. The complete temporary installation and report bundle are not committed.",
+  "limitations": [
+    "Representative validation on the recorded platform.",
+    "Only the generic case study was executed.",
+    "Not a complete historical benchmark reproduction.",
+    "Not a cross-platform compatibility certification.",
+    "No live MLflow publication was performed.",
+    "Only Qiskit was explicitly version-pinned.",
+    "Other dependency versions were resolved at installation time."
+  ]
+}
